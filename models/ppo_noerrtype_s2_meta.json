@@ -1,0 +1,13 @@
+{
+ "algo": "ppo",
+ "seed": 2,
+ "steps": 150000,
+ "tag": "ppo_noerrtype",
+ "lam_scale": 1.0,
+ "hide_error": true,
+ "no_escalate": false,
+ "out": "models",
+ "seconds": 147.8,
+ "lam_cost": 0.02,
+ "lam_lat": 0.002
+}

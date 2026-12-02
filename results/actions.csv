@@ -1,0 +1,2923 @@
+failure_type,action,count,method,seed,p,prices
+persistent,escalate,43,Random,0,0.1,default
+persistent,retry,39,Random,0,0.1,default
+persistent,stop,43,Random,0,0.1,default
+persistent,switch,19,Random,0,0.1,default
+silent,escalate,27,Random,0,0.1,default
+silent,retry,22,Random,0,0.1,default
+silent,stop,26,Random,0,0.1,default
+silent,switch,20,Random,0,0.1,default
+transient,escalate,57,Random,0,0.1,default
+transient,retry,56,Random,0,0.1,default
+transient,stop,63,Random,0,0.1,default
+transient,switch,37,Random,0,0.1,default
+persistent,escalate,74,Random,0,0.2,default
+persistent,retry,67,Random,0,0.2,default
+persistent,stop,66,Random,0,0.2,default
+persistent,switch,60,Random,0,0.2,default
+silent,escalate,46,Random,0,0.2,default
+silent,retry,34,Random,0,0.2,default
+silent,stop,55,Random,0,0.2,default
+silent,switch,32,Random,0,0.2,default
+transient,escalate,98,Random,0,0.2,default
+transient,retry,96,Random,0,0.2,default
+transient,stop,104,Random,0,0.2,default
+transient,switch,59,Random,0,0.2,default
+persistent,escalate,103,Random,0,0.4,default
+persistent,retry,123,Random,0,0.4,default
+persistent,stop,131,Random,0,0.4,default
+persistent,switch,88,Random,0,0.4,default
+silent,escalate,81,Random,0,0.4,default
+silent,retry,71,Random,0,0.4,default
+silent,stop,74,Random,0,0.4,default
+silent,switch,46,Random,0,0.4,default
+transient,escalate,138,Random,0,0.4,default
+transient,retry,166,Random,0,0.4,default
+transient,stop,150,Random,0,0.4,default
+transient,switch,89,Random,0,0.4,default
+persistent,escalate,77,Random,0,0.2,escalation x0.5
+persistent,retry,90,Random,0,0.2,escalation x0.5
+persistent,stop,78,Random,0,0.2,escalation x0.5
+persistent,switch,58,Random,0,0.2,escalation x0.5
+silent,escalate,49,Random,0,0.2,escalation x0.5
+silent,retry,47,Random,0,0.2,escalation x0.5
+silent,stop,59,Random,0,0.2,escalation x0.5
+silent,switch,26,Random,0,0.2,escalation x0.5
+transient,escalate,104,Random,0,0.2,escalation x0.5
+transient,retry,117,Random,0,0.2,escalation x0.5
+transient,stop,74,Random,0,0.2,escalation x0.5
+transient,switch,60,Random,0,0.2,escalation x0.5
+persistent,escalate,126,Random,0,0.4,escalation x0.5
+persistent,retry,116,Random,0,0.4,escalation x0.5
+persistent,stop,103,Random,0,0.4,escalation x0.5
+persistent,switch,79,Random,0,0.4,escalation x0.5
+silent,escalate,72,Random,0,0.4,escalation x0.5
+silent,retry,65,Random,0,0.4,escalation x0.5
+silent,stop,82,Random,0,0.4,escalation x0.5
+silent,switch,56,Random,0,0.4,escalation x0.5
+transient,escalate,160,Random,0,0.4,escalation x0.5
+transient,retry,154,Random,0,0.4,escalation x0.5
+transient,stop,155,Random,0,0.4,escalation x0.5
+transient,switch,99,Random,0,0.4,escalation x0.5
+persistent,escalate,87,Random,0,0.2,escalation x2
+persistent,retry,61,Random,0,0.2,escalation x2
+persistent,stop,67,Random,0,0.2,escalation x2
+persistent,switch,53,Random,0,0.2,escalation x2
+silent,escalate,57,Random,0,0.2,escalation x2
+silent,retry,53,Random,0,0.2,escalation x2
+silent,stop,46,Random,0,0.2,escalation x2
+silent,switch,22,Random,0,0.2,escalation x2
+transient,escalate,100,Random,0,0.2,escalation x2
+transient,retry,115,Random,0,0.2,escalation x2
+transient,stop,86,Random,0,0.2,escalation x2
+transient,switch,58,Random,0,0.2,escalation x2
+persistent,escalate,119,Random,0,0.4,escalation x2
+persistent,retry,133,Random,0,0.4,escalation x2
+persistent,stop,124,Random,0,0.4,escalation x2
+persistent,switch,66,Random,0,0.4,escalation x2
+silent,escalate,82,Random,0,0.4,escalation x2
+silent,retry,74,Random,0,0.4,escalation x2
+silent,stop,68,Random,0,0.4,escalation x2
+silent,switch,56,Random,0,0.4,escalation x2
+transient,escalate,140,Random,0,0.4,escalation x2
+transient,retry,138,Random,0,0.4,escalation x2
+transient,stop,145,Random,0,0.4,escalation x2
+transient,switch,94,Random,0,0.4,escalation x2
+persistent,escalate,75,Random,0,0.2,retry cost x3
+persistent,retry,82,Random,0,0.2,retry cost x3
+persistent,stop,82,Random,0,0.2,retry cost x3
+persistent,switch,44,Random,0,0.2,retry cost x3
+silent,escalate,49,Random,0,0.2,retry cost x3
+silent,retry,58,Random,0,0.2,retry cost x3
+silent,stop,45,Random,0,0.2,retry cost x3
+silent,switch,32,Random,0,0.2,retry cost x3
+transient,escalate,86,Random,0,0.2,retry cost x3
+transient,retry,99,Random,0,0.2,retry cost x3
+transient,stop,111,Random,0,0.2,retry cost x3
+transient,switch,48,Random,0,0.2,retry cost x3
+persistent,escalate,122,Random,0,0.4,retry cost x3
+persistent,retry,109,Random,0,0.4,retry cost x3
+persistent,stop,106,Random,0,0.4,retry cost x3
+persistent,switch,71,Random,0,0.4,retry cost x3
+silent,escalate,80,Random,0,0.4,retry cost x3
+silent,retry,74,Random,0,0.4,retry cost x3
+silent,stop,74,Random,0,0.4,retry cost x3
+silent,switch,43,Random,0,0.4,retry cost x3
+transient,escalate,147,Random,0,0.4,retry cost x3
+transient,retry,149,Random,0,0.4,retry cost x3
+transient,stop,167,Random,0,0.4,retry cost x3
+transient,switch,79,Random,0,0.4,retry cost x3
+persistent,escalate,74,Random,0,0.2,backup cost x3
+persistent,retry,78,Random,0,0.2,backup cost x3
+persistent,stop,78,Random,0,0.2,backup cost x3
+persistent,switch,43,Random,0,0.2,backup cost x3
+silent,escalate,57,Random,0,0.2,backup cost x3
+silent,retry,48,Random,0,0.2,backup cost x3
+silent,stop,51,Random,0,0.2,backup cost x3
+silent,switch,24,Random,0,0.2,backup cost x3
+transient,escalate,90,Random,0,0.2,backup cost x3
+transient,retry,86,Random,0,0.2,backup cost x3
+transient,stop,94,Random,0,0.2,backup cost x3
+transient,switch,63,Random,0,0.2,backup cost x3
+persistent,escalate,124,Random,0,0.4,backup cost x3
+persistent,retry,132,Random,0,0.4,backup cost x3
+persistent,stop,125,Random,0,0.4,backup cost x3
+persistent,switch,68,Random,0,0.4,backup cost x3
+silent,escalate,72,Random,0,0.4,backup cost x3
+silent,retry,74,Random,0,0.4,backup cost x3
+silent,stop,63,Random,0,0.4,backup cost x3
+silent,switch,48,Random,0,0.4,backup cost x3
+transient,escalate,162,Random,0,0.4,backup cost x3
+transient,retry,142,Random,0,0.4,backup cost x3
+transient,stop,153,Random,0,0.4,backup cost x3
+transient,switch,94,Random,0,0.4,backup cost x3
+persistent,retry,530,Always-retry,0,0.1,default
+persistent,stop,69,Always-retry,0,0.1,default
+silent,retry,190,Always-retry,0,0.1,default
+silent,stop,5,Always-retry,0,0.1,default
+transient,retry,291,Always-retry,0,0.1,default
+persistent,retry,1008,Always-retry,0,0.2,default
+persistent,stop,140,Always-retry,0,0.2,default
+silent,retry,386,Always-retry,0,0.2,default
+silent,stop,11,Always-retry,0,0.2,default
+transient,retry,523,Always-retry,0,0.2,default
+transient,stop,1,Always-retry,0,0.2,default
+persistent,retry,1848,Always-retry,0,0.4,default
+persistent,stop,252,Always-retry,0,0.4,default
+silent,retry,689,Always-retry,0,0.4,default
+silent,stop,25,Always-retry,0,0.4,default
+transient,retry,1124,Always-retry,0,0.4,default
+transient,stop,2,Always-retry,0,0.4,default
+persistent,retry,1008,Always-retry,0,0.2,escalation x0.5
+persistent,stop,140,Always-retry,0,0.2,escalation x0.5
+silent,retry,386,Always-retry,0,0.2,escalation x0.5
+silent,stop,11,Always-retry,0,0.2,escalation x0.5
+transient,retry,523,Always-retry,0,0.2,escalation x0.5
+transient,stop,1,Always-retry,0,0.2,escalation x0.5
+persistent,retry,1848,Always-retry,0,0.4,escalation x0.5
+persistent,stop,252,Always-retry,0,0.4,escalation x0.5
+silent,retry,689,Always-retry,0,0.4,escalation x0.5
+silent,stop,25,Always-retry,0,0.4,escalation x0.5
+transient,retry,1124,Always-retry,0,0.4,escalation x0.5
+transient,stop,2,Always-retry,0,0.4,escalation x0.5
+persistent,retry,1008,Always-retry,0,0.2,escalation x2
+persistent,stop,140,Always-retry,0,0.2,escalation x2
+silent,retry,386,Always-retry,0,0.2,escalation x2
+silent,stop,11,Always-retry,0,0.2,escalation x2
+transient,retry,523,Always-retry,0,0.2,escalation x2
+transient,stop,1,Always-retry,0,0.2,escalation x2
+persistent,retry,1848,Always-retry,0,0.4,escalation x2
+persistent,stop,252,Always-retry,0,0.4,escalation x2
+silent,retry,689,Always-retry,0,0.4,escalation x2
+silent,stop,25,Always-retry,0,0.4,escalation x2
+transient,retry,1124,Always-retry,0,0.4,escalation x2
+transient,stop,2,Always-retry,0,0.4,escalation x2
+persistent,retry,1008,Always-retry,0,0.2,retry cost x3
+persistent,stop,140,Always-retry,0,0.2,retry cost x3
+silent,retry,386,Always-retry,0,0.2,retry cost x3
+silent,stop,11,Always-retry,0,0.2,retry cost x3
+transient,retry,523,Always-retry,0,0.2,retry cost x3
+transient,stop,1,Always-retry,0,0.2,retry cost x3
+persistent,retry,1848,Always-retry,0,0.4,retry cost x3
+persistent,stop,252,Always-retry,0,0.4,retry cost x3
+silent,retry,689,Always-retry,0,0.4,retry cost x3
+silent,stop,25,Always-retry,0,0.4,retry cost x3
+transient,retry,1124,Always-retry,0,0.4,retry cost x3
+transient,stop,2,Always-retry,0,0.4,retry cost x3
+persistent,retry,1008,Always-retry,0,0.2,backup cost x3
+persistent,stop,140,Always-retry,0,0.2,backup cost x3
+silent,retry,386,Always-retry,0,0.2,backup cost x3
+silent,stop,11,Always-retry,0,0.2,backup cost x3
+transient,retry,523,Always-retry,0,0.2,backup cost x3
+transient,stop,1,Always-retry,0,0.2,backup cost x3
+persistent,retry,1848,Always-retry,0,0.4,backup cost x3
+persistent,stop,252,Always-retry,0,0.4,backup cost x3
+silent,retry,689,Always-retry,0,0.4,backup cost x3
+silent,stop,25,Always-retry,0,0.4,backup cost x3
+transient,retry,1124,Always-retry,0,0.4,backup cost x3
+transient,stop,2,Always-retry,0,0.4,backup cost x3
+persistent,escalate,34,Rule-based,0,0.1,default
+persistent,retry,281,Rule-based,0,0.1,default
+persistent,switch,78,Rule-based,0,0.1,default
+silent,escalate,9,Rule-based,0,0.1,default
+silent,retry,145,Rule-based,0,0.1,default
+silent,switch,18,Rule-based,0,0.1,default
+transient,escalate,3,Rule-based,0,0.1,default
+transient,retry,291,Rule-based,0,0.1,default
+transient,switch,3,Rule-based,0,0.1,default
+persistent,escalate,89,Rule-based,0,0.2,default
+persistent,retry,535,Rule-based,0,0.2,default
+persistent,switch,147,Rule-based,0,0.2,default
+silent,escalate,25,Rule-based,0,0.2,default
+silent,retry,312,Rule-based,0,0.2,default
+silent,switch,36,Rule-based,0,0.2,default
+transient,escalate,12,Rule-based,0,0.2,default
+transient,retry,520,Rule-based,0,0.2,default
+transient,switch,13,Rule-based,0,0.2,default
+persistent,escalate,188,Rule-based,0,0.4,default
+persistent,retry,952,Rule-based,0,0.4,default
+persistent,switch,273,Rule-based,0,0.4,default
+silent,escalate,45,Rule-based,0,0.4,default
+silent,retry,547,Rule-based,0,0.4,default
+silent,switch,90,Rule-based,0,0.4,default
+transient,escalate,38,Rule-based,0,0.4,default
+transient,retry,1057,Rule-based,0,0.4,default
+transient,switch,60,Rule-based,0,0.4,default
+persistent,escalate,89,Rule-based,0,0.2,escalation x0.5
+persistent,retry,535,Rule-based,0,0.2,escalation x0.5
+persistent,switch,147,Rule-based,0,0.2,escalation x0.5
+silent,escalate,25,Rule-based,0,0.2,escalation x0.5
+silent,retry,312,Rule-based,0,0.2,escalation x0.5
+silent,switch,36,Rule-based,0,0.2,escalation x0.5
+transient,escalate,12,Rule-based,0,0.2,escalation x0.5
+transient,retry,520,Rule-based,0,0.2,escalation x0.5
+transient,switch,13,Rule-based,0,0.2,escalation x0.5
+persistent,escalate,188,Rule-based,0,0.4,escalation x0.5
+persistent,retry,952,Rule-based,0,0.4,escalation x0.5
+persistent,switch,273,Rule-based,0,0.4,escalation x0.5
+silent,escalate,45,Rule-based,0,0.4,escalation x0.5
+silent,retry,547,Rule-based,0,0.4,escalation x0.5
+silent,switch,90,Rule-based,0,0.4,escalation x0.5
+transient,escalate,38,Rule-based,0,0.4,escalation x0.5
+transient,retry,1057,Rule-based,0,0.4,escalation x0.5
+transient,switch,60,Rule-based,0,0.4,escalation x0.5
+persistent,escalate,89,Rule-based,0,0.2,escalation x2
+persistent,retry,535,Rule-based,0,0.2,escalation x2
+persistent,switch,147,Rule-based,0,0.2,escalation x2
+silent,escalate,25,Rule-based,0,0.2,escalation x2
+silent,retry,312,Rule-based,0,0.2,escalation x2
+silent,switch,36,Rule-based,0,0.2,escalation x2
+transient,escalate,12,Rule-based,0,0.2,escalation x2
+transient,retry,520,Rule-based,0,0.2,escalation x2
+transient,switch,13,Rule-based,0,0.2,escalation x2
+persistent,escalate,188,Rule-based,0,0.4,escalation x2
+persistent,retry,952,Rule-based,0,0.4,escalation x2
+persistent,switch,273,Rule-based,0,0.4,escalation x2
+silent,escalate,45,Rule-based,0,0.4,escalation x2
+silent,retry,547,Rule-based,0,0.4,escalation x2
+silent,switch,90,Rule-based,0,0.4,escalation x2
+transient,escalate,38,Rule-based,0,0.4,escalation x2
+transient,retry,1057,Rule-based,0,0.4,escalation x2
+transient,switch,60,Rule-based,0,0.4,escalation x2
+persistent,escalate,89,Rule-based,0,0.2,retry cost x3
+persistent,retry,535,Rule-based,0,0.2,retry cost x3
+persistent,switch,147,Rule-based,0,0.2,retry cost x3
+silent,escalate,25,Rule-based,0,0.2,retry cost x3
+silent,retry,312,Rule-based,0,0.2,retry cost x3
+silent,switch,36,Rule-based,0,0.2,retry cost x3
+transient,escalate,12,Rule-based,0,0.2,retry cost x3
+transient,retry,520,Rule-based,0,0.2,retry cost x3
+transient,switch,13,Rule-based,0,0.2,retry cost x3
+persistent,escalate,188,Rule-based,0,0.4,retry cost x3
+persistent,retry,952,Rule-based,0,0.4,retry cost x3
+persistent,switch,273,Rule-based,0,0.4,retry cost x3
+silent,escalate,45,Rule-based,0,0.4,retry cost x3
+silent,retry,547,Rule-based,0,0.4,retry cost x3
+silent,switch,90,Rule-based,0,0.4,retry cost x3
+transient,escalate,38,Rule-based,0,0.4,retry cost x3
+transient,retry,1057,Rule-based,0,0.4,retry cost x3
+transient,switch,60,Rule-based,0,0.4,retry cost x3
+persistent,escalate,89,Rule-based,0,0.2,backup cost x3
+persistent,retry,535,Rule-based,0,0.2,backup cost x3
+persistent,switch,147,Rule-based,0,0.2,backup cost x3
+silent,escalate,25,Rule-based,0,0.2,backup cost x3
+silent,retry,312,Rule-based,0,0.2,backup cost x3
+silent,switch,36,Rule-based,0,0.2,backup cost x3
+transient,escalate,12,Rule-based,0,0.2,backup cost x3
+transient,retry,520,Rule-based,0,0.2,backup cost x3
+transient,switch,13,Rule-based,0,0.2,backup cost x3
+persistent,escalate,188,Rule-based,0,0.4,backup cost x3
+persistent,retry,952,Rule-based,0,0.4,backup cost x3
+persistent,switch,273,Rule-based,0,0.4,backup cost x3
+silent,escalate,45,Rule-based,0,0.4,backup cost x3
+silent,retry,547,Rule-based,0,0.4,backup cost x3
+silent,switch,90,Rule-based,0,0.4,backup cost x3
+transient,escalate,38,Rule-based,0,0.4,backup cost x3
+transient,retry,1057,Rule-based,0,0.4,backup cost x3
+transient,switch,60,Rule-based,0,0.4,backup cost x3
+persistent,retry,298,PPO (priced),0,0.1,default
+persistent,switch,102,PPO (priced),0,0.1,default
+silent,retry,192,PPO (priced),0,0.1,default
+silent,switch,10,PPO (priced),0,0.1,default
+transient,retry,302,PPO (priced),0,0.1,default
+transient,switch,3,PPO (priced),0,0.1,default
+persistent,retry,686,PPO (priced),0,0.2,default
+persistent,switch,210,PPO (priced),0,0.2,default
+silent,retry,389,PPO (priced),0,0.2,default
+silent,switch,22,PPO (priced),0,0.2,default
+transient,retry,561,PPO (priced),0,0.2,default
+transient,switch,16,PPO (priced),0,0.2,default
+persistent,retry,1717,PPO (priced),0,0.4,default
+persistent,switch,470,PPO (priced),0,0.4,default
+silent,retry,773,PPO (priced),0,0.4,default
+silent,switch,80,PPO (priced),0,0.4,default
+transient,retry,1256,PPO (priced),0,0.4,default
+transient,switch,72,PPO (priced),0,0.4,default
+persistent,retry,686,PPO (priced),0,0.2,escalation x0.5
+persistent,switch,210,PPO (priced),0,0.2,escalation x0.5
+silent,retry,389,PPO (priced),0,0.2,escalation x0.5
+silent,switch,22,PPO (priced),0,0.2,escalation x0.5
+transient,retry,561,PPO (priced),0,0.2,escalation x0.5
+transient,switch,16,PPO (priced),0,0.2,escalation x0.5
+persistent,retry,1717,PPO (priced),0,0.4,escalation x0.5
+persistent,switch,470,PPO (priced),0,0.4,escalation x0.5
+silent,retry,773,PPO (priced),0,0.4,escalation x0.5
+silent,switch,80,PPO (priced),0,0.4,escalation x0.5
+transient,retry,1256,PPO (priced),0,0.4,escalation x0.5
+transient,switch,72,PPO (priced),0,0.4,escalation x0.5
+persistent,retry,686,PPO (priced),0,0.2,escalation x2
+persistent,switch,210,PPO (priced),0,0.2,escalation x2
+silent,retry,389,PPO (priced),0,0.2,escalation x2
+silent,switch,22,PPO (priced),0,0.2,escalation x2
+transient,retry,561,PPO (priced),0,0.2,escalation x2
+transient,switch,16,PPO (priced),0,0.2,escalation x2
+persistent,retry,1717,PPO (priced),0,0.4,escalation x2
+persistent,switch,470,PPO (priced),0,0.4,escalation x2
+silent,retry,773,PPO (priced),0,0.4,escalation x2
+silent,switch,80,PPO (priced),0,0.4,escalation x2
+transient,retry,1256,PPO (priced),0,0.4,escalation x2
+transient,switch,72,PPO (priced),0,0.4,escalation x2
+persistent,retry,905,PPO (priced),0,0.2,retry cost x3
+persistent,switch,200,PPO (priced),0,0.2,retry cost x3
+silent,retry,377,PPO (priced),0,0.2,retry cost x3
+silent,switch,36,PPO (priced),0,0.2,retry cost x3
+transient,retry,537,PPO (priced),0,0.2,retry cost x3
+transient,switch,39,PPO (priced),0,0.2,retry cost x3
+persistent,retry,1700,PPO (priced),0,0.4,retry cost x3
+persistent,switch,475,PPO (priced),0,0.4,retry cost x3
+silent,retry,759,PPO (priced),0,0.4,retry cost x3
+silent,switch,87,PPO (priced),0,0.4,retry cost x3
+transient,retry,1212,PPO (priced),0,0.4,retry cost x3
+transient,switch,119,PPO (priced),0,0.4,retry cost x3
+persistent,retry,752,PPO (priced),0,0.2,backup cost x3
+persistent,switch,200,PPO (priced),0,0.2,backup cost x3
+silent,retry,400,PPO (priced),0,0.2,backup cost x3
+silent,switch,30,PPO (priced),0,0.2,backup cost x3
+transient,retry,576,PPO (priced),0,0.2,backup cost x3
+transient,switch,20,PPO (priced),0,0.2,backup cost x3
+persistent,retry,1522,PPO (priced),0,0.4,backup cost x3
+persistent,switch,457,PPO (priced),0,0.4,backup cost x3
+silent,retry,776,PPO (priced),0,0.4,backup cost x3
+silent,switch,73,PPO (priced),0,0.4,backup cost x3
+transient,retry,1265,PPO (priced),0,0.4,backup cost x3
+transient,switch,92,PPO (priced),0,0.4,backup cost x3
+persistent,retry,403,DQN (priced),0,0.1,default
+persistent,switch,103,DQN (priced),0,0.1,default
+silent,retry,72,DQN (priced),0,0.1,default
+silent,switch,63,DQN (priced),0,0.1,default
+transient,retry,280,DQN (priced),0,0.1,default
+transient,switch,26,DQN (priced),0,0.1,default
+persistent,retry,574,DQN (priced),0,0.2,default
+persistent,switch,231,DQN (priced),0,0.2,default
+silent,retry,151,DQN (priced),0,0.2,default
+silent,switch,174,DQN (priced),0,0.2,default
+transient,retry,514,DQN (priced),0,0.2,default
+transient,switch,56,DQN (priced),0,0.2,default
+persistent,retry,1520,DQN (priced),0,0.4,default
+persistent,switch,486,DQN (priced),0,0.4,default
+silent,retry,308,DQN (priced),0,0.4,default
+silent,switch,351,DQN (priced),0,0.4,default
+transient,retry,1123,DQN (priced),0,0.4,default
+transient,switch,184,DQN (priced),0,0.4,default
+persistent,retry,574,DQN (priced),0,0.2,escalation x0.5
+persistent,switch,231,DQN (priced),0,0.2,escalation x0.5
+silent,retry,151,DQN (priced),0,0.2,escalation x0.5
+silent,switch,174,DQN (priced),0,0.2,escalation x0.5
+transient,retry,514,DQN (priced),0,0.2,escalation x0.5
+transient,switch,56,DQN (priced),0,0.2,escalation x0.5
+persistent,retry,1520,DQN (priced),0,0.4,escalation x0.5
+persistent,switch,486,DQN (priced),0,0.4,escalation x0.5
+silent,retry,308,DQN (priced),0,0.4,escalation x0.5
+silent,switch,351,DQN (priced),0,0.4,escalation x0.5
+transient,retry,1123,DQN (priced),0,0.4,escalation x0.5
+transient,switch,184,DQN (priced),0,0.4,escalation x0.5
+persistent,retry,574,DQN (priced),0,0.2,escalation x2
+persistent,switch,231,DQN (priced),0,0.2,escalation x2
+silent,retry,151,DQN (priced),0,0.2,escalation x2
+silent,switch,174,DQN (priced),0,0.2,escalation x2
+transient,retry,514,DQN (priced),0,0.2,escalation x2
+transient,switch,56,DQN (priced),0,0.2,escalation x2
+persistent,retry,1520,DQN (priced),0,0.4,escalation x2
+persistent,switch,486,DQN (priced),0,0.4,escalation x2
+silent,retry,308,DQN (priced),0,0.4,escalation x2
+silent,switch,351,DQN (priced),0,0.4,escalation x2
+transient,retry,1123,DQN (priced),0,0.4,escalation x2
+transient,switch,184,DQN (priced),0,0.4,escalation x2
+persistent,retry,707,DQN (priced),0,0.2,retry cost x3
+persistent,switch,219,DQN (priced),0,0.2,retry cost x3
+silent,retry,108,DQN (priced),0,0.2,retry cost x3
+silent,switch,170,DQN (priced),0,0.2,retry cost x3
+transient,retry,476,DQN (priced),0,0.2,retry cost x3
+transient,switch,104,DQN (priced),0,0.2,retry cost x3
+persistent,retry,1856,DQN (priced),0,0.4,retry cost x3
+persistent,switch,465,DQN (priced),0,0.4,retry cost x3
+silent,retry,276,DQN (priced),0,0.4,retry cost x3
+silent,switch,321,DQN (priced),0,0.4,retry cost x3
+transient,retry,1083,DQN (priced),0,0.4,retry cost x3
+transient,switch,225,DQN (priced),0,0.4,retry cost x3
+persistent,retry,698,DQN (priced),0,0.2,backup cost x3
+persistent,switch,224,DQN (priced),0,0.2,backup cost x3
+silent,retry,148,DQN (priced),0,0.2,backup cost x3
+silent,switch,163,DQN (priced),0,0.2,backup cost x3
+transient,retry,521,DQN (priced),0,0.2,backup cost x3
+transient,switch,60,DQN (priced),0,0.2,backup cost x3
+persistent,retry,1742,DQN (priced),0,0.4,backup cost x3
+persistent,switch,444,DQN (priced),0,0.4,backup cost x3
+silent,retry,331,DQN (priced),0,0.4,backup cost x3
+silent,switch,340,DQN (priced),0,0.4,backup cost x3
+transient,retry,1057,DQN (priced),0,0.4,backup cost x3
+transient,switch,240,DQN (priced),0,0.4,backup cost x3
+persistent,retry,325,PPO (unpriced),0,0.1,default
+persistent,switch,96,PPO (unpriced),0,0.1,default
+silent,retry,56,PPO (unpriced),0,0.1,default
+silent,switch,74,PPO (unpriced),0,0.1,default
+transient,retry,77,PPO (unpriced),0,0.1,default
+transient,switch,191,PPO (unpriced),0,0.1,default
+persistent,retry,725,PPO (unpriced),0,0.2,default
+persistent,switch,217,PPO (unpriced),0,0.2,default
+silent,retry,132,PPO (unpriced),0,0.2,default
+silent,switch,181,PPO (unpriced),0,0.2,default
+transient,retry,153,PPO (unpriced),0,0.2,default
+transient,switch,365,PPO (unpriced),0,0.2,default
+persistent,retry,1418,PPO (unpriced),0,0.4,default
+persistent,switch,518,PPO (unpriced),0,0.4,default
+silent,retry,334,PPO (unpriced),0,0.4,default
+silent,switch,326,PPO (unpriced),0,0.4,default
+transient,retry,423,PPO (unpriced),0,0.4,default
+transient,switch,799,PPO (unpriced),0,0.4,default
+persistent,retry,725,PPO (unpriced),0,0.2,escalation x0.5
+persistent,switch,217,PPO (unpriced),0,0.2,escalation x0.5
+silent,retry,132,PPO (unpriced),0,0.2,escalation x0.5
+silent,switch,181,PPO (unpriced),0,0.2,escalation x0.5
+transient,retry,153,PPO (unpriced),0,0.2,escalation x0.5
+transient,switch,365,PPO (unpriced),0,0.2,escalation x0.5
+persistent,retry,1418,PPO (unpriced),0,0.4,escalation x0.5
+persistent,switch,518,PPO (unpriced),0,0.4,escalation x0.5
+silent,retry,334,PPO (unpriced),0,0.4,escalation x0.5
+silent,switch,326,PPO (unpriced),0,0.4,escalation x0.5
+transient,retry,423,PPO (unpriced),0,0.4,escalation x0.5
+transient,switch,799,PPO (unpriced),0,0.4,escalation x0.5
+persistent,retry,725,PPO (unpriced),0,0.2,escalation x2
+persistent,switch,217,PPO (unpriced),0,0.2,escalation x2
+silent,retry,132,PPO (unpriced),0,0.2,escalation x2
+silent,switch,181,PPO (unpriced),0,0.2,escalation x2
+transient,retry,153,PPO (unpriced),0,0.2,escalation x2
+transient,switch,365,PPO (unpriced),0,0.2,escalation x2
+persistent,retry,1418,PPO (unpriced),0,0.4,escalation x2
+persistent,switch,518,PPO (unpriced),0,0.4,escalation x2
+silent,retry,334,PPO (unpriced),0,0.4,escalation x2
+silent,switch,326,PPO (unpriced),0,0.4,escalation x2
+transient,retry,423,PPO (unpriced),0,0.4,escalation x2
+transient,switch,799,PPO (unpriced),0,0.4,escalation x2
+persistent,retry,725,PPO (unpriced),0,0.2,retry cost x3
+persistent,switch,217,PPO (unpriced),0,0.2,retry cost x3
+silent,retry,132,PPO (unpriced),0,0.2,retry cost x3
+silent,switch,181,PPO (unpriced),0,0.2,retry cost x3
+transient,retry,153,PPO (unpriced),0,0.2,retry cost x3
+transient,switch,365,PPO (unpriced),0,0.2,retry cost x3
+persistent,retry,1418,PPO (unpriced),0,0.4,retry cost x3
+persistent,switch,518,PPO (unpriced),0,0.4,retry cost x3
+silent,retry,334,PPO (unpriced),0,0.4,retry cost x3
+silent,switch,326,PPO (unpriced),0,0.4,retry cost x3
+transient,retry,423,PPO (unpriced),0,0.4,retry cost x3
+transient,switch,799,PPO (unpriced),0,0.4,retry cost x3
+persistent,retry,725,PPO (unpriced),0,0.2,backup cost x3
+persistent,switch,217,PPO (unpriced),0,0.2,backup cost x3
+silent,retry,132,PPO (unpriced),0,0.2,backup cost x3
+silent,switch,181,PPO (unpriced),0,0.2,backup cost x3
+transient,retry,153,PPO (unpriced),0,0.2,backup cost x3
+transient,switch,365,PPO (unpriced),0,0.2,backup cost x3
+persistent,retry,1418,PPO (unpriced),0,0.4,backup cost x3
+persistent,switch,518,PPO (unpriced),0,0.4,backup cost x3
+silent,retry,334,PPO (unpriced),0,0.4,backup cost x3
+silent,switch,326,PPO (unpriced),0,0.4,backup cost x3
+transient,retry,423,PPO (unpriced),0,0.4,backup cost x3
+transient,switch,799,PPO (unpriced),0,0.4,backup cost x3
+persistent,escalate,42,Contextual bandit,0,0.1,default
+persistent,retry,60,Contextual bandit,0,0.1,default
+persistent,switch,99,Contextual bandit,0,0.1,default
+silent,retry,66,Contextual bandit,0,0.1,default
+silent,switch,62,Contextual bandit,0,0.1,default
+transient,retry,95,Contextual bandit,0,0.1,default
+transient,switch,167,Contextual bandit,0,0.1,default
+persistent,escalate,78,Contextual bandit,0,0.2,default
+persistent,retry,113,Contextual bandit,0,0.2,default
+persistent,switch,210,Contextual bandit,0,0.2,default
+silent,retry,162,Contextual bandit,0,0.2,default
+silent,switch,160,Contextual bandit,0,0.2,default
+transient,escalate,2,Contextual bandit,0,0.2,default
+transient,retry,182,Contextual bandit,0,0.2,default
+transient,switch,346,Contextual bandit,0,0.2,default
+persistent,escalate,135,Contextual bandit,0,0.4,default
+persistent,retry,202,Contextual bandit,0,0.4,default
+persistent,switch,481,Contextual bandit,0,0.4,default
+silent,retry,255,Contextual bandit,0,0.4,default
+silent,switch,351,Contextual bandit,0,0.4,default
+transient,escalate,17,Contextual bandit,0,0.4,default
+transient,retry,359,Contextual bandit,0,0.4,default
+transient,switch,807,Contextual bandit,0,0.4,default
+persistent,escalate,78,Contextual bandit,0,0.2,escalation x0.5
+persistent,retry,113,Contextual bandit,0,0.2,escalation x0.5
+persistent,switch,210,Contextual bandit,0,0.2,escalation x0.5
+silent,retry,162,Contextual bandit,0,0.2,escalation x0.5
+silent,switch,160,Contextual bandit,0,0.2,escalation x0.5
+transient,escalate,2,Contextual bandit,0,0.2,escalation x0.5
+transient,retry,182,Contextual bandit,0,0.2,escalation x0.5
+transient,switch,346,Contextual bandit,0,0.2,escalation x0.5
+persistent,escalate,135,Contextual bandit,0,0.4,escalation x0.5
+persistent,retry,202,Contextual bandit,0,0.4,escalation x0.5
+persistent,switch,481,Contextual bandit,0,0.4,escalation x0.5
+silent,retry,255,Contextual bandit,0,0.4,escalation x0.5
+silent,switch,351,Contextual bandit,0,0.4,escalation x0.5
+transient,escalate,17,Contextual bandit,0,0.4,escalation x0.5
+transient,retry,359,Contextual bandit,0,0.4,escalation x0.5
+transient,switch,807,Contextual bandit,0,0.4,escalation x0.5
+persistent,escalate,78,Contextual bandit,0,0.2,escalation x2
+persistent,retry,113,Contextual bandit,0,0.2,escalation x2
+persistent,switch,210,Contextual bandit,0,0.2,escalation x2
+silent,retry,162,Contextual bandit,0,0.2,escalation x2
+silent,switch,160,Contextual bandit,0,0.2,escalation x2
+transient,escalate,2,Contextual bandit,0,0.2,escalation x2
+transient,retry,182,Contextual bandit,0,0.2,escalation x2
+transient,switch,346,Contextual bandit,0,0.2,escalation x2
+persistent,escalate,135,Contextual bandit,0,0.4,escalation x2
+persistent,retry,202,Contextual bandit,0,0.4,escalation x2
+persistent,switch,481,Contextual bandit,0,0.4,escalation x2
+silent,retry,255,Contextual bandit,0,0.4,escalation x2
+silent,switch,351,Contextual bandit,0,0.4,escalation x2
+transient,escalate,17,Contextual bandit,0,0.4,escalation x2
+transient,retry,359,Contextual bandit,0,0.4,escalation x2
+transient,switch,807,Contextual bandit,0,0.4,escalation x2
+persistent,escalate,78,Contextual bandit,0,0.2,retry cost x3
+persistent,retry,113,Contextual bandit,0,0.2,retry cost x3
+persistent,switch,210,Contextual bandit,0,0.2,retry cost x3
+silent,retry,162,Contextual bandit,0,0.2,retry cost x3
+silent,switch,160,Contextual bandit,0,0.2,retry cost x3
+transient,escalate,2,Contextual bandit,0,0.2,retry cost x3
+transient,retry,182,Contextual bandit,0,0.2,retry cost x3
+transient,switch,346,Contextual bandit,0,0.2,retry cost x3
+persistent,escalate,135,Contextual bandit,0,0.4,retry cost x3
+persistent,retry,202,Contextual bandit,0,0.4,retry cost x3
+persistent,switch,481,Contextual bandit,0,0.4,retry cost x3
+silent,retry,255,Contextual bandit,0,0.4,retry cost x3
+silent,switch,351,Contextual bandit,0,0.4,retry cost x3
+transient,escalate,17,Contextual bandit,0,0.4,retry cost x3
+transient,retry,359,Contextual bandit,0,0.4,retry cost x3
+transient,switch,807,Contextual bandit,0,0.4,retry cost x3
+persistent,escalate,78,Contextual bandit,0,0.2,backup cost x3
+persistent,retry,113,Contextual bandit,0,0.2,backup cost x3
+persistent,switch,210,Contextual bandit,0,0.2,backup cost x3
+silent,retry,162,Contextual bandit,0,0.2,backup cost x3
+silent,switch,160,Contextual bandit,0,0.2,backup cost x3
+transient,escalate,2,Contextual bandit,0,0.2,backup cost x3
+transient,retry,182,Contextual bandit,0,0.2,backup cost x3
+transient,switch,346,Contextual bandit,0,0.2,backup cost x3
+persistent,escalate,135,Contextual bandit,0,0.4,backup cost x3
+persistent,retry,202,Contextual bandit,0,0.4,backup cost x3
+persistent,switch,481,Contextual bandit,0,0.4,backup cost x3
+silent,retry,255,Contextual bandit,0,0.4,backup cost x3
+silent,switch,351,Contextual bandit,0,0.4,backup cost x3
+transient,escalate,17,Contextual bandit,0,0.4,backup cost x3
+transient,retry,359,Contextual bandit,0,0.4,backup cost x3
+transient,switch,807,Contextual bandit,0,0.4,backup cost x3
+persistent,escalate,42,Random,1,0.1,default
+persistent,retry,38,Random,1,0.1,default
+persistent,stop,47,Random,1,0.1,default
+persistent,switch,25,Random,1,0.1,default
+silent,escalate,29,Random,1,0.1,default
+silent,retry,25,Random,1,0.1,default
+silent,stop,21,Random,1,0.1,default
+silent,switch,19,Random,1,0.1,default
+transient,escalate,52,Random,1,0.1,default
+transient,retry,68,Random,1,0.1,default
+transient,stop,59,Random,1,0.1,default
+transient,switch,38,Random,1,0.1,default
+persistent,escalate,67,Random,1,0.2,default
+persistent,retry,47,Random,1,0.2,default
+persistent,stop,80,Random,1,0.2,default
+persistent,switch,53,Random,1,0.2,default
+silent,escalate,43,Random,1,0.2,default
+silent,retry,48,Random,1,0.2,default
+silent,stop,46,Random,1,0.2,default
+silent,switch,36,Random,1,0.2,default
+transient,escalate,94,Random,1,0.2,default
+transient,retry,103,Random,1,0.2,default
+transient,stop,102,Random,1,0.2,default
+transient,switch,60,Random,1,0.2,default
+persistent,escalate,127,Random,1,0.4,default
+persistent,retry,116,Random,1,0.4,default
+persistent,stop,108,Random,1,0.4,default
+persistent,switch,82,Random,1,0.4,default
+silent,escalate,73,Random,1,0.4,default
+silent,retry,89,Random,1,0.4,default
+silent,stop,78,Random,1,0.4,default
+silent,switch,59,Random,1,0.4,default
+transient,escalate,158,Random,1,0.4,default
+transient,retry,159,Random,1,0.4,default
+transient,stop,153,Random,1,0.4,default
+transient,switch,89,Random,1,0.4,default
+persistent,escalate,71,Random,1,0.2,escalation x0.5
+persistent,retry,89,Random,1,0.2,escalation x0.5
+persistent,stop,73,Random,1,0.2,escalation x0.5
+persistent,switch,50,Random,1,0.2,escalation x0.5
+silent,escalate,43,Random,1,0.2,escalation x0.5
+silent,retry,45,Random,1,0.2,escalation x0.5
+silent,stop,53,Random,1,0.2,escalation x0.5
+silent,switch,30,Random,1,0.2,escalation x0.5
+transient,escalate,98,Random,1,0.2,escalation x0.5
+transient,retry,98,Random,1,0.2,escalation x0.5
+transient,stop,96,Random,1,0.2,escalation x0.5
+transient,switch,63,Random,1,0.2,escalation x0.5
+persistent,escalate,122,Random,1,0.4,escalation x0.5
+persistent,retry,123,Random,1,0.4,escalation x0.5
+persistent,stop,115,Random,1,0.4,escalation x0.5
+persistent,switch,65,Random,1,0.4,escalation x0.5
+silent,escalate,76,Random,1,0.4,escalation x0.5
+silent,retry,94,Random,1,0.4,escalation x0.5
+silent,stop,74,Random,1,0.4,escalation x0.5
+silent,switch,47,Random,1,0.4,escalation x0.5
+transient,escalate,140,Random,1,0.4,escalation x0.5
+transient,retry,164,Random,1,0.4,escalation x0.5
+transient,stop,159,Random,1,0.4,escalation x0.5
+transient,switch,108,Random,1,0.4,escalation x0.5
+persistent,escalate,67,Random,1,0.2,escalation x2
+persistent,retry,87,Random,1,0.2,escalation x2
+persistent,stop,90,Random,1,0.2,escalation x2
+persistent,switch,29,Random,1,0.2,escalation x2
+silent,escalate,44,Random,1,0.2,escalation x2
+silent,retry,51,Random,1,0.2,escalation x2
+silent,stop,41,Random,1,0.2,escalation x2
+silent,switch,40,Random,1,0.2,escalation x2
+transient,escalate,89,Random,1,0.2,escalation x2
+transient,retry,99,Random,1,0.2,escalation x2
+transient,stop,99,Random,1,0.2,escalation x2
+transient,switch,72,Random,1,0.2,escalation x2
+persistent,escalate,95,Random,1,0.4,escalation x2
+persistent,retry,110,Random,1,0.4,escalation x2
+persistent,stop,138,Random,1,0.4,escalation x2
+persistent,switch,64,Random,1,0.4,escalation x2
+silent,escalate,74,Random,1,0.4,escalation x2
+silent,retry,72,Random,1,0.4,escalation x2
+silent,stop,83,Random,1,0.4,escalation x2
+silent,switch,48,Random,1,0.4,escalation x2
+transient,escalate,170,Random,1,0.4,escalation x2
+transient,retry,154,Random,1,0.4,escalation x2
+transient,stop,141,Random,1,0.4,escalation x2
+transient,switch,113,Random,1,0.4,escalation x2
+persistent,escalate,72,Random,1,0.2,retry cost x3
+persistent,retry,89,Random,1,0.2,retry cost x3
+persistent,stop,94,Random,1,0.2,retry cost x3
+persistent,switch,36,Random,1,0.2,retry cost x3
+silent,escalate,40,Random,1,0.2,retry cost x3
+silent,retry,43,Random,1,0.2,retry cost x3
+silent,stop,47,Random,1,0.2,retry cost x3
+silent,switch,28,Random,1,0.2,retry cost x3
+transient,escalate,106,Random,1,0.2,retry cost x3
+transient,retry,90,Random,1,0.2,retry cost x3
+transient,stop,90,Random,1,0.2,retry cost x3
+transient,switch,70,Random,1,0.2,retry cost x3
+persistent,escalate,125,Random,1,0.4,retry cost x3
+persistent,retry,112,Random,1,0.4,retry cost x3
+persistent,stop,111,Random,1,0.4,retry cost x3
+persistent,switch,79,Random,1,0.4,retry cost x3
+silent,escalate,86,Random,1,0.4,retry cost x3
+silent,retry,81,Random,1,0.4,retry cost x3
+silent,stop,72,Random,1,0.4,retry cost x3
+silent,switch,64,Random,1,0.4,retry cost x3
+transient,escalate,148,Random,1,0.4,retry cost x3
+transient,retry,147,Random,1,0.4,retry cost x3
+transient,stop,173,Random,1,0.4,retry cost x3
+transient,switch,107,Random,1,0.4,retry cost x3
+persistent,escalate,77,Random,1,0.2,backup cost x3
+persistent,retry,69,Random,1,0.2,backup cost x3
+persistent,stop,79,Random,1,0.2,backup cost x3
+persistent,switch,33,Random,1,0.2,backup cost x3
+silent,escalate,46,Random,1,0.2,backup cost x3
+silent,retry,47,Random,1,0.2,backup cost x3
+silent,stop,41,Random,1,0.2,backup cost x3
+silent,switch,34,Random,1,0.2,backup cost x3
+transient,escalate,105,Random,1,0.2,backup cost x3
+transient,retry,78,Random,1,0.2,backup cost x3
+transient,stop,105,Random,1,0.2,backup cost x3
+transient,switch,63,Random,1,0.2,backup cost x3
+persistent,escalate,112,Random,1,0.4,backup cost x3
+persistent,retry,111,Random,1,0.4,backup cost x3
+persistent,stop,119,Random,1,0.4,backup cost x3
+persistent,switch,76,Random,1,0.4,backup cost x3
+silent,escalate,77,Random,1,0.4,backup cost x3
+silent,retry,66,Random,1,0.4,backup cost x3
+silent,stop,86,Random,1,0.4,backup cost x3
+silent,switch,46,Random,1,0.4,backup cost x3
+transient,escalate,153,Random,1,0.4,backup cost x3
+transient,retry,147,Random,1,0.4,backup cost x3
+transient,stop,162,Random,1,0.4,backup cost x3
+transient,switch,98,Random,1,0.4,backup cost x3
+persistent,retry,490,Always-retry,1,0.1,default
+persistent,stop,61,Always-retry,1,0.1,default
+silent,retry,165,Always-retry,1,0.1,default
+silent,stop,5,Always-retry,1,0.1,default
+transient,retry,282,Always-retry,1,0.1,default
+persistent,retry,977,Always-retry,1,0.2,default
+persistent,stop,131,Always-retry,1,0.2,default
+silent,retry,349,Always-retry,1,0.2,default
+silent,stop,8,Always-retry,1,0.2,default
+transient,retry,510,Always-retry,1,0.2,default
+transient,stop,1,Always-retry,1,0.2,default
+persistent,retry,1915,Always-retry,1,0.4,default
+persistent,stop,267,Always-retry,1,0.4,default
+silent,retry,704,Always-retry,1,0.4,default
+silent,stop,17,Always-retry,1,0.4,default
+transient,retry,1061,Always-retry,1,0.4,default
+transient,stop,4,Always-retry,1,0.4,default
+persistent,retry,977,Always-retry,1,0.2,escalation x0.5
+persistent,stop,131,Always-retry,1,0.2,escalation x0.5
+silent,retry,349,Always-retry,1,0.2,escalation x0.5
+silent,stop,8,Always-retry,1,0.2,escalation x0.5
+transient,retry,510,Always-retry,1,0.2,escalation x0.5
+transient,stop,1,Always-retry,1,0.2,escalation x0.5
+persistent,retry,1915,Always-retry,1,0.4,escalation x0.5
+persistent,stop,267,Always-retry,1,0.4,escalation x0.5
+silent,retry,704,Always-retry,1,0.4,escalation x0.5
+silent,stop,17,Always-retry,1,0.4,escalation x0.5
+transient,retry,1061,Always-retry,1,0.4,escalation x0.5
+transient,stop,4,Always-retry,1,0.4,escalation x0.5
+persistent,retry,977,Always-retry,1,0.2,escalation x2
+persistent,stop,131,Always-retry,1,0.2,escalation x2
+silent,retry,349,Always-retry,1,0.2,escalation x2
+silent,stop,8,Always-retry,1,0.2,escalation x2
+transient,retry,510,Always-retry,1,0.2,escalation x2
+transient,stop,1,Always-retry,1,0.2,escalation x2
+persistent,retry,1915,Always-retry,1,0.4,escalation x2
+persistent,stop,267,Always-retry,1,0.4,escalation x2
+silent,retry,704,Always-retry,1,0.4,escalation x2
+silent,stop,17,Always-retry,1,0.4,escalation x2
+transient,retry,1061,Always-retry,1,0.4,escalation x2
+transient,stop,4,Always-retry,1,0.4,escalation x2
+persistent,retry,977,Always-retry,1,0.2,retry cost x3
+persistent,stop,131,Always-retry,1,0.2,retry cost x3
+silent,retry,349,Always-retry,1,0.2,retry cost x3
+silent,stop,8,Always-retry,1,0.2,retry cost x3
+transient,retry,510,Always-retry,1,0.2,retry cost x3
+transient,stop,1,Always-retry,1,0.2,retry cost x3
+persistent,retry,1915,Always-retry,1,0.4,retry cost x3
+persistent,stop,267,Always-retry,1,0.4,retry cost x3
+silent,retry,704,Always-retry,1,0.4,retry cost x3
+silent,stop,17,Always-retry,1,0.4,retry cost x3
+transient,retry,1061,Always-retry,1,0.4,retry cost x3
+transient,stop,4,Always-retry,1,0.4,retry cost x3
+persistent,retry,977,Always-retry,1,0.2,backup cost x3
+persistent,stop,131,Always-retry,1,0.2,backup cost x3
+silent,retry,349,Always-retry,1,0.2,backup cost x3
+silent,stop,8,Always-retry,1,0.2,backup cost x3
+transient,retry,510,Always-retry,1,0.2,backup cost x3
+transient,stop,1,Always-retry,1,0.2,backup cost x3
+persistent,retry,1915,Always-retry,1,0.4,backup cost x3
+persistent,stop,267,Always-retry,1,0.4,backup cost x3
+silent,retry,704,Always-retry,1,0.4,backup cost x3
+silent,stop,17,Always-retry,1,0.4,backup cost x3
+transient,retry,1061,Always-retry,1,0.4,backup cost x3
+transient,stop,4,Always-retry,1,0.4,backup cost x3
+persistent,escalate,40,Rule-based,1,0.1,default
+persistent,retry,249,Rule-based,1,0.1,default
+persistent,switch,67,Rule-based,1,0.1,default
+silent,escalate,9,Rule-based,1,0.1,default
+silent,retry,126,Rule-based,1,0.1,default
+silent,switch,16,Rule-based,1,0.1,default
+transient,escalate,2,Rule-based,1,0.1,default
+transient,retry,287,Rule-based,1,0.1,default
+transient,switch,3,Rule-based,1,0.1,default
+persistent,escalate,67,Rule-based,1,0.2,default
+persistent,retry,484,Rule-based,1,0.2,default
+persistent,switch,144,Rule-based,1,0.2,default
+silent,escalate,19,Rule-based,1,0.2,default
+silent,retry,268,Rule-based,1,0.2,default
+silent,switch,43,Rule-based,1,0.2,default
+transient,escalate,10,Rule-based,1,0.2,default
+transient,retry,549,Rule-based,1,0.2,default
+transient,switch,14,Rule-based,1,0.2,default
+persistent,escalate,161,Rule-based,1,0.4,default
+persistent,retry,985,Rule-based,1,0.4,default
+persistent,switch,290,Rule-based,1,0.4,default
+silent,escalate,62,Rule-based,1,0.4,default
+silent,retry,557,Rule-based,1,0.4,default
+silent,switch,87,Rule-based,1,0.4,default
+transient,escalate,38,Rule-based,1,0.4,default
+transient,retry,1065,Rule-based,1,0.4,default
+transient,switch,51,Rule-based,1,0.4,default
+persistent,escalate,67,Rule-based,1,0.2,escalation x0.5
+persistent,retry,484,Rule-based,1,0.2,escalation x0.5
+persistent,switch,144,Rule-based,1,0.2,escalation x0.5
+silent,escalate,19,Rule-based,1,0.2,escalation x0.5
+silent,retry,268,Rule-based,1,0.2,escalation x0.5
+silent,switch,43,Rule-based,1,0.2,escalation x0.5
+transient,escalate,10,Rule-based,1,0.2,escalation x0.5
+transient,retry,549,Rule-based,1,0.2,escalation x0.5
+transient,switch,14,Rule-based,1,0.2,escalation x0.5
+persistent,escalate,161,Rule-based,1,0.4,escalation x0.5
+persistent,retry,985,Rule-based,1,0.4,escalation x0.5
+persistent,switch,290,Rule-based,1,0.4,escalation x0.5
+silent,escalate,62,Rule-based,1,0.4,escalation x0.5
+silent,retry,557,Rule-based,1,0.4,escalation x0.5
+silent,switch,87,Rule-based,1,0.4,escalation x0.5
+transient,escalate,38,Rule-based,1,0.4,escalation x0.5
+transient,retry,1065,Rule-based,1,0.4,escalation x0.5
+transient,switch,51,Rule-based,1,0.4,escalation x0.5
+persistent,escalate,67,Rule-based,1,0.2,escalation x2
+persistent,retry,484,Rule-based,1,0.2,escalation x2
+persistent,switch,144,Rule-based,1,0.2,escalation x2
+silent,escalate,19,Rule-based,1,0.2,escalation x2
+silent,retry,268,Rule-based,1,0.2,escalation x2
+silent,switch,43,Rule-based,1,0.2,escalation x2
+transient,escalate,10,Rule-based,1,0.2,escalation x2
+transient,retry,549,Rule-based,1,0.2,escalation x2
+transient,switch,14,Rule-based,1,0.2,escalation x2
+persistent,escalate,161,Rule-based,1,0.4,escalation x2
+persistent,retry,985,Rule-based,1,0.4,escalation x2
+persistent,switch,290,Rule-based,1,0.4,escalation x2
+silent,escalate,62,Rule-based,1,0.4,escalation x2
+silent,retry,557,Rule-based,1,0.4,escalation x2
+silent,switch,87,Rule-based,1,0.4,escalation x2
+transient,escalate,38,Rule-based,1,0.4,escalation x2
+transient,retry,1065,Rule-based,1,0.4,escalation x2
+transient,switch,51,Rule-based,1,0.4,escalation x2
+persistent,escalate,67,Rule-based,1,0.2,retry cost x3
+persistent,retry,484,Rule-based,1,0.2,retry cost x3
+persistent,switch,144,Rule-based,1,0.2,retry cost x3
+silent,escalate,19,Rule-based,1,0.2,retry cost x3
+silent,retry,268,Rule-based,1,0.2,retry cost x3
+silent,switch,43,Rule-based,1,0.2,retry cost x3
+transient,escalate,10,Rule-based,1,0.2,retry cost x3
+transient,retry,549,Rule-based,1,0.2,retry cost x3
+transient,switch,14,Rule-based,1,0.2,retry cost x3
+persistent,escalate,161,Rule-based,1,0.4,retry cost x3
+persistent,retry,985,Rule-based,1,0.4,retry cost x3
+persistent,switch,290,Rule-based,1,0.4,retry cost x3
+silent,escalate,62,Rule-based,1,0.4,retry cost x3
+silent,retry,557,Rule-based,1,0.4,retry cost x3
+silent,switch,87,Rule-based,1,0.4,retry cost x3
+transient,escalate,38,Rule-based,1,0.4,retry cost x3
+transient,retry,1065,Rule-based,1,0.4,retry cost x3
+transient,switch,51,Rule-based,1,0.4,retry cost x3
+persistent,escalate,67,Rule-based,1,0.2,backup cost x3
+persistent,retry,484,Rule-based,1,0.2,backup cost x3
+persistent,switch,144,Rule-based,1,0.2,backup cost x3
+silent,escalate,19,Rule-based,1,0.2,backup cost x3
+silent,retry,268,Rule-based,1,0.2,backup cost x3
+silent,switch,43,Rule-based,1,0.2,backup cost x3
+transient,escalate,10,Rule-based,1,0.2,backup cost x3
+transient,retry,549,Rule-based,1,0.2,backup cost x3
+transient,switch,14,Rule-based,1,0.2,backup cost x3
+persistent,escalate,161,Rule-based,1,0.4,backup cost x3
+persistent,retry,985,Rule-based,1,0.4,backup cost x3
+persistent,switch,290,Rule-based,1,0.4,backup cost x3
+silent,escalate,62,Rule-based,1,0.4,backup cost x3
+silent,retry,557,Rule-based,1,0.4,backup cost x3
+silent,switch,87,Rule-based,1,0.4,backup cost x3
+transient,escalate,38,Rule-based,1,0.4,backup cost x3
+transient,retry,1065,Rule-based,1,0.4,backup cost x3
+transient,switch,51,Rule-based,1,0.4,backup cost x3
+persistent,retry,366,PPO (priced),1,0.1,default
+persistent,switch,94,PPO (priced),1,0.1,default
+silent,retry,132,PPO (priced),1,0.1,default
+silent,switch,24,PPO (priced),1,0.1,default
+transient,retry,273,PPO (priced),1,0.1,default
+transient,switch,21,PPO (priced),1,0.1,default
+persistent,retry,544,PPO (priced),1,0.2,default
+persistent,switch,218,PPO (priced),1,0.2,default
+silent,retry,277,PPO (priced),1,0.2,default
+silent,switch,59,PPO (priced),1,0.2,default
+transient,retry,518,PPO (priced),1,0.2,default
+transient,switch,48,PPO (priced),1,0.2,default
+persistent,retry,1648,PPO (priced),1,0.4,default
+persistent,switch,506,PPO (priced),1,0.4,default
+silent,retry,612,PPO (priced),1,0.4,default
+silent,switch,164,PPO (priced),1,0.4,default
+transient,retry,1114,PPO (priced),1,0.4,default
+transient,switch,140,PPO (priced),1,0.4,default
+persistent,retry,544,PPO (priced),1,0.2,escalation x0.5
+persistent,switch,218,PPO (priced),1,0.2,escalation x0.5
+silent,retry,277,PPO (priced),1,0.2,escalation x0.5
+silent,switch,59,PPO (priced),1,0.2,escalation x0.5
+transient,retry,518,PPO (priced),1,0.2,escalation x0.5
+transient,switch,48,PPO (priced),1,0.2,escalation x0.5
+persistent,retry,1648,PPO (priced),1,0.4,escalation x0.5
+persistent,switch,506,PPO (priced),1,0.4,escalation x0.5
+silent,retry,612,PPO (priced),1,0.4,escalation x0.5
+silent,switch,164,PPO (priced),1,0.4,escalation x0.5
+transient,retry,1114,PPO (priced),1,0.4,escalation x0.5
+transient,switch,140,PPO (priced),1,0.4,escalation x0.5
+persistent,retry,544,PPO (priced),1,0.2,escalation x2
+persistent,switch,218,PPO (priced),1,0.2,escalation x2
+silent,retry,277,PPO (priced),1,0.2,escalation x2
+silent,switch,59,PPO (priced),1,0.2,escalation x2
+transient,retry,518,PPO (priced),1,0.2,escalation x2
+transient,switch,48,PPO (priced),1,0.2,escalation x2
+persistent,retry,1648,PPO (priced),1,0.4,escalation x2
+persistent,switch,506,PPO (priced),1,0.4,escalation x2
+silent,retry,612,PPO (priced),1,0.4,escalation x2
+silent,switch,164,PPO (priced),1,0.4,escalation x2
+transient,retry,1114,PPO (priced),1,0.4,escalation x2
+transient,switch,140,PPO (priced),1,0.4,escalation x2
+persistent,retry,660,PPO (priced),1,0.2,retry cost x3
+persistent,switch,213,PPO (priced),1,0.2,retry cost x3
+silent,retry,240,PPO (priced),1,0.2,retry cost x3
+silent,switch,69,PPO (priced),1,0.2,retry cost x3
+transient,retry,508,PPO (priced),1,0.2,retry cost x3
+transient,switch,56,PPO (priced),1,0.2,retry cost x3
+persistent,retry,1619,PPO (priced),1,0.4,retry cost x3
+persistent,switch,465,PPO (priced),1,0.4,retry cost x3
+silent,retry,565,PPO (priced),1,0.4,retry cost x3
+silent,switch,190,PPO (priced),1,0.4,retry cost x3
+transient,retry,1108,PPO (priced),1,0.4,retry cost x3
+transient,switch,163,PPO (priced),1,0.4,retry cost x3
+persistent,retry,538,PPO (priced),1,0.2,backup cost x3
+persistent,switch,217,PPO (priced),1,0.2,backup cost x3
+silent,retry,250,PPO (priced),1,0.2,backup cost x3
+silent,switch,65,PPO (priced),1,0.2,backup cost x3
+transient,retry,527,PPO (priced),1,0.2,backup cost x3
+transient,switch,53,PPO (priced),1,0.2,backup cost x3
+persistent,retry,1500,PPO (priced),1,0.4,backup cost x3
+persistent,switch,470,PPO (priced),1,0.4,backup cost x3
+silent,retry,574,PPO (priced),1,0.4,backup cost x3
+silent,switch,175,PPO (priced),1,0.4,backup cost x3
+transient,retry,1122,PPO (priced),1,0.4,backup cost x3
+transient,switch,142,PPO (priced),1,0.4,backup cost x3
+persistent,retry,370,DQN (priced),1,0.1,default
+persistent,switch,84,DQN (priced),1,0.1,default
+silent,retry,148,DQN (priced),1,0.1,default
+silent,switch,22,DQN (priced),1,0.1,default
+transient,retry,287,DQN (priced),1,0.1,default
+transient,switch,10,DQN (priced),1,0.1,default
+persistent,escalate,1,DQN (priced),1,0.2,default
+persistent,retry,719,DQN (priced),1,0.2,default
+persistent,switch,203,DQN (priced),1,0.2,default
+silent,retry,320,DQN (priced),1,0.2,default
+silent,switch,38,DQN (priced),1,0.2,default
+transient,retry,547,DQN (priced),1,0.2,default
+transient,switch,24,DQN (priced),1,0.2,default
+persistent,retry,1750,DQN (priced),1,0.4,default
+persistent,switch,475,DQN (priced),1,0.4,default
+silent,retry,715,DQN (priced),1,0.4,default
+silent,switch,92,DQN (priced),1,0.4,default
+transient,retry,1192,DQN (priced),1,0.4,default
+transient,switch,77,DQN (priced),1,0.4,default
+persistent,escalate,1,DQN (priced),1,0.2,escalation x0.5
+persistent,retry,719,DQN (priced),1,0.2,escalation x0.5
+persistent,switch,203,DQN (priced),1,0.2,escalation x0.5
+silent,retry,320,DQN (priced),1,0.2,escalation x0.5
+silent,switch,38,DQN (priced),1,0.2,escalation x0.5
+transient,retry,547,DQN (priced),1,0.2,escalation x0.5
+transient,switch,24,DQN (priced),1,0.2,escalation x0.5
+persistent,retry,1750,DQN (priced),1,0.4,escalation x0.5
+persistent,switch,475,DQN (priced),1,0.4,escalation x0.5
+silent,retry,715,DQN (priced),1,0.4,escalation x0.5
+silent,switch,92,DQN (priced),1,0.4,escalation x0.5
+transient,retry,1192,DQN (priced),1,0.4,escalation x0.5
+transient,switch,77,DQN (priced),1,0.4,escalation x0.5
+persistent,escalate,1,DQN (priced),1,0.2,escalation x2
+persistent,retry,719,DQN (priced),1,0.2,escalation x2
+persistent,switch,203,DQN (priced),1,0.2,escalation x2
+silent,retry,320,DQN (priced),1,0.2,escalation x2
+silent,switch,38,DQN (priced),1,0.2,escalation x2
+transient,retry,547,DQN (priced),1,0.2,escalation x2
+transient,switch,24,DQN (priced),1,0.2,escalation x2
+persistent,retry,1750,DQN (priced),1,0.4,escalation x2
+persistent,switch,475,DQN (priced),1,0.4,escalation x2
+silent,retry,715,DQN (priced),1,0.4,escalation x2
+silent,switch,92,DQN (priced),1,0.4,escalation x2
+transient,retry,1192,DQN (priced),1,0.4,escalation x2
+transient,switch,77,DQN (priced),1,0.4,escalation x2
+persistent,escalate,7,DQN (priced),1,0.2,retry cost x3
+persistent,retry,627,DQN (priced),1,0.2,retry cost x3
+persistent,switch,199,DQN (priced),1,0.2,retry cost x3
+silent,retry,231,DQN (priced),1,0.2,retry cost x3
+silent,switch,85,DQN (priced),1,0.2,retry cost x3
+transient,retry,473,DQN (priced),1,0.2,retry cost x3
+transient,switch,84,DQN (priced),1,0.2,retry cost x3
+persistent,escalate,18,DQN (priced),1,0.4,retry cost x3
+persistent,retry,1402,DQN (priced),1,0.4,retry cost x3
+persistent,switch,459,DQN (priced),1,0.4,retry cost x3
+silent,retry,514,DQN (priced),1,0.4,retry cost x3
+silent,switch,212,DQN (priced),1,0.4,retry cost x3
+transient,retry,998,DQN (priced),1,0.4,retry cost x3
+transient,switch,219,DQN (priced),1,0.4,retry cost x3
+persistent,escalate,1,DQN (priced),1,0.2,backup cost x3
+persistent,retry,644,DQN (priced),1,0.2,backup cost x3
+persistent,switch,214,DQN (priced),1,0.2,backup cost x3
+silent,retry,296,DQN (priced),1,0.2,backup cost x3
+silent,switch,61,DQN (priced),1,0.2,backup cost x3
+transient,retry,526,DQN (priced),1,0.2,backup cost x3
+transient,switch,44,DQN (priced),1,0.2,backup cost x3
+persistent,escalate,5,DQN (priced),1,0.4,backup cost x3
+persistent,retry,1743,DQN (priced),1,0.4,backup cost x3
+persistent,switch,465,DQN (priced),1,0.4,backup cost x3
+silent,retry,664,DQN (priced),1,0.4,backup cost x3
+silent,switch,139,DQN (priced),1,0.4,backup cost x3
+transient,retry,1120,DQN (priced),1,0.4,backup cost x3
+transient,switch,152,DQN (priced),1,0.4,backup cost x3
+persistent,retry,260,PPO (unpriced),1,0.1,default
+persistent,switch,104,PPO (unpriced),1,0.1,default
+silent,retry,67,PPO (unpriced),1,0.1,default
+silent,switch,61,PPO (unpriced),1,0.1,default
+transient,retry,97,PPO (unpriced),1,0.1,default
+transient,switch,162,PPO (unpriced),1,0.1,default
+persistent,retry,679,PPO (unpriced),1,0.2,default
+persistent,switch,218,PPO (unpriced),1,0.2,default
+silent,retry,148,PPO (unpriced),1,0.2,default
+silent,switch,126,PPO (unpriced),1,0.2,default
+transient,retry,173,PPO (unpriced),1,0.2,default
+transient,switch,330,PPO (unpriced),1,0.2,default
+persistent,retry,1618,PPO (unpriced),1,0.4,default
+persistent,switch,472,PPO (unpriced),1,0.4,default
+silent,retry,271,PPO (unpriced),1,0.4,default
+silent,switch,320,PPO (unpriced),1,0.4,default
+transient,retry,410,PPO (unpriced),1,0.4,default
+transient,switch,776,PPO (unpriced),1,0.4,default
+persistent,retry,679,PPO (unpriced),1,0.2,escalation x0.5
+persistent,switch,218,PPO (unpriced),1,0.2,escalation x0.5
+silent,retry,148,PPO (unpriced),1,0.2,escalation x0.5
+silent,switch,126,PPO (unpriced),1,0.2,escalation x0.5
+transient,retry,173,PPO (unpriced),1,0.2,escalation x0.5
+transient,switch,330,PPO (unpriced),1,0.2,escalation x0.5
+persistent,retry,1618,PPO (unpriced),1,0.4,escalation x0.5
+persistent,switch,472,PPO (unpriced),1,0.4,escalation x0.5
+silent,retry,271,PPO (unpriced),1,0.4,escalation x0.5
+silent,switch,320,PPO (unpriced),1,0.4,escalation x0.5
+transient,retry,410,PPO (unpriced),1,0.4,escalation x0.5
+transient,switch,776,PPO (unpriced),1,0.4,escalation x0.5
+persistent,retry,679,PPO (unpriced),1,0.2,escalation x2
+persistent,switch,218,PPO (unpriced),1,0.2,escalation x2
+silent,retry,148,PPO (unpriced),1,0.2,escalation x2
+silent,switch,126,PPO (unpriced),1,0.2,escalation x2
+transient,retry,173,PPO (unpriced),1,0.2,escalation x2
+transient,switch,330,PPO (unpriced),1,0.2,escalation x2
+persistent,retry,1618,PPO (unpriced),1,0.4,escalation x2
+persistent,switch,472,PPO (unpriced),1,0.4,escalation x2
+silent,retry,271,PPO (unpriced),1,0.4,escalation x2
+silent,switch,320,PPO (unpriced),1,0.4,escalation x2
+transient,retry,410,PPO (unpriced),1,0.4,escalation x2
+transient,switch,776,PPO (unpriced),1,0.4,escalation x2
+persistent,retry,679,PPO (unpriced),1,0.2,retry cost x3
+persistent,switch,218,PPO (unpriced),1,0.2,retry cost x3
+silent,retry,148,PPO (unpriced),1,0.2,retry cost x3
+silent,switch,126,PPO (unpriced),1,0.2,retry cost x3
+transient,retry,173,PPO (unpriced),1,0.2,retry cost x3
+transient,switch,330,PPO (unpriced),1,0.2,retry cost x3
+persistent,retry,1618,PPO (unpriced),1,0.4,retry cost x3
+persistent,switch,472,PPO (unpriced),1,0.4,retry cost x3
+silent,retry,271,PPO (unpriced),1,0.4,retry cost x3
+silent,switch,320,PPO (unpriced),1,0.4,retry cost x3
+transient,retry,410,PPO (unpriced),1,0.4,retry cost x3
+transient,switch,776,PPO (unpriced),1,0.4,retry cost x3
+persistent,retry,679,PPO (unpriced),1,0.2,backup cost x3
+persistent,switch,218,PPO (unpriced),1,0.2,backup cost x3
+silent,retry,148,PPO (unpriced),1,0.2,backup cost x3
+silent,switch,126,PPO (unpriced),1,0.2,backup cost x3
+transient,retry,173,PPO (unpriced),1,0.2,backup cost x3
+transient,switch,330,PPO (unpriced),1,0.2,backup cost x3
+persistent,retry,1618,PPO (unpriced),1,0.4,backup cost x3
+persistent,switch,472,PPO (unpriced),1,0.4,backup cost x3
+silent,retry,271,PPO (unpriced),1,0.4,backup cost x3
+silent,switch,320,PPO (unpriced),1,0.4,backup cost x3
+transient,retry,410,PPO (unpriced),1,0.4,backup cost x3
+transient,switch,776,PPO (unpriced),1,0.4,backup cost x3
+persistent,escalate,32,Contextual bandit,1,0.1,default
+persistent,retry,22,Contextual bandit,1,0.1,default
+persistent,switch,99,Contextual bandit,1,0.1,default
+silent,retry,53,Contextual bandit,1,0.1,default
+silent,switch,64,Contextual bandit,1,0.1,default
+transient,escalate,1,Contextual bandit,1,0.1,default
+transient,retry,89,Contextual bandit,1,0.1,default
+transient,switch,161,Contextual bandit,1,0.1,default
+persistent,escalate,71,Contextual bandit,1,0.2,default
+persistent,retry,34,Contextual bandit,1,0.2,default
+persistent,switch,207,Contextual bandit,1,0.2,default
+silent,retry,123,Contextual bandit,1,0.2,default
+silent,switch,141,Contextual bandit,1,0.2,default
+transient,escalate,1,Contextual bandit,1,0.2,default
+transient,retry,172,Contextual bandit,1,0.2,default
+transient,switch,341,Contextual bandit,1,0.2,default
+persistent,escalate,156,Contextual bandit,1,0.4,default
+persistent,retry,77,Contextual bandit,1,0.4,default
+persistent,switch,485,Contextual bandit,1,0.4,default
+silent,retry,251,Contextual bandit,1,0.4,default
+silent,switch,307,Contextual bandit,1,0.4,default
+transient,escalate,14,Contextual bandit,1,0.4,default
+transient,retry,377,Contextual bandit,1,0.4,default
+transient,switch,758,Contextual bandit,1,0.4,default
+persistent,escalate,71,Contextual bandit,1,0.2,escalation x0.5
+persistent,retry,34,Contextual bandit,1,0.2,escalation x0.5
+persistent,switch,207,Contextual bandit,1,0.2,escalation x0.5
+silent,retry,123,Contextual bandit,1,0.2,escalation x0.5
+silent,switch,141,Contextual bandit,1,0.2,escalation x0.5
+transient,escalate,1,Contextual bandit,1,0.2,escalation x0.5
+transient,retry,172,Contextual bandit,1,0.2,escalation x0.5
+transient,switch,341,Contextual bandit,1,0.2,escalation x0.5
+persistent,escalate,156,Contextual bandit,1,0.4,escalation x0.5
+persistent,retry,77,Contextual bandit,1,0.4,escalation x0.5
+persistent,switch,485,Contextual bandit,1,0.4,escalation x0.5
+silent,retry,251,Contextual bandit,1,0.4,escalation x0.5
+silent,switch,307,Contextual bandit,1,0.4,escalation x0.5
+transient,escalate,14,Contextual bandit,1,0.4,escalation x0.5
+transient,retry,377,Contextual bandit,1,0.4,escalation x0.5
+transient,switch,758,Contextual bandit,1,0.4,escalation x0.5
+persistent,escalate,71,Contextual bandit,1,0.2,escalation x2
+persistent,retry,34,Contextual bandit,1,0.2,escalation x2
+persistent,switch,207,Contextual bandit,1,0.2,escalation x2
+silent,retry,123,Contextual bandit,1,0.2,escalation x2
+silent,switch,141,Contextual bandit,1,0.2,escalation x2
+transient,escalate,1,Contextual bandit,1,0.2,escalation x2
+transient,retry,172,Contextual bandit,1,0.2,escalation x2
+transient,switch,341,Contextual bandit,1,0.2,escalation x2
+persistent,escalate,156,Contextual bandit,1,0.4,escalation x2
+persistent,retry,77,Contextual bandit,1,0.4,escalation x2
+persistent,switch,485,Contextual bandit,1,0.4,escalation x2
+silent,retry,251,Contextual bandit,1,0.4,escalation x2
+silent,switch,307,Contextual bandit,1,0.4,escalation x2
+transient,escalate,14,Contextual bandit,1,0.4,escalation x2
+transient,retry,377,Contextual bandit,1,0.4,escalation x2
+transient,switch,758,Contextual bandit,1,0.4,escalation x2
+persistent,escalate,71,Contextual bandit,1,0.2,retry cost x3
+persistent,retry,34,Contextual bandit,1,0.2,retry cost x3
+persistent,switch,207,Contextual bandit,1,0.2,retry cost x3
+silent,retry,123,Contextual bandit,1,0.2,retry cost x3
+silent,switch,141,Contextual bandit,1,0.2,retry cost x3
+transient,escalate,1,Contextual bandit,1,0.2,retry cost x3
+transient,retry,172,Contextual bandit,1,0.2,retry cost x3
+transient,switch,341,Contextual bandit,1,0.2,retry cost x3
+persistent,escalate,156,Contextual bandit,1,0.4,retry cost x3
+persistent,retry,77,Contextual bandit,1,0.4,retry cost x3
+persistent,switch,485,Contextual bandit,1,0.4,retry cost x3
+silent,retry,251,Contextual bandit,1,0.4,retry cost x3
+silent,switch,307,Contextual bandit,1,0.4,retry cost x3
+transient,escalate,14,Contextual bandit,1,0.4,retry cost x3
+transient,retry,377,Contextual bandit,1,0.4,retry cost x3
+transient,switch,758,Contextual bandit,1,0.4,retry cost x3
+persistent,escalate,71,Contextual bandit,1,0.2,backup cost x3
+persistent,retry,34,Contextual bandit,1,0.2,backup cost x3
+persistent,switch,207,Contextual bandit,1,0.2,backup cost x3
+silent,retry,123,Contextual bandit,1,0.2,backup cost x3
+silent,switch,141,Contextual bandit,1,0.2,backup cost x3
+transient,escalate,1,Contextual bandit,1,0.2,backup cost x3
+transient,retry,172,Contextual bandit,1,0.2,backup cost x3
+transient,switch,341,Contextual bandit,1,0.2,backup cost x3
+persistent,escalate,156,Contextual bandit,1,0.4,backup cost x3
+persistent,retry,77,Contextual bandit,1,0.4,backup cost x3
+persistent,switch,485,Contextual bandit,1,0.4,backup cost x3
+silent,retry,251,Contextual bandit,1,0.4,backup cost x3
+silent,switch,307,Contextual bandit,1,0.4,backup cost x3
+transient,escalate,14,Contextual bandit,1,0.4,backup cost x3
+transient,retry,377,Contextual bandit,1,0.4,backup cost x3
+transient,switch,758,Contextual bandit,1,0.4,backup cost x3
+persistent,escalate,43,Random,2,0.1,default
+persistent,retry,36,Random,2,0.1,default
+persistent,stop,47,Random,2,0.1,default
+persistent,switch,31,Random,2,0.1,default
+silent,escalate,25,Random,2,0.1,default
+silent,retry,27,Random,2,0.1,default
+silent,stop,26,Random,2,0.1,default
+silent,switch,17,Random,2,0.1,default
+transient,escalate,63,Random,2,0.1,default
+transient,retry,64,Random,2,0.1,default
+transient,stop,50,Random,2,0.1,default
+transient,switch,37,Random,2,0.1,default
+persistent,escalate,71,Random,2,0.2,default
+persistent,retry,75,Random,2,0.2,default
+persistent,stop,80,Random,2,0.2,default
+persistent,switch,48,Random,2,0.2,default
+silent,escalate,46,Random,2,0.2,default
+silent,retry,42,Random,2,0.2,default
+silent,stop,43,Random,2,0.2,default
+silent,switch,35,Random,2,0.2,default
+transient,escalate,100,Random,2,0.2,default
+transient,retry,101,Random,2,0.2,default
+transient,stop,104,Random,2,0.2,default
+transient,switch,61,Random,2,0.2,default
+persistent,escalate,115,Random,2,0.4,default
+persistent,retry,125,Random,2,0.4,default
+persistent,stop,92,Random,2,0.4,default
+persistent,switch,61,Random,2,0.4,default
+silent,escalate,82,Random,2,0.4,default
+silent,retry,74,Random,2,0.4,default
+silent,stop,76,Random,2,0.4,default
+silent,switch,49,Random,2,0.4,default
+transient,escalate,158,Random,2,0.4,default
+transient,retry,177,Random,2,0.4,default
+transient,stop,163,Random,2,0.4,default
+transient,switch,90,Random,2,0.4,default
+persistent,escalate,80,Random,2,0.2,escalation x0.5
+persistent,retry,97,Random,2,0.2,escalation x0.5
+persistent,stop,77,Random,2,0.2,escalation x0.5
+persistent,switch,45,Random,2,0.2,escalation x0.5
+silent,escalate,53,Random,2,0.2,escalation x0.5
+silent,retry,44,Random,2,0.2,escalation x0.5
+silent,stop,50,Random,2,0.2,escalation x0.5
+silent,switch,28,Random,2,0.2,escalation x0.5
+transient,escalate,85,Random,2,0.2,escalation x0.5
+transient,retry,107,Random,2,0.2,escalation x0.5
+transient,stop,102,Random,2,0.2,escalation x0.5
+transient,switch,68,Random,2,0.2,escalation x0.5
+persistent,escalate,104,Random,2,0.4,escalation x0.5
+persistent,retry,85,Random,2,0.4,escalation x0.5
+persistent,stop,101,Random,2,0.4,escalation x0.5
+persistent,switch,53,Random,2,0.4,escalation x0.5
+silent,escalate,62,Random,2,0.4,escalation x0.5
+silent,retry,70,Random,2,0.4,escalation x0.5
+silent,stop,81,Random,2,0.4,escalation x0.5
+silent,switch,65,Random,2,0.4,escalation x0.5
+transient,escalate,140,Random,2,0.4,escalation x0.5
+transient,retry,157,Random,2,0.4,escalation x0.5
+transient,stop,193,Random,2,0.4,escalation x0.5
+transient,switch,134,Random,2,0.4,escalation x0.5
+persistent,escalate,67,Random,2,0.2,escalation x2
+persistent,retry,78,Random,2,0.2,escalation x2
+persistent,stop,80,Random,2,0.2,escalation x2
+persistent,switch,56,Random,2,0.2,escalation x2
+silent,escalate,43,Random,2,0.2,escalation x2
+silent,retry,53,Random,2,0.2,escalation x2
+silent,stop,49,Random,2,0.2,escalation x2
+silent,switch,28,Random,2,0.2,escalation x2
+transient,escalate,108,Random,2,0.2,escalation x2
+transient,retry,106,Random,2,0.2,escalation x2
+transient,stop,97,Random,2,0.2,escalation x2
+transient,switch,58,Random,2,0.2,escalation x2
+persistent,escalate,90,Random,2,0.4,escalation x2
+persistent,retry,87,Random,2,0.4,escalation x2
+persistent,stop,116,Random,2,0.4,escalation x2
+persistent,switch,69,Random,2,0.4,escalation x2
+silent,escalate,68,Random,2,0.4,escalation x2
+silent,retry,83,Random,2,0.4,escalation x2
+silent,stop,77,Random,2,0.4,escalation x2
+silent,switch,60,Random,2,0.4,escalation x2
+transient,escalate,166,Random,2,0.4,escalation x2
+transient,retry,158,Random,2,0.4,escalation x2
+transient,stop,143,Random,2,0.4,escalation x2
+transient,switch,140,Random,2,0.4,escalation x2
+persistent,escalate,65,Random,2,0.2,retry cost x3
+persistent,retry,74,Random,2,0.2,retry cost x3
+persistent,stop,79,Random,2,0.2,retry cost x3
+persistent,switch,49,Random,2,0.2,retry cost x3
+silent,escalate,45,Random,2,0.2,retry cost x3
+silent,retry,35,Random,2,0.2,retry cost x3
+silent,stop,51,Random,2,0.2,retry cost x3
+silent,switch,31,Random,2,0.2,retry cost x3
+transient,escalate,99,Random,2,0.2,retry cost x3
+transient,retry,94,Random,2,0.2,retry cost x3
+transient,stop,113,Random,2,0.2,retry cost x3
+transient,switch,63,Random,2,0.2,retry cost x3
+persistent,escalate,119,Random,2,0.4,retry cost x3
+persistent,retry,111,Random,2,0.4,retry cost x3
+persistent,stop,94,Random,2,0.4,retry cost x3
+persistent,switch,75,Random,2,0.4,retry cost x3
+silent,escalate,80,Random,2,0.4,retry cost x3
+silent,retry,71,Random,2,0.4,retry cost x3
+silent,stop,73,Random,2,0.4,retry cost x3
+silent,switch,40,Random,2,0.4,retry cost x3
+transient,escalate,169,Random,2,0.4,retry cost x3
+transient,retry,158,Random,2,0.4,retry cost x3
+transient,stop,162,Random,2,0.4,retry cost x3
+transient,switch,127,Random,2,0.4,retry cost x3
+persistent,escalate,80,Random,2,0.2,backup cost x3
+persistent,retry,62,Random,2,0.2,backup cost x3
+persistent,stop,68,Random,2,0.2,backup cost x3
+persistent,switch,53,Random,2,0.2,backup cost x3
+silent,escalate,41,Random,2,0.2,backup cost x3
+silent,retry,42,Random,2,0.2,backup cost x3
+silent,stop,42,Random,2,0.2,backup cost x3
+silent,switch,32,Random,2,0.2,backup cost x3
+transient,escalate,89,Random,2,0.2,backup cost x3
+transient,retry,105,Random,2,0.2,backup cost x3
+transient,stop,106,Random,2,0.2,backup cost x3
+transient,switch,71,Random,2,0.2,backup cost x3
+persistent,escalate,104,Random,2,0.4,backup cost x3
+persistent,retry,113,Random,2,0.4,backup cost x3
+persistent,stop,96,Random,2,0.4,backup cost x3
+persistent,switch,67,Random,2,0.4,backup cost x3
+silent,escalate,74,Random,2,0.4,backup cost x3
+silent,retry,86,Random,2,0.4,backup cost x3
+silent,stop,74,Random,2,0.4,backup cost x3
+silent,switch,48,Random,2,0.4,backup cost x3
+transient,escalate,166,Random,2,0.4,backup cost x3
+transient,retry,158,Random,2,0.4,backup cost x3
+transient,stop,159,Random,2,0.4,backup cost x3
+transient,switch,102,Random,2,0.4,backup cost x3
+persistent,retry,502,Always-retry,2,0.1,default
+persistent,stop,59,Always-retry,2,0.1,default
+silent,retry,184,Always-retry,2,0.1,default
+silent,stop,6,Always-retry,2,0.1,default
+transient,retry,272,Always-retry,2,0.1,default
+transient,stop,1,Always-retry,2,0.1,default
+persistent,retry,1014,Always-retry,2,0.2,default
+persistent,stop,124,Always-retry,2,0.2,default
+silent,retry,394,Always-retry,2,0.2,default
+silent,stop,14,Always-retry,2,0.2,default
+transient,retry,550,Always-retry,2,0.2,default
+persistent,retry,1668,Always-retry,2,0.4,default
+persistent,stop,220,Always-retry,2,0.4,default
+silent,retry,771,Always-retry,2,0.4,default
+silent,stop,27,Always-retry,2,0.4,default
+transient,retry,1141,Always-retry,2,0.4,default
+transient,stop,1,Always-retry,2,0.4,default
+persistent,retry,1014,Always-retry,2,0.2,escalation x0.5
+persistent,stop,124,Always-retry,2,0.2,escalation x0.5
+silent,retry,394,Always-retry,2,0.2,escalation x0.5
+silent,stop,14,Always-retry,2,0.2,escalation x0.5
+transient,retry,550,Always-retry,2,0.2,escalation x0.5
+persistent,retry,1668,Always-retry,2,0.4,escalation x0.5
+persistent,stop,220,Always-retry,2,0.4,escalation x0.5
+silent,retry,771,Always-retry,2,0.4,escalation x0.5
+silent,stop,27,Always-retry,2,0.4,escalation x0.5
+transient,retry,1141,Always-retry,2,0.4,escalation x0.5
+transient,stop,1,Always-retry,2,0.4,escalation x0.5
+persistent,retry,1014,Always-retry,2,0.2,escalation x2
+persistent,stop,124,Always-retry,2,0.2,escalation x2
+silent,retry,394,Always-retry,2,0.2,escalation x2
+silent,stop,14,Always-retry,2,0.2,escalation x2
+transient,retry,550,Always-retry,2,0.2,escalation x2
+persistent,retry,1668,Always-retry,2,0.4,escalation x2
+persistent,stop,220,Always-retry,2,0.4,escalation x2
+silent,retry,771,Always-retry,2,0.4,escalation x2
+silent,stop,27,Always-retry,2,0.4,escalation x2
+transient,retry,1141,Always-retry,2,0.4,escalation x2
+transient,stop,1,Always-retry,2,0.4,escalation x2
+persistent,retry,1014,Always-retry,2,0.2,retry cost x3
+persistent,stop,124,Always-retry,2,0.2,retry cost x3
+silent,retry,394,Always-retry,2,0.2,retry cost x3
+silent,stop,14,Always-retry,2,0.2,retry cost x3
+transient,retry,550,Always-retry,2,0.2,retry cost x3
+persistent,retry,1668,Always-retry,2,0.4,retry cost x3
+persistent,stop,220,Always-retry,2,0.4,retry cost x3
+silent,retry,771,Always-retry,2,0.4,retry cost x3
+silent,stop,27,Always-retry,2,0.4,retry cost x3
+transient,retry,1141,Always-retry,2,0.4,retry cost x3
+transient,stop,1,Always-retry,2,0.4,retry cost x3
+persistent,retry,1014,Always-retry,2,0.2,backup cost x3
+persistent,stop,124,Always-retry,2,0.2,backup cost x3
+silent,retry,394,Always-retry,2,0.2,backup cost x3
+silent,stop,14,Always-retry,2,0.2,backup cost x3
+transient,retry,550,Always-retry,2,0.2,backup cost x3
+persistent,retry,1668,Always-retry,2,0.4,backup cost x3
+persistent,stop,220,Always-retry,2,0.4,backup cost x3
+silent,retry,771,Always-retry,2,0.4,backup cost x3
+silent,stop,27,Always-retry,2,0.4,backup cost x3
+transient,retry,1141,Always-retry,2,0.4,backup cost x3
+transient,stop,1,Always-retry,2,0.4,backup cost x3
+persistent,escalate,35,Rule-based,2,0.1,default
+persistent,retry,256,Rule-based,2,0.1,default
+persistent,switch,68,Rule-based,2,0.1,default
+silent,escalate,7,Rule-based,2,0.1,default
+silent,retry,134,Rule-based,2,0.1,default
+silent,switch,16,Rule-based,2,0.1,default
+transient,escalate,6,Rule-based,2,0.1,default
+transient,retry,261,Rule-based,2,0.1,default
+transient,switch,7,Rule-based,2,0.1,default
+persistent,escalate,74,Rule-based,2,0.2,default
+persistent,retry,515,Rule-based,2,0.2,default
+persistent,switch,148,Rule-based,2,0.2,default
+silent,escalate,20,Rule-based,2,0.2,default
+silent,retry,285,Rule-based,2,0.2,default
+silent,switch,44,Rule-based,2,0.2,default
+transient,escalate,8,Rule-based,2,0.2,default
+transient,retry,534,Rule-based,2,0.2,default
+transient,switch,23,Rule-based,2,0.2,default
+persistent,escalate,160,Rule-based,2,0.4,default
+persistent,retry,893,Rule-based,2,0.4,default
+persistent,switch,250,Rule-based,2,0.4,default
+silent,escalate,55,Rule-based,2,0.4,default
+silent,retry,591,Rule-based,2,0.4,default
+silent,switch,84,Rule-based,2,0.4,default
+transient,escalate,39,Rule-based,2,0.4,default
+transient,retry,1111,Rule-based,2,0.4,default
+transient,switch,61,Rule-based,2,0.4,default
+persistent,escalate,74,Rule-based,2,0.2,escalation x0.5
+persistent,retry,515,Rule-based,2,0.2,escalation x0.5
+persistent,switch,148,Rule-based,2,0.2,escalation x0.5
+silent,escalate,20,Rule-based,2,0.2,escalation x0.5
+silent,retry,285,Rule-based,2,0.2,escalation x0.5
+silent,switch,44,Rule-based,2,0.2,escalation x0.5
+transient,escalate,8,Rule-based,2,0.2,escalation x0.5
+transient,retry,534,Rule-based,2,0.2,escalation x0.5
+transient,switch,23,Rule-based,2,0.2,escalation x0.5
+persistent,escalate,160,Rule-based,2,0.4,escalation x0.5
+persistent,retry,893,Rule-based,2,0.4,escalation x0.5
+persistent,switch,250,Rule-based,2,0.4,escalation x0.5
+silent,escalate,55,Rule-based,2,0.4,escalation x0.5
+silent,retry,591,Rule-based,2,0.4,escalation x0.5
+silent,switch,84,Rule-based,2,0.4,escalation x0.5
+transient,escalate,39,Rule-based,2,0.4,escalation x0.5
+transient,retry,1111,Rule-based,2,0.4,escalation x0.5
+transient,switch,61,Rule-based,2,0.4,escalation x0.5
+persistent,escalate,74,Rule-based,2,0.2,escalation x2
+persistent,retry,515,Rule-based,2,0.2,escalation x2
+persistent,switch,148,Rule-based,2,0.2,escalation x2
+silent,escalate,20,Rule-based,2,0.2,escalation x2
+silent,retry,285,Rule-based,2,0.2,escalation x2
+silent,switch,44,Rule-based,2,0.2,escalation x2
+transient,escalate,8,Rule-based,2,0.2,escalation x2
+transient,retry,534,Rule-based,2,0.2,escalation x2
+transient,switch,23,Rule-based,2,0.2,escalation x2
+persistent,escalate,160,Rule-based,2,0.4,escalation x2
+persistent,retry,893,Rule-based,2,0.4,escalation x2
+persistent,switch,250,Rule-based,2,0.4,escalation x2
+silent,escalate,55,Rule-based,2,0.4,escalation x2
+silent,retry,591,Rule-based,2,0.4,escalation x2
+silent,switch,84,Rule-based,2,0.4,escalation x2
+transient,escalate,39,Rule-based,2,0.4,escalation x2
+transient,retry,1111,Rule-based,2,0.4,escalation x2
+transient,switch,61,Rule-based,2,0.4,escalation x2
+persistent,escalate,74,Rule-based,2,0.2,retry cost x3
+persistent,retry,515,Rule-based,2,0.2,retry cost x3
+persistent,switch,148,Rule-based,2,0.2,retry cost x3
+silent,escalate,20,Rule-based,2,0.2,retry cost x3
+silent,retry,285,Rule-based,2,0.2,retry cost x3
+silent,switch,44,Rule-based,2,0.2,retry cost x3
+transient,escalate,8,Rule-based,2,0.2,retry cost x3
+transient,retry,534,Rule-based,2,0.2,retry cost x3
+transient,switch,23,Rule-based,2,0.2,retry cost x3
+persistent,escalate,160,Rule-based,2,0.4,retry cost x3
+persistent,retry,893,Rule-based,2,0.4,retry cost x3
+persistent,switch,250,Rule-based,2,0.4,retry cost x3
+silent,escalate,55,Rule-based,2,0.4,retry cost x3
+silent,retry,591,Rule-based,2,0.4,retry cost x3
+silent,switch,84,Rule-based,2,0.4,retry cost x3
+transient,escalate,39,Rule-based,2,0.4,retry cost x3
+transient,retry,1111,Rule-based,2,0.4,retry cost x3
+transient,switch,61,Rule-based,2,0.4,retry cost x3
+persistent,escalate,74,Rule-based,2,0.2,backup cost x3
+persistent,retry,515,Rule-based,2,0.2,backup cost x3
+persistent,switch,148,Rule-based,2,0.2,backup cost x3
+silent,escalate,20,Rule-based,2,0.2,backup cost x3
+silent,retry,285,Rule-based,2,0.2,backup cost x3
+silent,switch,44,Rule-based,2,0.2,backup cost x3
+transient,escalate,8,Rule-based,2,0.2,backup cost x3
+transient,retry,534,Rule-based,2,0.2,backup cost x3
+transient,switch,23,Rule-based,2,0.2,backup cost x3
+persistent,escalate,160,Rule-based,2,0.4,backup cost x3
+persistent,retry,893,Rule-based,2,0.4,backup cost x3
+persistent,switch,250,Rule-based,2,0.4,backup cost x3
+silent,escalate,55,Rule-based,2,0.4,backup cost x3
+silent,retry,591,Rule-based,2,0.4,backup cost x3
+silent,switch,84,Rule-based,2,0.4,backup cost x3
+transient,escalate,39,Rule-based,2,0.4,backup cost x3
+transient,retry,1111,Rule-based,2,0.4,backup cost x3
+transient,switch,61,Rule-based,2,0.4,backup cost x3
+persistent,retry,331,PPO (priced),2,0.1,default
+persistent,switch,82,PPO (priced),2,0.1,default
+silent,retry,181,PPO (priced),2,0.1,default
+silent,switch,10,PPO (priced),2,0.1,default
+transient,retry,280,PPO (priced),2,0.1,default
+transient,switch,6,PPO (priced),2,0.1,default
+persistent,retry,711,PPO (priced),2,0.2,default
+persistent,switch,212,PPO (priced),2,0.2,default
+silent,retry,378,PPO (priced),2,0.2,default
+silent,switch,40,PPO (priced),2,0.2,default
+transient,retry,565,PPO (priced),2,0.2,default
+transient,switch,17,PPO (priced),2,0.2,default
+persistent,retry,1494,PPO (priced),2,0.4,default
+persistent,switch,418,PPO (priced),2,0.4,default
+silent,retry,690,PPO (priced),2,0.4,default
+silent,switch,106,PPO (priced),2,0.4,default
+transient,retry,1306,PPO (priced),2,0.4,default
+transient,switch,51,PPO (priced),2,0.4,default
+persistent,retry,711,PPO (priced),2,0.2,escalation x0.5
+persistent,switch,212,PPO (priced),2,0.2,escalation x0.5
+silent,retry,378,PPO (priced),2,0.2,escalation x0.5
+silent,switch,40,PPO (priced),2,0.2,escalation x0.5
+transient,retry,565,PPO (priced),2,0.2,escalation x0.5
+transient,switch,17,PPO (priced),2,0.2,escalation x0.5
+persistent,retry,1494,PPO (priced),2,0.4,escalation x0.5
+persistent,switch,418,PPO (priced),2,0.4,escalation x0.5
+silent,retry,690,PPO (priced),2,0.4,escalation x0.5
+silent,switch,106,PPO (priced),2,0.4,escalation x0.5
+transient,retry,1306,PPO (priced),2,0.4,escalation x0.5
+transient,switch,51,PPO (priced),2,0.4,escalation x0.5
+persistent,retry,711,PPO (priced),2,0.2,escalation x2
+persistent,switch,212,PPO (priced),2,0.2,escalation x2
+silent,retry,378,PPO (priced),2,0.2,escalation x2
+silent,switch,40,PPO (priced),2,0.2,escalation x2
+transient,retry,565,PPO (priced),2,0.2,escalation x2
+transient,switch,17,PPO (priced),2,0.2,escalation x2
+persistent,retry,1494,PPO (priced),2,0.4,escalation x2
+persistent,switch,418,PPO (priced),2,0.4,escalation x2
+silent,retry,690,PPO (priced),2,0.4,escalation x2
+silent,switch,106,PPO (priced),2,0.4,escalation x2
+transient,retry,1306,PPO (priced),2,0.4,escalation x2
+transient,switch,51,PPO (priced),2,0.4,escalation x2
+persistent,retry,561,PPO (priced),2,0.2,retry cost x3
+persistent,switch,216,PPO (priced),2,0.2,retry cost x3
+silent,retry,334,PPO (priced),2,0.2,retry cost x3
+silent,switch,47,PPO (priced),2,0.2,retry cost x3
+transient,retry,576,PPO (priced),2,0.2,retry cost x3
+transient,switch,23,PPO (priced),2,0.2,retry cost x3
+persistent,retry,1367,PPO (priced),2,0.4,retry cost x3
+persistent,switch,430,PPO (priced),2,0.4,retry cost x3
+silent,retry,715,PPO (priced),2,0.4,retry cost x3
+silent,switch,113,PPO (priced),2,0.4,retry cost x3
+transient,retry,1263,PPO (priced),2,0.4,retry cost x3
+transient,switch,80,PPO (priced),2,0.4,retry cost x3
+persistent,retry,606,PPO (priced),2,0.2,backup cost x3
+persistent,switch,223,PPO (priced),2,0.2,backup cost x3
+silent,retry,361,PPO (priced),2,0.2,backup cost x3
+silent,switch,40,PPO (priced),2,0.2,backup cost x3
+transient,retry,572,PPO (priced),2,0.2,backup cost x3
+transient,switch,12,PPO (priced),2,0.2,backup cost x3
+persistent,retry,1477,PPO (priced),2,0.4,backup cost x3
+persistent,switch,406,PPO (priced),2,0.4,backup cost x3
+silent,retry,704,PPO (priced),2,0.4,backup cost x3
+silent,switch,104,PPO (priced),2,0.4,backup cost x3
+transient,retry,1311,PPO (priced),2,0.4,backup cost x3
+transient,switch,65,PPO (priced),2,0.4,backup cost x3
+persistent,retry,317,DQN (priced),2,0.1,default
+persistent,switch,93,DQN (priced),2,0.1,default
+silent,retry,152,DQN (priced),2,0.1,default
+silent,switch,21,DQN (priced),2,0.1,default
+transient,retry,254,DQN (priced),2,0.1,default
+transient,switch,24,DQN (priced),2,0.1,default
+persistent,escalate,1,DQN (priced),2,0.2,default
+persistent,retry,624,DQN (priced),2,0.2,default
+persistent,switch,215,DQN (priced),2,0.2,default
+silent,retry,342,DQN (priced),2,0.2,default
+silent,switch,57,DQN (priced),2,0.2,default
+transient,retry,543,DQN (priced),2,0.2,default
+transient,switch,50,DQN (priced),2,0.2,default
+persistent,retry,1291,DQN (priced),2,0.4,default
+persistent,switch,451,DQN (priced),2,0.4,default
+silent,retry,677,DQN (priced),2,0.4,default
+silent,switch,127,DQN (priced),2,0.4,default
+transient,retry,1161,DQN (priced),2,0.4,default
+transient,switch,145,DQN (priced),2,0.4,default
+persistent,escalate,1,DQN (priced),2,0.2,escalation x0.5
+persistent,retry,624,DQN (priced),2,0.2,escalation x0.5
+persistent,switch,215,DQN (priced),2,0.2,escalation x0.5
+silent,retry,342,DQN (priced),2,0.2,escalation x0.5
+silent,switch,57,DQN (priced),2,0.2,escalation x0.5
+transient,retry,543,DQN (priced),2,0.2,escalation x0.5
+transient,switch,50,DQN (priced),2,0.2,escalation x0.5
+persistent,retry,1291,DQN (priced),2,0.4,escalation x0.5
+persistent,switch,451,DQN (priced),2,0.4,escalation x0.5
+silent,retry,677,DQN (priced),2,0.4,escalation x0.5
+silent,switch,127,DQN (priced),2,0.4,escalation x0.5
+transient,retry,1161,DQN (priced),2,0.4,escalation x0.5
+transient,switch,145,DQN (priced),2,0.4,escalation x0.5
+persistent,escalate,1,DQN (priced),2,0.2,escalation x2
+persistent,retry,624,DQN (priced),2,0.2,escalation x2
+persistent,switch,215,DQN (priced),2,0.2,escalation x2
+silent,retry,342,DQN (priced),2,0.2,escalation x2
+silent,switch,57,DQN (priced),2,0.2,escalation x2
+transient,retry,543,DQN (priced),2,0.2,escalation x2
+transient,switch,50,DQN (priced),2,0.2,escalation x2
+persistent,retry,1291,DQN (priced),2,0.4,escalation x2
+persistent,switch,451,DQN (priced),2,0.4,escalation x2
+silent,retry,677,DQN (priced),2,0.4,escalation x2
+silent,switch,127,DQN (priced),2,0.4,escalation x2
+transient,retry,1161,DQN (priced),2,0.4,escalation x2
+transient,switch,145,DQN (priced),2,0.4,escalation x2
+persistent,escalate,1,DQN (priced),2,0.2,retry cost x3
+persistent,retry,772,DQN (priced),2,0.2,retry cost x3
+persistent,switch,203,DQN (priced),2,0.2,retry cost x3
+silent,retry,349,DQN (priced),2,0.2,retry cost x3
+silent,switch,52,DQN (priced),2,0.2,retry cost x3
+transient,retry,521,DQN (priced),2,0.2,retry cost x3
+transient,switch,54,DQN (priced),2,0.2,retry cost x3
+persistent,escalate,6,DQN (priced),2,0.4,retry cost x3
+persistent,retry,1391,DQN (priced),2,0.4,retry cost x3
+persistent,switch,441,DQN (priced),2,0.4,retry cost x3
+silent,retry,740,DQN (priced),2,0.4,retry cost x3
+silent,switch,129,DQN (priced),2,0.4,retry cost x3
+transient,retry,1162,DQN (priced),2,0.4,retry cost x3
+transient,switch,137,DQN (priced),2,0.4,retry cost x3
+persistent,escalate,2,DQN (priced),2,0.2,backup cost x3
+persistent,retry,685,DQN (priced),2,0.2,backup cost x3
+persistent,switch,210,DQN (priced),2,0.2,backup cost x3
+silent,retry,336,DQN (priced),2,0.2,backup cost x3
+silent,switch,56,DQN (priced),2,0.2,backup cost x3
+transient,retry,538,DQN (priced),2,0.2,backup cost x3
+transient,switch,55,DQN (priced),2,0.2,backup cost x3
+persistent,retry,1600,DQN (priced),2,0.4,backup cost x3
+persistent,switch,419,DQN (priced),2,0.4,backup cost x3
+silent,retry,651,DQN (priced),2,0.4,backup cost x3
+silent,switch,141,DQN (priced),2,0.4,backup cost x3
+transient,retry,1174,DQN (priced),2,0.4,backup cost x3
+transient,switch,151,DQN (priced),2,0.4,backup cost x3
+persistent,retry,323,PPO (unpriced),2,0.1,default
+persistent,switch,101,PPO (unpriced),2,0.1,default
+silent,retry,84,PPO (unpriced),2,0.1,default
+silent,switch,55,PPO (unpriced),2,0.1,default
+transient,retry,84,PPO (unpriced),2,0.1,default
+transient,switch,165,PPO (unpriced),2,0.1,default
+persistent,retry,645,PPO (unpriced),2,0.2,default
+persistent,switch,201,PPO (unpriced),2,0.2,default
+silent,retry,161,PPO (unpriced),2,0.2,default
+silent,switch,138,PPO (unpriced),2,0.2,default
+transient,retry,177,PPO (unpriced),2,0.2,default
+transient,switch,358,PPO (unpriced),2,0.2,default
+persistent,retry,1281,PPO (unpriced),2,0.4,default
+persistent,switch,460,PPO (unpriced),2,0.4,default
+silent,retry,274,PPO (unpriced),2,0.4,default
+silent,switch,311,PPO (unpriced),2,0.4,default
+transient,retry,441,PPO (unpriced),2,0.4,default
+transient,switch,777,PPO (unpriced),2,0.4,default
+persistent,retry,645,PPO (unpriced),2,0.2,escalation x0.5
+persistent,switch,201,PPO (unpriced),2,0.2,escalation x0.5
+silent,retry,161,PPO (unpriced),2,0.2,escalation x0.5
+silent,switch,138,PPO (unpriced),2,0.2,escalation x0.5
+transient,retry,177,PPO (unpriced),2,0.2,escalation x0.5
+transient,switch,358,PPO (unpriced),2,0.2,escalation x0.5
+persistent,retry,1281,PPO (unpriced),2,0.4,escalation x0.5
+persistent,switch,460,PPO (unpriced),2,0.4,escalation x0.5
+silent,retry,274,PPO (unpriced),2,0.4,escalation x0.5
+silent,switch,311,PPO (unpriced),2,0.4,escalation x0.5
+transient,retry,441,PPO (unpriced),2,0.4,escalation x0.5
+transient,switch,777,PPO (unpriced),2,0.4,escalation x0.5
+persistent,retry,645,PPO (unpriced),2,0.2,escalation x2
+persistent,switch,201,PPO (unpriced),2,0.2,escalation x2
+silent,retry,161,PPO (unpriced),2,0.2,escalation x2
+silent,switch,138,PPO (unpriced),2,0.2,escalation x2
+transient,retry,177,PPO (unpriced),2,0.2,escalation x2
+transient,switch,358,PPO (unpriced),2,0.2,escalation x2
+persistent,retry,1281,PPO (unpriced),2,0.4,escalation x2
+persistent,switch,460,PPO (unpriced),2,0.4,escalation x2
+silent,retry,274,PPO (unpriced),2,0.4,escalation x2
+silent,switch,311,PPO (unpriced),2,0.4,escalation x2
+transient,retry,441,PPO (unpriced),2,0.4,escalation x2
+transient,switch,777,PPO (unpriced),2,0.4,escalation x2
+persistent,retry,645,PPO (unpriced),2,0.2,retry cost x3
+persistent,switch,201,PPO (unpriced),2,0.2,retry cost x3
+silent,retry,161,PPO (unpriced),2,0.2,retry cost x3
+silent,switch,138,PPO (unpriced),2,0.2,retry cost x3
+transient,retry,177,PPO (unpriced),2,0.2,retry cost x3
+transient,switch,358,PPO (unpriced),2,0.2,retry cost x3
+persistent,retry,1281,PPO (unpriced),2,0.4,retry cost x3
+persistent,switch,460,PPO (unpriced),2,0.4,retry cost x3
+silent,retry,274,PPO (unpriced),2,0.4,retry cost x3
+silent,switch,311,PPO (unpriced),2,0.4,retry cost x3
+transient,retry,441,PPO (unpriced),2,0.4,retry cost x3
+transient,switch,777,PPO (unpriced),2,0.4,retry cost x3
+persistent,retry,645,PPO (unpriced),2,0.2,backup cost x3
+persistent,switch,201,PPO (unpriced),2,0.2,backup cost x3
+silent,retry,161,PPO (unpriced),2,0.2,backup cost x3
+silent,switch,138,PPO (unpriced),2,0.2,backup cost x3
+transient,retry,177,PPO (unpriced),2,0.2,backup cost x3
+transient,switch,358,PPO (unpriced),2,0.2,backup cost x3
+persistent,retry,1281,PPO (unpriced),2,0.4,backup cost x3
+persistent,switch,460,PPO (unpriced),2,0.4,backup cost x3
+silent,retry,274,PPO (unpriced),2,0.4,backup cost x3
+silent,switch,311,PPO (unpriced),2,0.4,backup cost x3
+transient,retry,441,PPO (unpriced),2,0.4,backup cost x3
+transient,switch,777,PPO (unpriced),2,0.4,backup cost x3
+persistent,escalate,38,Contextual bandit,2,0.1,default
+persistent,retry,26,Contextual bandit,2,0.1,default
+persistent,switch,99,Contextual bandit,2,0.1,default
+silent,retry,51,Contextual bandit,2,0.1,default
+silent,switch,63,Contextual bandit,2,0.1,default
+transient,escalate,1,Contextual bandit,2,0.1,default
+transient,retry,104,Contextual bandit,2,0.1,default
+transient,switch,153,Contextual bandit,2,0.1,default
+persistent,escalate,61,Contextual bandit,2,0.2,default
+persistent,retry,56,Contextual bandit,2,0.2,default
+persistent,switch,215,Contextual bandit,2,0.2,default
+silent,retry,157,Contextual bandit,2,0.2,default
+silent,switch,138,Contextual bandit,2,0.2,default
+transient,escalate,1,Contextual bandit,2,0.2,default
+transient,retry,197,Contextual bandit,2,0.2,default
+transient,switch,321,Contextual bandit,2,0.2,default
+persistent,escalate,125,Contextual bandit,2,0.4,default
+persistent,retry,86,Contextual bandit,2,0.4,default
+persistent,switch,458,Contextual bandit,2,0.4,default
+silent,retry,275,Contextual bandit,2,0.4,default
+silent,switch,323,Contextual bandit,2,0.4,default
+transient,escalate,4,Contextual bandit,2,0.4,default
+transient,retry,406,Contextual bandit,2,0.4,default
+transient,switch,766,Contextual bandit,2,0.4,default
+persistent,escalate,61,Contextual bandit,2,0.2,escalation x0.5
+persistent,retry,56,Contextual bandit,2,0.2,escalation x0.5
+persistent,switch,215,Contextual bandit,2,0.2,escalation x0.5
+silent,retry,157,Contextual bandit,2,0.2,escalation x0.5
+silent,switch,138,Contextual bandit,2,0.2,escalation x0.5
+transient,escalate,1,Contextual bandit,2,0.2,escalation x0.5
+transient,retry,197,Contextual bandit,2,0.2,escalation x0.5
+transient,switch,321,Contextual bandit,2,0.2,escalation x0.5
+persistent,escalate,125,Contextual bandit,2,0.4,escalation x0.5
+persistent,retry,86,Contextual bandit,2,0.4,escalation x0.5
+persistent,switch,458,Contextual bandit,2,0.4,escalation x0.5
+silent,retry,275,Contextual bandit,2,0.4,escalation x0.5
+silent,switch,323,Contextual bandit,2,0.4,escalation x0.5
+transient,escalate,4,Contextual bandit,2,0.4,escalation x0.5
+transient,retry,406,Contextual bandit,2,0.4,escalation x0.5
+transient,switch,766,Contextual bandit,2,0.4,escalation x0.5
+persistent,escalate,61,Contextual bandit,2,0.2,escalation x2
+persistent,retry,56,Contextual bandit,2,0.2,escalation x2
+persistent,switch,215,Contextual bandit,2,0.2,escalation x2
+silent,retry,157,Contextual bandit,2,0.2,escalation x2
+silent,switch,138,Contextual bandit,2,0.2,escalation x2
+transient,escalate,1,Contextual bandit,2,0.2,escalation x2
+transient,retry,197,Contextual bandit,2,0.2,escalation x2
+transient,switch,321,Contextual bandit,2,0.2,escalation x2
+persistent,escalate,125,Contextual bandit,2,0.4,escalation x2
+persistent,retry,86,Contextual bandit,2,0.4,escalation x2
+persistent,switch,458,Contextual bandit,2,0.4,escalation x2
+silent,retry,275,Contextual bandit,2,0.4,escalation x2
+silent,switch,323,Contextual bandit,2,0.4,escalation x2
+transient,escalate,4,Contextual bandit,2,0.4,escalation x2
+transient,retry,406,Contextual bandit,2,0.4,escalation x2
+transient,switch,766,Contextual bandit,2,0.4,escalation x2
+persistent,escalate,61,Contextual bandit,2,0.2,retry cost x3
+persistent,retry,56,Contextual bandit,2,0.2,retry cost x3
+persistent,switch,215,Contextual bandit,2,0.2,retry cost x3
+silent,retry,157,Contextual bandit,2,0.2,retry cost x3
+silent,switch,138,Contextual bandit,2,0.2,retry cost x3
+transient,escalate,1,Contextual bandit,2,0.2,retry cost x3
+transient,retry,197,Contextual bandit,2,0.2,retry cost x3
+transient,switch,321,Contextual bandit,2,0.2,retry cost x3
+persistent,escalate,125,Contextual bandit,2,0.4,retry cost x3
+persistent,retry,86,Contextual bandit,2,0.4,retry cost x3
+persistent,switch,458,Contextual bandit,2,0.4,retry cost x3
+silent,retry,275,Contextual bandit,2,0.4,retry cost x3
+silent,switch,323,Contextual bandit,2,0.4,retry cost x3
+transient,escalate,4,Contextual bandit,2,0.4,retry cost x3
+transient,retry,406,Contextual bandit,2,0.4,retry cost x3
+transient,switch,766,Contextual bandit,2,0.4,retry cost x3
+persistent,escalate,61,Contextual bandit,2,0.2,backup cost x3
+persistent,retry,56,Contextual bandit,2,0.2,backup cost x3
+persistent,switch,215,Contextual bandit,2,0.2,backup cost x3
+silent,retry,157,Contextual bandit,2,0.2,backup cost x3
+silent,switch,138,Contextual bandit,2,0.2,backup cost x3
+transient,escalate,1,Contextual bandit,2,0.2,backup cost x3
+transient,retry,197,Contextual bandit,2,0.2,backup cost x3
+transient,switch,321,Contextual bandit,2,0.2,backup cost x3
+persistent,escalate,125,Contextual bandit,2,0.4,backup cost x3
+persistent,retry,86,Contextual bandit,2,0.4,backup cost x3
+persistent,switch,458,Contextual bandit,2,0.4,backup cost x3
+silent,retry,275,Contextual bandit,2,0.4,backup cost x3
+silent,switch,323,Contextual bandit,2,0.4,backup cost x3
+transient,escalate,4,Contextual bandit,2,0.4,backup cost x3
+transient,retry,406,Contextual bandit,2,0.4,backup cost x3
+transient,switch,766,Contextual bandit,2,0.4,backup cost x3
+persistent,escalate,48,Random,3,0.1,default
+persistent,retry,44,Random,3,0.1,default
+persistent,stop,35,Random,3,0.1,default
+persistent,switch,21,Random,3,0.1,default
+silent,escalate,29,Random,3,0.1,default
+silent,retry,31,Random,3,0.1,default
+silent,stop,19,Random,3,0.1,default
+silent,switch,13,Random,3,0.1,default
+transient,escalate,68,Random,3,0.1,default
+transient,retry,57,Random,3,0.1,default
+transient,stop,50,Random,3,0.1,default
+transient,switch,30,Random,3,0.1,default
+persistent,escalate,65,Random,3,0.2,default
+persistent,retry,60,Random,3,0.2,default
+persistent,stop,64,Random,3,0.2,default
+persistent,switch,40,Random,3,0.2,default
+silent,escalate,45,Random,3,0.2,default
+silent,retry,55,Random,3,0.2,default
+silent,stop,37,Random,3,0.2,default
+silent,switch,31,Random,3,0.2,default
+transient,escalate,114,Random,3,0.2,default
+transient,retry,112,Random,3,0.2,default
+transient,stop,83,Random,3,0.2,default
+transient,switch,76,Random,3,0.2,default
+persistent,escalate,115,Random,3,0.4,default
+persistent,retry,139,Random,3,0.4,default
+persistent,stop,126,Random,3,0.4,default
+persistent,switch,82,Random,3,0.4,default
+silent,escalate,56,Random,3,0.4,default
+silent,retry,69,Random,3,0.4,default
+silent,stop,76,Random,3,0.4,default
+silent,switch,50,Random,3,0.4,default
+transient,escalate,134,Random,3,0.4,default
+transient,retry,176,Random,3,0.4,default
+transient,stop,170,Random,3,0.4,default
+transient,switch,104,Random,3,0.4,default
+persistent,escalate,66,Random,3,0.2,escalation x0.5
+persistent,retry,51,Random,3,0.2,escalation x0.5
+persistent,stop,65,Random,3,0.2,escalation x0.5
+persistent,switch,35,Random,3,0.2,escalation x0.5
+silent,escalate,46,Random,3,0.2,escalation x0.5
+silent,retry,50,Random,3,0.2,escalation x0.5
+silent,stop,35,Random,3,0.2,escalation x0.5
+silent,switch,28,Random,3,0.2,escalation x0.5
+transient,escalate,118,Random,3,0.2,escalation x0.5
+transient,retry,110,Random,3,0.2,escalation x0.5
+transient,stop,92,Random,3,0.2,escalation x0.5
+transient,switch,59,Random,3,0.2,escalation x0.5
+persistent,escalate,122,Random,3,0.4,escalation x0.5
+persistent,retry,108,Random,3,0.4,escalation x0.5
+persistent,stop,129,Random,3,0.4,escalation x0.5
+persistent,switch,79,Random,3,0.4,escalation x0.5
+silent,escalate,69,Random,3,0.4,escalation x0.5
+silent,retry,63,Random,3,0.4,escalation x0.5
+silent,stop,55,Random,3,0.4,escalation x0.5
+silent,switch,55,Random,3,0.4,escalation x0.5
+transient,escalate,146,Random,3,0.4,escalation x0.5
+transient,retry,174,Random,3,0.4,escalation x0.5
+transient,stop,158,Random,3,0.4,escalation x0.5
+transient,switch,114,Random,3,0.4,escalation x0.5
+persistent,escalate,71,Random,3,0.2,escalation x2
+persistent,retry,65,Random,3,0.2,escalation x2
+persistent,stop,59,Random,3,0.2,escalation x2
+persistent,switch,38,Random,3,0.2,escalation x2
+silent,escalate,50,Random,3,0.2,escalation x2
+silent,retry,34,Random,3,0.2,escalation x2
+silent,stop,42,Random,3,0.2,escalation x2
+silent,switch,34,Random,3,0.2,escalation x2
+transient,escalate,104,Random,3,0.2,escalation x2
+transient,retry,99,Random,3,0.2,escalation x2
+transient,stop,106,Random,3,0.2,escalation x2
+transient,switch,73,Random,3,0.2,escalation x2
+persistent,escalate,107,Random,3,0.4,escalation x2
+persistent,retry,110,Random,3,0.4,escalation x2
+persistent,stop,112,Random,3,0.4,escalation x2
+persistent,switch,73,Random,3,0.4,escalation x2
+silent,escalate,71,Random,3,0.4,escalation x2
+silent,retry,61,Random,3,0.4,escalation x2
+silent,stop,70,Random,3,0.4,escalation x2
+silent,switch,34,Random,3,0.4,escalation x2
+transient,escalate,172,Random,3,0.4,escalation x2
+transient,retry,154,Random,3,0.4,escalation x2
+transient,stop,160,Random,3,0.4,escalation x2
+transient,switch,85,Random,3,0.4,escalation x2
+persistent,escalate,59,Random,3,0.2,retry cost x3
+persistent,retry,72,Random,3,0.2,retry cost x3
+persistent,stop,76,Random,3,0.2,retry cost x3
+persistent,switch,36,Random,3,0.2,retry cost x3
+silent,escalate,42,Random,3,0.2,retry cost x3
+silent,retry,54,Random,3,0.2,retry cost x3
+silent,stop,40,Random,3,0.2,retry cost x3
+silent,switch,34,Random,3,0.2,retry cost x3
+transient,escalate,110,Random,3,0.2,retry cost x3
+transient,retry,111,Random,3,0.2,retry cost x3
+transient,stop,98,Random,3,0.2,retry cost x3
+transient,switch,54,Random,3,0.2,retry cost x3
+persistent,escalate,125,Random,3,0.4,retry cost x3
+persistent,retry,131,Random,3,0.4,retry cost x3
+persistent,stop,117,Random,3,0.4,retry cost x3
+persistent,switch,59,Random,3,0.4,retry cost x3
+silent,escalate,53,Random,3,0.4,retry cost x3
+silent,retry,61,Random,3,0.4,retry cost x3
+silent,stop,71,Random,3,0.4,retry cost x3
+silent,switch,46,Random,3,0.4,retry cost x3
+transient,escalate,157,Random,3,0.4,retry cost x3
+transient,retry,165,Random,3,0.4,retry cost x3
+transient,stop,155,Random,3,0.4,retry cost x3
+transient,switch,100,Random,3,0.4,retry cost x3
+persistent,escalate,65,Random,3,0.2,backup cost x3
+persistent,retry,57,Random,3,0.2,backup cost x3
+persistent,stop,58,Random,3,0.2,backup cost x3
+persistent,switch,42,Random,3,0.2,backup cost x3
+silent,escalate,49,Random,3,0.2,backup cost x3
+silent,retry,40,Random,3,0.2,backup cost x3
+silent,stop,44,Random,3,0.2,backup cost x3
+silent,switch,24,Random,3,0.2,backup cost x3
+transient,escalate,102,Random,3,0.2,backup cost x3
+transient,retry,100,Random,3,0.2,backup cost x3
+transient,stop,105,Random,3,0.2,backup cost x3
+transient,switch,69,Random,3,0.2,backup cost x3
+persistent,escalate,123,Random,3,0.4,backup cost x3
+persistent,retry,116,Random,3,0.4,backup cost x3
+persistent,stop,106,Random,3,0.4,backup cost x3
+persistent,switch,74,Random,3,0.4,backup cost x3
+silent,escalate,69,Random,3,0.4,backup cost x3
+silent,retry,65,Random,3,0.4,backup cost x3
+silent,stop,76,Random,3,0.4,backup cost x3
+silent,switch,37,Random,3,0.4,backup cost x3
+transient,escalate,161,Random,3,0.4,backup cost x3
+transient,retry,147,Random,3,0.4,backup cost x3
+transient,stop,144,Random,3,0.4,backup cost x3
+transient,switch,103,Random,3,0.4,backup cost x3
+persistent,retry,438,Always-retry,3,0.1,default
+persistent,stop,55,Always-retry,3,0.1,default
+silent,retry,162,Always-retry,3,0.1,default
+silent,stop,1,Always-retry,3,0.1,default
+transient,retry,293,Always-retry,3,0.1,default
+persistent,retry,888,Always-retry,3,0.2,default
+persistent,stop,120,Always-retry,3,0.2,default
+silent,retry,353,Always-retry,3,0.2,default
+silent,stop,9,Always-retry,3,0.2,default
+transient,retry,561,Always-retry,3,0.2,default
+transient,stop,3,Always-retry,3,0.2,default
+persistent,retry,1752,Always-retry,3,0.4,default
+persistent,stop,243,Always-retry,3,0.4,default
+silent,retry,695,Always-retry,3,0.4,default
+silent,stop,26,Always-retry,3,0.4,default
+transient,retry,1104,Always-retry,3,0.4,default
+transient,stop,4,Always-retry,3,0.4,default
+persistent,retry,888,Always-retry,3,0.2,escalation x0.5
+persistent,stop,120,Always-retry,3,0.2,escalation x0.5
+silent,retry,353,Always-retry,3,0.2,escalation x0.5
+silent,stop,9,Always-retry,3,0.2,escalation x0.5
+transient,retry,561,Always-retry,3,0.2,escalation x0.5
+transient,stop,3,Always-retry,3,0.2,escalation x0.5
+persistent,retry,1752,Always-retry,3,0.4,escalation x0.5
+persistent,stop,243,Always-retry,3,0.4,escalation x0.5
+silent,retry,695,Always-retry,3,0.4,escalation x0.5
+silent,stop,26,Always-retry,3,0.4,escalation x0.5
+transient,retry,1104,Always-retry,3,0.4,escalation x0.5
+transient,stop,4,Always-retry,3,0.4,escalation x0.5
+persistent,retry,888,Always-retry,3,0.2,escalation x2
+persistent,stop,120,Always-retry,3,0.2,escalation x2
+silent,retry,353,Always-retry,3,0.2,escalation x2
+silent,stop,9,Always-retry,3,0.2,escalation x2
+transient,retry,561,Always-retry,3,0.2,escalation x2
+transient,stop,3,Always-retry,3,0.2,escalation x2
+persistent,retry,1752,Always-retry,3,0.4,escalation x2
+persistent,stop,243,Always-retry,3,0.4,escalation x2
+silent,retry,695,Always-retry,3,0.4,escalation x2
+silent,stop,26,Always-retry,3,0.4,escalation x2
+transient,retry,1104,Always-retry,3,0.4,escalation x2
+transient,stop,4,Always-retry,3,0.4,escalation x2
+persistent,retry,888,Always-retry,3,0.2,retry cost x3
+persistent,stop,120,Always-retry,3,0.2,retry cost x3
+silent,retry,353,Always-retry,3,0.2,retry cost x3
+silent,stop,9,Always-retry,3,0.2,retry cost x3
+transient,retry,561,Always-retry,3,0.2,retry cost x3
+transient,stop,3,Always-retry,3,0.2,retry cost x3
+persistent,retry,1752,Always-retry,3,0.4,retry cost x3
+persistent,stop,243,Always-retry,3,0.4,retry cost x3
+silent,retry,695,Always-retry,3,0.4,retry cost x3
+silent,stop,26,Always-retry,3,0.4,retry cost x3
+transient,retry,1104,Always-retry,3,0.4,retry cost x3
+transient,stop,4,Always-retry,3,0.4,retry cost x3
+persistent,retry,888,Always-retry,3,0.2,backup cost x3
+persistent,stop,120,Always-retry,3,0.2,backup cost x3
+silent,retry,353,Always-retry,3,0.2,backup cost x3
+silent,stop,9,Always-retry,3,0.2,backup cost x3
+transient,retry,561,Always-retry,3,0.2,backup cost x3
+transient,stop,3,Always-retry,3,0.2,backup cost x3
+persistent,retry,1752,Always-retry,3,0.4,backup cost x3
+persistent,stop,243,Always-retry,3,0.4,backup cost x3
+silent,retry,695,Always-retry,3,0.4,backup cost x3
+silent,stop,26,Always-retry,3,0.4,backup cost x3
+transient,retry,1104,Always-retry,3,0.4,backup cost x3
+transient,stop,4,Always-retry,3,0.4,backup cost x3
+persistent,escalate,33,Rule-based,3,0.1,default
+persistent,retry,224,Rule-based,3,0.1,default
+persistent,switch,56,Rule-based,3,0.1,default
+silent,escalate,8,Rule-based,3,0.1,default
+silent,retry,131,Rule-based,3,0.1,default
+silent,switch,13,Rule-based,3,0.1,default
+transient,escalate,4,Rule-based,3,0.1,default
+transient,retry,288,Rule-based,3,0.1,default
+transient,switch,6,Rule-based,3,0.1,default
+persistent,escalate,74,Rule-based,3,0.2,default
+persistent,retry,443,Rule-based,3,0.2,default
+persistent,switch,128,Rule-based,3,0.2,default
+silent,escalate,17,Rule-based,3,0.2,default
+silent,retry,246,Rule-based,3,0.2,default
+silent,switch,38,Rule-based,3,0.2,default
+transient,escalate,8,Rule-based,3,0.2,default
+transient,retry,545,Rule-based,3,0.2,default
+transient,switch,15,Rule-based,3,0.2,default
+persistent,escalate,168,Rule-based,3,0.4,default
+persistent,retry,892,Rule-based,3,0.4,default
+persistent,switch,278,Rule-based,3,0.4,default
+silent,escalate,45,Rule-based,3,0.4,default
+silent,retry,524,Rule-based,3,0.4,default
+silent,switch,91,Rule-based,3,0.4,default
+transient,escalate,43,Rule-based,3,0.4,default
+transient,retry,1083,Rule-based,3,0.4,default
+transient,switch,57,Rule-based,3,0.4,default
+persistent,escalate,74,Rule-based,3,0.2,escalation x0.5
+persistent,retry,443,Rule-based,3,0.2,escalation x0.5
+persistent,switch,128,Rule-based,3,0.2,escalation x0.5
+silent,escalate,17,Rule-based,3,0.2,escalation x0.5
+silent,retry,246,Rule-based,3,0.2,escalation x0.5
+silent,switch,38,Rule-based,3,0.2,escalation x0.5
+transient,escalate,8,Rule-based,3,0.2,escalation x0.5
+transient,retry,545,Rule-based,3,0.2,escalation x0.5
+transient,switch,15,Rule-based,3,0.2,escalation x0.5
+persistent,escalate,168,Rule-based,3,0.4,escalation x0.5
+persistent,retry,892,Rule-based,3,0.4,escalation x0.5
+persistent,switch,278,Rule-based,3,0.4,escalation x0.5
+silent,escalate,45,Rule-based,3,0.4,escalation x0.5
+silent,retry,524,Rule-based,3,0.4,escalation x0.5
+silent,switch,91,Rule-based,3,0.4,escalation x0.5
+transient,escalate,43,Rule-based,3,0.4,escalation x0.5
+transient,retry,1083,Rule-based,3,0.4,escalation x0.5
+transient,switch,57,Rule-based,3,0.4,escalation x0.5
+persistent,escalate,74,Rule-based,3,0.2,escalation x2
+persistent,retry,443,Rule-based,3,0.2,escalation x2
+persistent,switch,128,Rule-based,3,0.2,escalation x2
+silent,escalate,17,Rule-based,3,0.2,escalation x2
+silent,retry,246,Rule-based,3,0.2,escalation x2
+silent,switch,38,Rule-based,3,0.2,escalation x2
+transient,escalate,8,Rule-based,3,0.2,escalation x2
+transient,retry,545,Rule-based,3,0.2,escalation x2
+transient,switch,15,Rule-based,3,0.2,escalation x2
+persistent,escalate,168,Rule-based,3,0.4,escalation x2
+persistent,retry,892,Rule-based,3,0.4,escalation x2
+persistent,switch,278,Rule-based,3,0.4,escalation x2
+silent,escalate,45,Rule-based,3,0.4,escalation x2
+silent,retry,524,Rule-based,3,0.4,escalation x2
+silent,switch,91,Rule-based,3,0.4,escalation x2
+transient,escalate,43,Rule-based,3,0.4,escalation x2
+transient,retry,1083,Rule-based,3,0.4,escalation x2
+transient,switch,57,Rule-based,3,0.4,escalation x2
+persistent,escalate,74,Rule-based,3,0.2,retry cost x3
+persistent,retry,443,Rule-based,3,0.2,retry cost x3
+persistent,switch,128,Rule-based,3,0.2,retry cost x3
+silent,escalate,17,Rule-based,3,0.2,retry cost x3
+silent,retry,246,Rule-based,3,0.2,retry cost x3
+silent,switch,38,Rule-based,3,0.2,retry cost x3
+transient,escalate,8,Rule-based,3,0.2,retry cost x3
+transient,retry,545,Rule-based,3,0.2,retry cost x3
+transient,switch,15,Rule-based,3,0.2,retry cost x3
+persistent,escalate,168,Rule-based,3,0.4,retry cost x3
+persistent,retry,892,Rule-based,3,0.4,retry cost x3
+persistent,switch,278,Rule-based,3,0.4,retry cost x3
+silent,escalate,45,Rule-based,3,0.4,retry cost x3
+silent,retry,524,Rule-based,3,0.4,retry cost x3
+silent,switch,91,Rule-based,3,0.4,retry cost x3
+transient,escalate,43,Rule-based,3,0.4,retry cost x3
+transient,retry,1083,Rule-based,3,0.4,retry cost x3
+transient,switch,57,Rule-based,3,0.4,retry cost x3
+persistent,escalate,74,Rule-based,3,0.2,backup cost x3
+persistent,retry,443,Rule-based,3,0.2,backup cost x3
+persistent,switch,128,Rule-based,3,0.2,backup cost x3
+silent,escalate,17,Rule-based,3,0.2,backup cost x3
+silent,retry,246,Rule-based,3,0.2,backup cost x3
+silent,switch,38,Rule-based,3,0.2,backup cost x3
+transient,escalate,8,Rule-based,3,0.2,backup cost x3
+transient,retry,545,Rule-based,3,0.2,backup cost x3
+transient,switch,15,Rule-based,3,0.2,backup cost x3
+persistent,escalate,168,Rule-based,3,0.4,backup cost x3
+persistent,retry,892,Rule-based,3,0.4,backup cost x3
+persistent,switch,278,Rule-based,3,0.4,backup cost x3
+silent,escalate,45,Rule-based,3,0.4,backup cost x3
+silent,retry,524,Rule-based,3,0.4,backup cost x3
+silent,switch,91,Rule-based,3,0.4,backup cost x3
+transient,escalate,43,Rule-based,3,0.4,backup cost x3
+transient,retry,1083,Rule-based,3,0.4,backup cost x3
+transient,switch,57,Rule-based,3,0.4,backup cost x3
+persistent,retry,326,PPO (priced),3,0.1,default
+persistent,switch,75,PPO (priced),3,0.1,default
+silent,retry,121,PPO (priced),3,0.1,default
+silent,switch,26,PPO (priced),3,0.1,default
+transient,retry,294,PPO (priced),3,0.1,default
+transient,switch,3,PPO (priced),3,0.1,default
+persistent,retry,559,PPO (priced),3,0.2,default
+persistent,switch,190,PPO (priced),3,0.2,default
+silent,retry,277,PPO (priced),3,0.2,default
+silent,switch,64,PPO (priced),3,0.2,default
+transient,retry,592,PPO (priced),3,0.2,default
+transient,switch,10,PPO (priced),3,0.2,default
+persistent,retry,1715,PPO (priced),3,0.4,default
+persistent,switch,447,PPO (priced),3,0.4,default
+silent,retry,549,PPO (priced),3,0.4,default
+silent,switch,168,PPO (priced),3,0.4,default
+transient,retry,1303,PPO (priced),3,0.4,default
+transient,switch,60,PPO (priced),3,0.4,default
+persistent,retry,559,PPO (priced),3,0.2,escalation x0.5
+persistent,switch,190,PPO (priced),3,0.2,escalation x0.5
+silent,retry,277,PPO (priced),3,0.2,escalation x0.5
+silent,switch,64,PPO (priced),3,0.2,escalation x0.5
+transient,retry,592,PPO (priced),3,0.2,escalation x0.5
+transient,switch,10,PPO (priced),3,0.2,escalation x0.5
+persistent,retry,1715,PPO (priced),3,0.4,escalation x0.5
+persistent,switch,447,PPO (priced),3,0.4,escalation x0.5
+silent,retry,549,PPO (priced),3,0.4,escalation x0.5
+silent,switch,168,PPO (priced),3,0.4,escalation x0.5
+transient,retry,1303,PPO (priced),3,0.4,escalation x0.5
+transient,switch,60,PPO (priced),3,0.4,escalation x0.5
+persistent,retry,559,PPO (priced),3,0.2,escalation x2
+persistent,switch,190,PPO (priced),3,0.2,escalation x2
+silent,retry,277,PPO (priced),3,0.2,escalation x2
+silent,switch,64,PPO (priced),3,0.2,escalation x2
+transient,retry,592,PPO (priced),3,0.2,escalation x2
+transient,switch,10,PPO (priced),3,0.2,escalation x2
+persistent,retry,1715,PPO (priced),3,0.4,escalation x2
+persistent,switch,447,PPO (priced),3,0.4,escalation x2
+silent,retry,549,PPO (priced),3,0.4,escalation x2
+silent,switch,168,PPO (priced),3,0.4,escalation x2
+transient,retry,1303,PPO (priced),3,0.4,escalation x2
+transient,switch,60,PPO (priced),3,0.4,escalation x2
+persistent,retry,643,PPO (priced),3,0.2,retry cost x3
+persistent,switch,185,PPO (priced),3,0.2,retry cost x3
+silent,retry,264,PPO (priced),3,0.2,retry cost x3
+silent,switch,58,PPO (priced),3,0.2,retry cost x3
+transient,retry,601,PPO (priced),3,0.2,retry cost x3
+transient,switch,11,PPO (priced),3,0.2,retry cost x3
+persistent,retry,1754,PPO (priced),3,0.4,retry cost x3
+persistent,switch,451,PPO (priced),3,0.4,retry cost x3
+silent,retry,558,PPO (priced),3,0.4,retry cost x3
+silent,switch,175,PPO (priced),3,0.4,retry cost x3
+transient,retry,1262,PPO (priced),3,0.4,retry cost x3
+transient,switch,78,PPO (priced),3,0.4,retry cost x3
+persistent,retry,651,PPO (priced),3,0.2,backup cost x3
+persistent,switch,191,PPO (priced),3,0.2,backup cost x3
+silent,retry,248,PPO (priced),3,0.2,backup cost x3
+silent,switch,69,PPO (priced),3,0.2,backup cost x3
+transient,retry,589,PPO (priced),3,0.2,backup cost x3
+transient,switch,7,PPO (priced),3,0.2,backup cost x3
+persistent,retry,1624,PPO (priced),3,0.4,backup cost x3
+persistent,switch,456,PPO (priced),3,0.4,backup cost x3
+silent,retry,541,PPO (priced),3,0.4,backup cost x3
+silent,switch,161,PPO (priced),3,0.4,backup cost x3
+transient,retry,1308,PPO (priced),3,0.4,backup cost x3
+transient,switch,59,PPO (priced),3,0.4,backup cost x3
+persistent,retry,344,DQN (priced),3,0.1,default
+persistent,switch,76,DQN (priced),3,0.1,default
+silent,retry,162,DQN (priced),3,0.1,default
+transient,retry,293,DQN (priced),3,0.1,default
+transient,switch,4,DQN (priced),3,0.1,default
+persistent,retry,755,DQN (priced),3,0.2,default
+persistent,switch,166,DQN (priced),3,0.2,default
+silent,retry,368,DQN (priced),3,0.2,default
+silent,switch,10,DQN (priced),3,0.2,default
+transient,retry,602,DQN (priced),3,0.2,default
+transient,switch,6,DQN (priced),3,0.2,default
+persistent,retry,1872,DQN (priced),3,0.4,default
+persistent,switch,423,DQN (priced),3,0.4,default
+silent,retry,845,DQN (priced),3,0.4,default
+silent,switch,28,DQN (priced),3,0.4,default
+transient,retry,1334,DQN (priced),3,0.4,default
+transient,switch,42,DQN (priced),3,0.4,default
+persistent,retry,755,DQN (priced),3,0.2,escalation x0.5
+persistent,switch,166,DQN (priced),3,0.2,escalation x0.5
+silent,retry,368,DQN (priced),3,0.2,escalation x0.5
+silent,switch,10,DQN (priced),3,0.2,escalation x0.5
+transient,retry,602,DQN (priced),3,0.2,escalation x0.5
+transient,switch,6,DQN (priced),3,0.2,escalation x0.5
+persistent,retry,1872,DQN (priced),3,0.4,escalation x0.5
+persistent,switch,423,DQN (priced),3,0.4,escalation x0.5
+silent,retry,845,DQN (priced),3,0.4,escalation x0.5
+silent,switch,28,DQN (priced),3,0.4,escalation x0.5
+transient,retry,1334,DQN (priced),3,0.4,escalation x0.5
+transient,switch,42,DQN (priced),3,0.4,escalation x0.5
+persistent,retry,755,DQN (priced),3,0.2,escalation x2
+persistent,switch,166,DQN (priced),3,0.2,escalation x2
+silent,retry,368,DQN (priced),3,0.2,escalation x2
+silent,switch,10,DQN (priced),3,0.2,escalation x2
+transient,retry,602,DQN (priced),3,0.2,escalation x2
+transient,switch,6,DQN (priced),3,0.2,escalation x2
+persistent,retry,1872,DQN (priced),3,0.4,escalation x2
+persistent,switch,423,DQN (priced),3,0.4,escalation x2
+silent,retry,845,DQN (priced),3,0.4,escalation x2
+silent,switch,28,DQN (priced),3,0.4,escalation x2
+transient,retry,1334,DQN (priced),3,0.4,escalation x2
+transient,switch,42,DQN (priced),3,0.4,escalation x2
+persistent,retry,671,DQN (priced),3,0.2,retry cost x3
+persistent,switch,173,DQN (priced),3,0.2,retry cost x3
+silent,retry,347,DQN (priced),3,0.2,retry cost x3
+silent,switch,3,DQN (priced),3,0.2,retry cost x3
+transient,retry,595,DQN (priced),3,0.2,retry cost x3
+transient,switch,17,DQN (priced),3,0.2,retry cost x3
+persistent,retry,1829,DQN (priced),3,0.4,retry cost x3
+persistent,switch,397,DQN (priced),3,0.4,retry cost x3
+silent,retry,827,DQN (priced),3,0.4,retry cost x3
+silent,switch,5,DQN (priced),3,0.4,retry cost x3
+transient,retry,1336,DQN (priced),3,0.4,retry cost x3
+transient,switch,75,DQN (priced),3,0.4,retry cost x3
+persistent,retry,760,DQN (priced),3,0.2,backup cost x3
+persistent,switch,163,DQN (priced),3,0.2,backup cost x3
+silent,retry,369,DQN (priced),3,0.2,backup cost x3
+silent,switch,10,DQN (priced),3,0.2,backup cost x3
+transient,retry,599,DQN (priced),3,0.2,backup cost x3
+transient,switch,6,DQN (priced),3,0.2,backup cost x3
+persistent,retry,1871,DQN (priced),3,0.4,backup cost x3
+persistent,switch,402,DQN (priced),3,0.4,backup cost x3
+silent,retry,829,DQN (priced),3,0.4,backup cost x3
+silent,switch,29,DQN (priced),3,0.4,backup cost x3
+transient,retry,1329,DQN (priced),3,0.4,backup cost x3
+transient,switch,51,DQN (priced),3,0.4,backup cost x3
+persistent,retry,239,PPO (unpriced),3,0.1,default
+persistent,switch,96,PPO (unpriced),3,0.1,default
+silent,retry,66,PPO (unpriced),3,0.1,default
+silent,switch,54,PPO (unpriced),3,0.1,default
+transient,retry,99,PPO (unpriced),3,0.1,default
+transient,switch,174,PPO (unpriced),3,0.1,default
+persistent,retry,579,PPO (unpriced),3,0.2,default
+persistent,switch,198,PPO (unpriced),3,0.2,default
+silent,retry,134,PPO (unpriced),3,0.2,default
+silent,switch,129,PPO (unpriced),3,0.2,default
+transient,retry,200,PPO (unpriced),3,0.2,default
+transient,switch,357,PPO (unpriced),3,0.2,default
+persistent,retry,1270,PPO (unpriced),3,0.4,default
+persistent,switch,462,PPO (unpriced),3,0.4,default
+silent,retry,315,PPO (unpriced),3,0.4,default
+silent,switch,329,PPO (unpriced),3,0.4,default
+transient,retry,390,PPO (unpriced),3,0.4,default
+transient,switch,779,PPO (unpriced),3,0.4,default
+persistent,retry,579,PPO (unpriced),3,0.2,escalation x0.5
+persistent,switch,198,PPO (unpriced),3,0.2,escalation x0.5
+silent,retry,134,PPO (unpriced),3,0.2,escalation x0.5
+silent,switch,129,PPO (unpriced),3,0.2,escalation x0.5
+transient,retry,200,PPO (unpriced),3,0.2,escalation x0.5
+transient,switch,357,PPO (unpriced),3,0.2,escalation x0.5
+persistent,retry,1270,PPO (unpriced),3,0.4,escalation x0.5
+persistent,switch,462,PPO (unpriced),3,0.4,escalation x0.5
+silent,retry,315,PPO (unpriced),3,0.4,escalation x0.5
+silent,switch,329,PPO (unpriced),3,0.4,escalation x0.5
+transient,retry,390,PPO (unpriced),3,0.4,escalation x0.5
+transient,switch,779,PPO (unpriced),3,0.4,escalation x0.5
+persistent,retry,579,PPO (unpriced),3,0.2,escalation x2
+persistent,switch,198,PPO (unpriced),3,0.2,escalation x2
+silent,retry,134,PPO (unpriced),3,0.2,escalation x2
+silent,switch,129,PPO (unpriced),3,0.2,escalation x2
+transient,retry,200,PPO (unpriced),3,0.2,escalation x2
+transient,switch,357,PPO (unpriced),3,0.2,escalation x2
+persistent,retry,1270,PPO (unpriced),3,0.4,escalation x2
+persistent,switch,462,PPO (unpriced),3,0.4,escalation x2
+silent,retry,315,PPO (unpriced),3,0.4,escalation x2
+silent,switch,329,PPO (unpriced),3,0.4,escalation x2
+transient,retry,390,PPO (unpriced),3,0.4,escalation x2
+transient,switch,779,PPO (unpriced),3,0.4,escalation x2
+persistent,retry,579,PPO (unpriced),3,0.2,retry cost x3
+persistent,switch,198,PPO (unpriced),3,0.2,retry cost x3
+silent,retry,134,PPO (unpriced),3,0.2,retry cost x3
+silent,switch,129,PPO (unpriced),3,0.2,retry cost x3
+transient,retry,200,PPO (unpriced),3,0.2,retry cost x3
+transient,switch,357,PPO (unpriced),3,0.2,retry cost x3
+persistent,retry,1270,PPO (unpriced),3,0.4,retry cost x3
+persistent,switch,462,PPO (unpriced),3,0.4,retry cost x3
+silent,retry,315,PPO (unpriced),3,0.4,retry cost x3
+silent,switch,329,PPO (unpriced),3,0.4,retry cost x3
+transient,retry,390,PPO (unpriced),3,0.4,retry cost x3
+transient,switch,779,PPO (unpriced),3,0.4,retry cost x3
+persistent,retry,579,PPO (unpriced),3,0.2,backup cost x3
+persistent,switch,198,PPO (unpriced),3,0.2,backup cost x3
+silent,retry,134,PPO (unpriced),3,0.2,backup cost x3
+silent,switch,129,PPO (unpriced),3,0.2,backup cost x3
+transient,retry,200,PPO (unpriced),3,0.2,backup cost x3
+transient,switch,357,PPO (unpriced),3,0.2,backup cost x3
+persistent,retry,1270,PPO (unpriced),3,0.4,backup cost x3
+persistent,switch,462,PPO (unpriced),3,0.4,backup cost x3
+silent,retry,315,PPO (unpriced),3,0.4,backup cost x3
+silent,switch,329,PPO (unpriced),3,0.4,backup cost x3
+transient,retry,390,PPO (unpriced),3,0.4,backup cost x3
+transient,switch,779,PPO (unpriced),3,0.4,backup cost x3
+persistent,escalate,44,Contextual bandit,3,0.1,default
+persistent,retry,27,Contextual bandit,3,0.1,default
+persistent,switch,92,Contextual bandit,3,0.1,default
+silent,escalate,8,Contextual bandit,3,0.1,default
+silent,retry,52,Contextual bandit,3,0.1,default
+silent,switch,50,Contextual bandit,3,0.1,default
+transient,escalate,3,Contextual bandit,3,0.1,default
+transient,retry,84,Contextual bandit,3,0.1,default
+transient,switch,167,Contextual bandit,3,0.1,default
+persistent,escalate,65,Contextual bandit,3,0.2,default
+persistent,retry,36,Contextual bandit,3,0.2,default
+persistent,switch,204,Contextual bandit,3,0.2,default
+silent,escalate,27,Contextual bandit,3,0.2,default
+silent,retry,95,Contextual bandit,3,0.2,default
+silent,switch,105,Contextual bandit,3,0.2,default
+transient,escalate,3,Contextual bandit,3,0.2,default
+transient,retry,196,Contextual bandit,3,0.2,default
+transient,switch,333,Contextual bandit,3,0.2,default
+persistent,escalate,134,Contextual bandit,3,0.4,default
+persistent,retry,90,Contextual bandit,3,0.4,default
+persistent,switch,444,Contextual bandit,3,0.4,default
+silent,escalate,38,Contextual bandit,3,0.4,default
+silent,retry,167,Contextual bandit,3,0.4,default
+silent,switch,313,Contextual bandit,3,0.4,default
+transient,escalate,13,Contextual bandit,3,0.4,default
+transient,retry,346,Contextual bandit,3,0.4,default
+transient,switch,797,Contextual bandit,3,0.4,default
+persistent,escalate,65,Contextual bandit,3,0.2,escalation x0.5
+persistent,retry,36,Contextual bandit,3,0.2,escalation x0.5
+persistent,switch,204,Contextual bandit,3,0.2,escalation x0.5
+silent,escalate,27,Contextual bandit,3,0.2,escalation x0.5
+silent,retry,95,Contextual bandit,3,0.2,escalation x0.5
+silent,switch,105,Contextual bandit,3,0.2,escalation x0.5
+transient,escalate,3,Contextual bandit,3,0.2,escalation x0.5
+transient,retry,196,Contextual bandit,3,0.2,escalation x0.5
+transient,switch,333,Contextual bandit,3,0.2,escalation x0.5
+persistent,escalate,134,Contextual bandit,3,0.4,escalation x0.5
+persistent,retry,90,Contextual bandit,3,0.4,escalation x0.5
+persistent,switch,444,Contextual bandit,3,0.4,escalation x0.5
+silent,escalate,38,Contextual bandit,3,0.4,escalation x0.5
+silent,retry,167,Contextual bandit,3,0.4,escalation x0.5
+silent,switch,313,Contextual bandit,3,0.4,escalation x0.5
+transient,escalate,13,Contextual bandit,3,0.4,escalation x0.5
+transient,retry,346,Contextual bandit,3,0.4,escalation x0.5
+transient,switch,797,Contextual bandit,3,0.4,escalation x0.5
+persistent,escalate,65,Contextual bandit,3,0.2,escalation x2
+persistent,retry,36,Contextual bandit,3,0.2,escalation x2
+persistent,switch,204,Contextual bandit,3,0.2,escalation x2
+silent,escalate,27,Contextual bandit,3,0.2,escalation x2
+silent,retry,95,Contextual bandit,3,0.2,escalation x2
+silent,switch,105,Contextual bandit,3,0.2,escalation x2
+transient,escalate,3,Contextual bandit,3,0.2,escalation x2
+transient,retry,196,Contextual bandit,3,0.2,escalation x2
+transient,switch,333,Contextual bandit,3,0.2,escalation x2
+persistent,escalate,134,Contextual bandit,3,0.4,escalation x2
+persistent,retry,90,Contextual bandit,3,0.4,escalation x2
+persistent,switch,444,Contextual bandit,3,0.4,escalation x2
+silent,escalate,38,Contextual bandit,3,0.4,escalation x2
+silent,retry,167,Contextual bandit,3,0.4,escalation x2
+silent,switch,313,Contextual bandit,3,0.4,escalation x2
+transient,escalate,13,Contextual bandit,3,0.4,escalation x2
+transient,retry,346,Contextual bandit,3,0.4,escalation x2
+transient,switch,797,Contextual bandit,3,0.4,escalation x2
+persistent,escalate,65,Contextual bandit,3,0.2,retry cost x3
+persistent,retry,36,Contextual bandit,3,0.2,retry cost x3
+persistent,switch,204,Contextual bandit,3,0.2,retry cost x3
+silent,escalate,27,Contextual bandit,3,0.2,retry cost x3
+silent,retry,95,Contextual bandit,3,0.2,retry cost x3
+silent,switch,105,Contextual bandit,3,0.2,retry cost x3
+transient,escalate,3,Contextual bandit,3,0.2,retry cost x3
+transient,retry,196,Contextual bandit,3,0.2,retry cost x3
+transient,switch,333,Contextual bandit,3,0.2,retry cost x3
+persistent,escalate,134,Contextual bandit,3,0.4,retry cost x3
+persistent,retry,90,Contextual bandit,3,0.4,retry cost x3
+persistent,switch,444,Contextual bandit,3,0.4,retry cost x3
+silent,escalate,38,Contextual bandit,3,0.4,retry cost x3
+silent,retry,167,Contextual bandit,3,0.4,retry cost x3
+silent,switch,313,Contextual bandit,3,0.4,retry cost x3
+transient,escalate,13,Contextual bandit,3,0.4,retry cost x3
+transient,retry,346,Contextual bandit,3,0.4,retry cost x3
+transient,switch,797,Contextual bandit,3,0.4,retry cost x3
+persistent,escalate,65,Contextual bandit,3,0.2,backup cost x3
+persistent,retry,36,Contextual bandit,3,0.2,backup cost x3
+persistent,switch,204,Contextual bandit,3,0.2,backup cost x3
+silent,escalate,27,Contextual bandit,3,0.2,backup cost x3
+silent,retry,95,Contextual bandit,3,0.2,backup cost x3
+silent,switch,105,Contextual bandit,3,0.2,backup cost x3
+transient,escalate,3,Contextual bandit,3,0.2,backup cost x3
+transient,retry,196,Contextual bandit,3,0.2,backup cost x3
+transient,switch,333,Contextual bandit,3,0.2,backup cost x3
+persistent,escalate,134,Contextual bandit,3,0.4,backup cost x3
+persistent,retry,90,Contextual bandit,3,0.4,backup cost x3
+persistent,switch,444,Contextual bandit,3,0.4,backup cost x3
+silent,escalate,38,Contextual bandit,3,0.4,backup cost x3
+silent,retry,167,Contextual bandit,3,0.4,backup cost x3
+silent,switch,313,Contextual bandit,3,0.4,backup cost x3
+transient,escalate,13,Contextual bandit,3,0.4,backup cost x3
+transient,retry,346,Contextual bandit,3,0.4,backup cost x3
+transient,switch,797,Contextual bandit,3,0.4,backup cost x3
+persistent,escalate,37,Random,4,0.1,default
+persistent,retry,48,Random,4,0.1,default
+persistent,stop,47,Random,4,0.1,default
+persistent,switch,23,Random,4,0.1,default
+silent,escalate,21,Random,4,0.1,default
+silent,retry,25,Random,4,0.1,default
+silent,stop,33,Random,4,0.1,default
+silent,switch,17,Random,4,0.1,default
+transient,escalate,47,Random,4,0.1,default
+transient,retry,56,Random,4,0.1,default
+transient,stop,75,Random,4,0.1,default
+transient,switch,41,Random,4,0.1,default
+persistent,escalate,74,Random,4,0.2,default
+persistent,retry,68,Random,4,0.2,default
+persistent,stop,54,Random,4,0.2,default
+persistent,switch,44,Random,4,0.2,default
+silent,escalate,45,Random,4,0.2,default
+silent,retry,47,Random,4,0.2,default
+silent,stop,49,Random,4,0.2,default
+silent,switch,36,Random,4,0.2,default
+transient,escalate,91,Random,4,0.2,default
+transient,retry,123,Random,4,0.2,default
+transient,stop,107,Random,4,0.2,default
+transient,switch,57,Random,4,0.2,default
+persistent,escalate,125,Random,4,0.4,default
+persistent,retry,112,Random,4,0.4,default
+persistent,stop,121,Random,4,0.4,default
+persistent,switch,72,Random,4,0.4,default
+silent,escalate,53,Random,4,0.4,default
+silent,retry,65,Random,4,0.4,default
+silent,stop,67,Random,4,0.4,default
+silent,switch,50,Random,4,0.4,default
+transient,escalate,144,Random,4,0.4,default
+transient,retry,150,Random,4,0.4,default
+transient,stop,160,Random,4,0.4,default
+transient,switch,106,Random,4,0.4,default
+persistent,escalate,71,Random,4,0.2,escalation x0.5
+persistent,retry,71,Random,4,0.2,escalation x0.5
+persistent,stop,66,Random,4,0.2,escalation x0.5
+persistent,switch,34,Random,4,0.2,escalation x0.5
+silent,escalate,41,Random,4,0.2,escalation x0.5
+silent,retry,42,Random,4,0.2,escalation x0.5
+silent,stop,47,Random,4,0.2,escalation x0.5
+silent,switch,32,Random,4,0.2,escalation x0.5
+transient,escalate,104,Random,4,0.2,escalation x0.5
+transient,retry,103,Random,4,0.2,escalation x0.5
+transient,stop,100,Random,4,0.2,escalation x0.5
+transient,switch,68,Random,4,0.2,escalation x0.5
+persistent,escalate,125,Random,4,0.4,escalation x0.5
+persistent,retry,120,Random,4,0.4,escalation x0.5
+persistent,stop,98,Random,4,0.4,escalation x0.5
+persistent,switch,90,Random,4,0.4,escalation x0.5
+silent,escalate,67,Random,4,0.4,escalation x0.5
+silent,retry,62,Random,4,0.4,escalation x0.5
+silent,stop,71,Random,4,0.4,escalation x0.5
+silent,switch,38,Random,4,0.4,escalation x0.5
+transient,escalate,152,Random,4,0.4,escalation x0.5
+transient,retry,153,Random,4,0.4,escalation x0.5
+transient,stop,167,Random,4,0.4,escalation x0.5
+transient,switch,101,Random,4,0.4,escalation x0.5
+persistent,escalate,62,Random,4,0.2,escalation x2
+persistent,retry,68,Random,4,0.2,escalation x2
+persistent,stop,76,Random,4,0.2,escalation x2
+persistent,switch,50,Random,4,0.2,escalation x2
+silent,escalate,38,Random,4,0.2,escalation x2
+silent,retry,42,Random,4,0.2,escalation x2
+silent,stop,43,Random,4,0.2,escalation x2
+silent,switch,39,Random,4,0.2,escalation x2
+transient,escalate,86,Random,4,0.2,escalation x2
+transient,retry,100,Random,4,0.2,escalation x2
+transient,stop,118,Random,4,0.2,escalation x2
+transient,switch,74,Random,4,0.2,escalation x2
+persistent,escalate,108,Random,4,0.4,escalation x2
+persistent,retry,137,Random,4,0.4,escalation x2
+persistent,stop,126,Random,4,0.4,escalation x2
+persistent,switch,68,Random,4,0.4,escalation x2
+silent,escalate,59,Random,4,0.4,escalation x2
+silent,retry,63,Random,4,0.4,escalation x2
+silent,stop,77,Random,4,0.4,escalation x2
+silent,switch,50,Random,4,0.4,escalation x2
+transient,escalate,161,Random,4,0.4,escalation x2
+transient,retry,158,Random,4,0.4,escalation x2
+transient,stop,145,Random,4,0.4,escalation x2
+transient,switch,104,Random,4,0.4,escalation x2
+persistent,escalate,71,Random,4,0.2,retry cost x3
+persistent,retry,86,Random,4,0.2,retry cost x3
+persistent,stop,69,Random,4,0.2,retry cost x3
+persistent,switch,42,Random,4,0.2,retry cost x3
+silent,escalate,31,Random,4,0.2,retry cost x3
+silent,retry,58,Random,4,0.2,retry cost x3
+silent,stop,48,Random,4,0.2,retry cost x3
+silent,switch,25,Random,4,0.2,retry cost x3
+transient,escalate,96,Random,4,0.2,retry cost x3
+transient,retry,109,Random,4,0.2,retry cost x3
+transient,stop,114,Random,4,0.2,retry cost x3
+transient,switch,56,Random,4,0.2,retry cost x3
+persistent,escalate,115,Random,4,0.4,retry cost x3
+persistent,retry,122,Random,4,0.4,retry cost x3
+persistent,stop,110,Random,4,0.4,retry cost x3
+persistent,switch,84,Random,4,0.4,retry cost x3
+silent,escalate,65,Random,4,0.4,retry cost x3
+silent,retry,68,Random,4,0.4,retry cost x3
+silent,stop,62,Random,4,0.4,retry cost x3
+silent,switch,51,Random,4,0.4,retry cost x3
+transient,escalate,148,Random,4,0.4,retry cost x3
+transient,retry,172,Random,4,0.4,retry cost x3
+transient,stop,152,Random,4,0.4,retry cost x3
+transient,switch,100,Random,4,0.4,retry cost x3
+persistent,escalate,60,Random,4,0.2,backup cost x3
+persistent,retry,66,Random,4,0.2,backup cost x3
+persistent,stop,64,Random,4,0.2,backup cost x3
+persistent,switch,49,Random,4,0.2,backup cost x3
+silent,escalate,49,Random,4,0.2,backup cost x3
+silent,retry,47,Random,4,0.2,backup cost x3
+silent,stop,47,Random,4,0.2,backup cost x3
+silent,switch,24,Random,4,0.2,backup cost x3
+transient,escalate,94,Random,4,0.2,backup cost x3
+transient,retry,103,Random,4,0.2,backup cost x3
+transient,stop,106,Random,4,0.2,backup cost x3
+transient,switch,70,Random,4,0.2,backup cost x3
+persistent,escalate,134,Random,4,0.4,backup cost x3
+persistent,retry,116,Random,4,0.4,backup cost x3
+persistent,stop,102,Random,4,0.4,backup cost x3
+persistent,switch,70,Random,4,0.4,backup cost x3
+silent,escalate,60,Random,4,0.4,backup cost x3
+silent,retry,73,Random,4,0.4,backup cost x3
+silent,stop,69,Random,4,0.4,backup cost x3
+silent,switch,43,Random,4,0.4,backup cost x3
+transient,escalate,144,Random,4,0.4,backup cost x3
+transient,retry,152,Random,4,0.4,backup cost x3
+transient,stop,158,Random,4,0.4,backup cost x3
+transient,switch,105,Random,4,0.4,backup cost x3
+persistent,retry,477,Always-retry,4,0.1,default
+persistent,stop,53,Always-retry,4,0.1,default
+silent,retry,208,Always-retry,4,0.1,default
+silent,stop,5,Always-retry,4,0.1,default
+transient,retry,270,Always-retry,4,0.1,default
+persistent,retry,951,Always-retry,4,0.2,default
+persistent,stop,121,Always-retry,4,0.2,default
+silent,retry,395,Always-retry,4,0.2,default
+silent,stop,13,Always-retry,4,0.2,default
+transient,retry,544,Always-retry,4,0.2,default
+persistent,retry,1851,Always-retry,4,0.4,default
+persistent,stop,258,Always-retry,4,0.4,default
+silent,retry,667,Always-retry,4,0.4,default
+silent,stop,21,Always-retry,4,0.4,default
+transient,retry,1012,Always-retry,4,0.4,default
+transient,stop,3,Always-retry,4,0.4,default
+persistent,retry,951,Always-retry,4,0.2,escalation x0.5
+persistent,stop,121,Always-retry,4,0.2,escalation x0.5
+silent,retry,395,Always-retry,4,0.2,escalation x0.5
+silent,stop,13,Always-retry,4,0.2,escalation x0.5
+transient,retry,544,Always-retry,4,0.2,escalation x0.5
+persistent,retry,1851,Always-retry,4,0.4,escalation x0.5
+persistent,stop,258,Always-retry,4,0.4,escalation x0.5
+silent,retry,667,Always-retry,4,0.4,escalation x0.5
+silent,stop,21,Always-retry,4,0.4,escalation x0.5
+transient,retry,1012,Always-retry,4,0.4,escalation x0.5
+transient,stop,3,Always-retry,4,0.4,escalation x0.5
+persistent,retry,951,Always-retry,4,0.2,escalation x2
+persistent,stop,121,Always-retry,4,0.2,escalation x2
+silent,retry,395,Always-retry,4,0.2,escalation x2
+silent,stop,13,Always-retry,4,0.2,escalation x2
+transient,retry,544,Always-retry,4,0.2,escalation x2
+persistent,retry,1851,Always-retry,4,0.4,escalation x2
+persistent,stop,258,Always-retry,4,0.4,escalation x2
+silent,retry,667,Always-retry,4,0.4,escalation x2
+silent,stop,21,Always-retry,4,0.4,escalation x2
+transient,retry,1012,Always-retry,4,0.4,escalation x2
+transient,stop,3,Always-retry,4,0.4,escalation x2
+persistent,retry,951,Always-retry,4,0.2,retry cost x3
+persistent,stop,121,Always-retry,4,0.2,retry cost x3
+silent,retry,395,Always-retry,4,0.2,retry cost x3
+silent,stop,13,Always-retry,4,0.2,retry cost x3
+transient,retry,544,Always-retry,4,0.2,retry cost x3
+persistent,retry,1851,Always-retry,4,0.4,retry cost x3
+persistent,stop,258,Always-retry,4,0.4,retry cost x3
+silent,retry,667,Always-retry,4,0.4,retry cost x3
+silent,stop,21,Always-retry,4,0.4,retry cost x3
+transient,retry,1012,Always-retry,4,0.4,retry cost x3
+transient,stop,3,Always-retry,4,0.4,retry cost x3
+persistent,retry,951,Always-retry,4,0.2,backup cost x3
+persistent,stop,121,Always-retry,4,0.2,backup cost x3
+silent,retry,395,Always-retry,4,0.2,backup cost x3
+silent,stop,13,Always-retry,4,0.2,backup cost x3
+transient,retry,544,Always-retry,4,0.2,backup cost x3
+persistent,retry,1851,Always-retry,4,0.4,backup cost x3
+persistent,stop,258,Always-retry,4,0.4,backup cost x3
+silent,retry,667,Always-retry,4,0.4,backup cost x3
+silent,stop,21,Always-retry,4,0.4,backup cost x3
+transient,retry,1012,Always-retry,4,0.4,backup cost x3
+transient,stop,3,Always-retry,4,0.4,backup cost x3
+persistent,escalate,25,Rule-based,4,0.1,default
+persistent,retry,240,Rule-based,4,0.1,default
+persistent,switch,62,Rule-based,4,0.1,default
+silent,escalate,10,Rule-based,4,0.1,default
+silent,retry,155,Rule-based,4,0.1,default
+silent,switch,19,Rule-based,4,0.1,default
+transient,escalate,4,Rule-based,4,0.1,default
+transient,retry,262,Rule-based,4,0.1,default
+transient,switch,6,Rule-based,4,0.1,default
+persistent,escalate,75,Rule-based,4,0.2,default
+persistent,retry,476,Rule-based,4,0.2,default
+persistent,switch,133,Rule-based,4,0.2,default
+silent,escalate,22,Rule-based,4,0.2,default
+silent,retry,288,Rule-based,4,0.2,default
+silent,switch,42,Rule-based,4,0.2,default
+transient,escalate,6,Rule-based,4,0.2,default
+transient,retry,525,Rule-based,4,0.2,default
+transient,switch,17,Rule-based,4,0.2,default
+persistent,escalate,187,Rule-based,4,0.4,default
+persistent,retry,939,Rule-based,4,0.4,default
+persistent,switch,263,Rule-based,4,0.4,default
+silent,escalate,40,Rule-based,4,0.4,default
+silent,retry,522,Rule-based,4,0.4,default
+silent,switch,92,Rule-based,4,0.4,default
+transient,escalate,40,Rule-based,4,0.4,default
+transient,retry,1063,Rule-based,4,0.4,default
+transient,switch,52,Rule-based,4,0.4,default
+persistent,escalate,75,Rule-based,4,0.2,escalation x0.5
+persistent,retry,476,Rule-based,4,0.2,escalation x0.5
+persistent,switch,133,Rule-based,4,0.2,escalation x0.5
+silent,escalate,22,Rule-based,4,0.2,escalation x0.5
+silent,retry,288,Rule-based,4,0.2,escalation x0.5
+silent,switch,42,Rule-based,4,0.2,escalation x0.5
+transient,escalate,6,Rule-based,4,0.2,escalation x0.5
+transient,retry,525,Rule-based,4,0.2,escalation x0.5
+transient,switch,17,Rule-based,4,0.2,escalation x0.5
+persistent,escalate,187,Rule-based,4,0.4,escalation x0.5
+persistent,retry,939,Rule-based,4,0.4,escalation x0.5
+persistent,switch,263,Rule-based,4,0.4,escalation x0.5
+silent,escalate,40,Rule-based,4,0.4,escalation x0.5
+silent,retry,522,Rule-based,4,0.4,escalation x0.5
+silent,switch,92,Rule-based,4,0.4,escalation x0.5
+transient,escalate,40,Rule-based,4,0.4,escalation x0.5
+transient,retry,1063,Rule-based,4,0.4,escalation x0.5
+transient,switch,52,Rule-based,4,0.4,escalation x0.5
+persistent,escalate,75,Rule-based,4,0.2,escalation x2
+persistent,retry,476,Rule-based,4,0.2,escalation x2
+persistent,switch,133,Rule-based,4,0.2,escalation x2
+silent,escalate,22,Rule-based,4,0.2,escalation x2
+silent,retry,288,Rule-based,4,0.2,escalation x2
+silent,switch,42,Rule-based,4,0.2,escalation x2
+transient,escalate,6,Rule-based,4,0.2,escalation x2
+transient,retry,525,Rule-based,4,0.2,escalation x2
+transient,switch,17,Rule-based,4,0.2,escalation x2
+persistent,escalate,187,Rule-based,4,0.4,escalation x2
+persistent,retry,939,Rule-based,4,0.4,escalation x2
+persistent,switch,263,Rule-based,4,0.4,escalation x2
+silent,escalate,40,Rule-based,4,0.4,escalation x2
+silent,retry,522,Rule-based,4,0.4,escalation x2
+silent,switch,92,Rule-based,4,0.4,escalation x2
+transient,escalate,40,Rule-based,4,0.4,escalation x2
+transient,retry,1063,Rule-based,4,0.4,escalation x2
+transient,switch,52,Rule-based,4,0.4,escalation x2
+persistent,escalate,75,Rule-based,4,0.2,retry cost x3
+persistent,retry,476,Rule-based,4,0.2,retry cost x3
+persistent,switch,133,Rule-based,4,0.2,retry cost x3
+silent,escalate,22,Rule-based,4,0.2,retry cost x3
+silent,retry,288,Rule-based,4,0.2,retry cost x3
+silent,switch,42,Rule-based,4,0.2,retry cost x3
+transient,escalate,6,Rule-based,4,0.2,retry cost x3
+transient,retry,525,Rule-based,4,0.2,retry cost x3
+transient,switch,17,Rule-based,4,0.2,retry cost x3
+persistent,escalate,187,Rule-based,4,0.4,retry cost x3
+persistent,retry,939,Rule-based,4,0.4,retry cost x3
+persistent,switch,263,Rule-based,4,0.4,retry cost x3
+silent,escalate,40,Rule-based,4,0.4,retry cost x3
+silent,retry,522,Rule-based,4,0.4,retry cost x3
+silent,switch,92,Rule-based,4,0.4,retry cost x3
+transient,escalate,40,Rule-based,4,0.4,retry cost x3
+transient,retry,1063,Rule-based,4,0.4,retry cost x3
+transient,switch,52,Rule-based,4,0.4,retry cost x3
+persistent,escalate,75,Rule-based,4,0.2,backup cost x3
+persistent,retry,476,Rule-based,4,0.2,backup cost x3
+persistent,switch,133,Rule-based,4,0.2,backup cost x3
+silent,escalate,22,Rule-based,4,0.2,backup cost x3
+silent,retry,288,Rule-based,4,0.2,backup cost x3
+silent,switch,42,Rule-based,4,0.2,backup cost x3
+transient,escalate,6,Rule-based,4,0.2,backup cost x3
+transient,retry,525,Rule-based,4,0.2,backup cost x3
+transient,switch,17,Rule-based,4,0.2,backup cost x3
+persistent,escalate,187,Rule-based,4,0.4,backup cost x3
+persistent,retry,939,Rule-based,4,0.4,backup cost x3
+persistent,switch,263,Rule-based,4,0.4,backup cost x3
+silent,escalate,40,Rule-based,4,0.4,backup cost x3
+silent,retry,522,Rule-based,4,0.4,backup cost x3
+silent,switch,92,Rule-based,4,0.4,backup cost x3
+transient,escalate,40,Rule-based,4,0.4,backup cost x3
+transient,retry,1063,Rule-based,4,0.4,backup cost x3
+transient,switch,52,Rule-based,4,0.4,backup cost x3
+persistent,retry,278,PPO (priced),4,0.1,default
+persistent,switch,98,PPO (priced),4,0.1,default
+silent,retry,203,PPO (priced),4,0.1,default
+silent,switch,14,PPO (priced),4,0.1,default
+transient,retry,279,PPO (priced),4,0.1,default
+transient,switch,1,PPO (priced),4,0.1,default
+persistent,retry,757,PPO (priced),4,0.2,default
+persistent,switch,196,PPO (priced),4,0.2,default
+silent,retry,367,PPO (priced),4,0.2,default
+silent,switch,33,PPO (priced),4,0.2,default
+transient,retry,581,PPO (priced),4,0.2,default
+transient,switch,5,PPO (priced),4,0.2,default
+persistent,retry,1886,PPO (priced),4,0.4,default
+persistent,switch,422,PPO (priced),4,0.4,default
+silent,retry,713,PPO (priced),4,0.4,default
+silent,switch,90,PPO (priced),4,0.4,default
+transient,retry,1197,PPO (priced),4,0.4,default
+transient,switch,37,PPO (priced),4,0.4,default
+persistent,retry,757,PPO (priced),4,0.2,escalation x0.5
+persistent,switch,196,PPO (priced),4,0.2,escalation x0.5
+silent,retry,367,PPO (priced),4,0.2,escalation x0.5
+silent,switch,33,PPO (priced),4,0.2,escalation x0.5
+transient,retry,581,PPO (priced),4,0.2,escalation x0.5
+transient,switch,5,PPO (priced),4,0.2,escalation x0.5
+persistent,retry,1886,PPO (priced),4,0.4,escalation x0.5
+persistent,switch,422,PPO (priced),4,0.4,escalation x0.5
+silent,retry,713,PPO (priced),4,0.4,escalation x0.5
+silent,switch,90,PPO (priced),4,0.4,escalation x0.5
+transient,retry,1197,PPO (priced),4,0.4,escalation x0.5
+transient,switch,37,PPO (priced),4,0.4,escalation x0.5
+persistent,retry,757,PPO (priced),4,0.2,escalation x2
+persistent,switch,196,PPO (priced),4,0.2,escalation x2
+silent,retry,367,PPO (priced),4,0.2,escalation x2
+silent,switch,33,PPO (priced),4,0.2,escalation x2
+transient,retry,581,PPO (priced),4,0.2,escalation x2
+transient,switch,5,PPO (priced),4,0.2,escalation x2
+persistent,retry,1886,PPO (priced),4,0.4,escalation x2
+persistent,switch,422,PPO (priced),4,0.4,escalation x2
+silent,retry,713,PPO (priced),4,0.4,escalation x2
+silent,switch,90,PPO (priced),4,0.4,escalation x2
+transient,retry,1197,PPO (priced),4,0.4,escalation x2
+transient,switch,37,PPO (priced),4,0.4,escalation x2
+persistent,retry,856,PPO (priced),4,0.2,retry cost x3
+persistent,switch,177,PPO (priced),4,0.2,retry cost x3
+silent,retry,352,PPO (priced),4,0.2,retry cost x3
+silent,switch,43,PPO (priced),4,0.2,retry cost x3
+transient,retry,569,PPO (priced),4,0.2,retry cost x3
+transient,switch,13,PPO (priced),4,0.2,retry cost x3
+persistent,retry,1890,PPO (priced),4,0.4,retry cost x3
+persistent,switch,426,PPO (priced),4,0.4,retry cost x3
+silent,retry,688,PPO (priced),4,0.4,retry cost x3
+silent,switch,119,PPO (priced),4,0.4,retry cost x3
+transient,retry,1156,PPO (priced),4,0.4,retry cost x3
+transient,switch,65,PPO (priced),4,0.4,retry cost x3
+persistent,retry,809,PPO (priced),4,0.2,backup cost x3
+persistent,switch,190,PPO (priced),4,0.2,backup cost x3
+silent,retry,371,PPO (priced),4,0.2,backup cost x3
+silent,switch,40,PPO (priced),4,0.2,backup cost x3
+transient,retry,584,PPO (priced),4,0.2,backup cost x3
+transient,switch,9,PPO (priced),4,0.2,backup cost x3
+persistent,retry,1801,PPO (priced),4,0.4,backup cost x3
+persistent,switch,436,PPO (priced),4,0.4,backup cost x3
+silent,retry,741,PPO (priced),4,0.4,backup cost x3
+silent,switch,102,PPO (priced),4,0.4,backup cost x3
+transient,retry,1165,PPO (priced),4,0.4,backup cost x3
+transient,switch,64,PPO (priced),4,0.4,backup cost x3
+persistent,retry,218,DQN (priced),4,0.1,default
+persistent,switch,109,DQN (priced),4,0.1,default
+silent,retry,220,DQN (priced),4,0.1,default
+silent,switch,2,DQN (priced),4,0.1,default
+transient,retry,277,DQN (priced),4,0.1,default
+transient,switch,1,DQN (priced),4,0.1,default
+persistent,retry,710,DQN (priced),4,0.2,default
+persistent,switch,205,DQN (priced),4,0.2,default
+silent,retry,427,DQN (priced),4,0.2,default
+silent,switch,15,DQN (priced),4,0.2,default
+transient,retry,593,DQN (priced),4,0.2,default
+transient,switch,4,DQN (priced),4,0.2,default
+persistent,retry,1757,DQN (priced),4,0.4,default
+persistent,switch,430,DQN (priced),4,0.4,default
+silent,retry,831,DQN (priced),4,0.4,default
+silent,switch,16,DQN (priced),4,0.4,default
+transient,retry,1214,DQN (priced),4,0.4,default
+transient,switch,39,DQN (priced),4,0.4,default
+persistent,retry,710,DQN (priced),4,0.2,escalation x0.5
+persistent,switch,205,DQN (priced),4,0.2,escalation x0.5
+silent,retry,427,DQN (priced),4,0.2,escalation x0.5
+silent,switch,15,DQN (priced),4,0.2,escalation x0.5
+transient,retry,593,DQN (priced),4,0.2,escalation x0.5
+transient,switch,4,DQN (priced),4,0.2,escalation x0.5
+persistent,retry,1757,DQN (priced),4,0.4,escalation x0.5
+persistent,switch,430,DQN (priced),4,0.4,escalation x0.5
+silent,retry,831,DQN (priced),4,0.4,escalation x0.5
+silent,switch,16,DQN (priced),4,0.4,escalation x0.5
+transient,retry,1214,DQN (priced),4,0.4,escalation x0.5
+transient,switch,39,DQN (priced),4,0.4,escalation x0.5
+persistent,retry,710,DQN (priced),4,0.2,escalation x2
+persistent,switch,205,DQN (priced),4,0.2,escalation x2
+silent,retry,427,DQN (priced),4,0.2,escalation x2
+silent,switch,15,DQN (priced),4,0.2,escalation x2
+transient,retry,593,DQN (priced),4,0.2,escalation x2
+transient,switch,4,DQN (priced),4,0.2,escalation x2
+persistent,retry,1757,DQN (priced),4,0.4,escalation x2
+persistent,switch,430,DQN (priced),4,0.4,escalation x2
+silent,retry,831,DQN (priced),4,0.4,escalation x2
+silent,switch,16,DQN (priced),4,0.4,escalation x2
+transient,retry,1214,DQN (priced),4,0.4,escalation x2
+transient,switch,39,DQN (priced),4,0.4,escalation x2
+persistent,retry,756,DQN (priced),4,0.2,retry cost x3
+persistent,switch,191,DQN (priced),4,0.2,retry cost x3
+silent,retry,418,DQN (priced),4,0.2,retry cost x3
+silent,switch,27,DQN (priced),4,0.2,retry cost x3
+transient,retry,582,DQN (priced),4,0.2,retry cost x3
+transient,switch,12,DQN (priced),4,0.2,retry cost x3
+persistent,retry,1794,DQN (priced),4,0.4,retry cost x3
+persistent,switch,453,DQN (priced),4,0.4,retry cost x3
+silent,retry,774,DQN (priced),4,0.4,retry cost x3
+silent,switch,48,DQN (priced),4,0.4,retry cost x3
+transient,retry,1202,DQN (priced),4,0.4,retry cost x3
+transient,switch,47,DQN (priced),4,0.4,retry cost x3
+persistent,retry,712,DQN (priced),4,0.2,backup cost x3
+persistent,switch,207,DQN (priced),4,0.2,backup cost x3
+silent,retry,429,DQN (priced),4,0.2,backup cost x3
+silent,switch,16,DQN (priced),4,0.2,backup cost x3
+transient,retry,589,DQN (priced),4,0.2,backup cost x3
+transient,switch,4,DQN (priced),4,0.2,backup cost x3
+persistent,retry,1842,DQN (priced),4,0.4,backup cost x3
+persistent,switch,417,DQN (priced),4,0.4,backup cost x3
+silent,retry,837,DQN (priced),4,0.4,backup cost x3
+silent,switch,16,DQN (priced),4,0.4,backup cost x3
+transient,retry,1213,DQN (priced),4,0.4,backup cost x3
+transient,switch,31,DQN (priced),4,0.4,backup cost x3
+persistent,retry,355,PPO (unpriced),4,0.1,default
+persistent,switch,89,PPO (unpriced),4,0.1,default
+silent,retry,62,PPO (unpriced),4,0.1,default
+silent,switch,77,PPO (unpriced),4,0.1,default
+transient,retry,83,PPO (unpriced),4,0.1,default
+transient,switch,166,PPO (unpriced),4,0.1,default
+persistent,retry,525,PPO (unpriced),4,0.2,default
+persistent,switch,192,PPO (unpriced),4,0.2,default
+silent,retry,137,PPO (unpriced),4,0.2,default
+silent,switch,154,PPO (unpriced),4,0.2,default
+transient,retry,165,PPO (unpriced),4,0.2,default
+transient,switch,360,PPO (unpriced),4,0.2,default
+persistent,retry,1392,PPO (unpriced),4,0.4,default
+persistent,switch,498,PPO (unpriced),4,0.4,default
+silent,retry,296,PPO (unpriced),4,0.4,default
+silent,switch,283,PPO (unpriced),4,0.4,default
+transient,retry,430,PPO (unpriced),4,0.4,default
+transient,switch,735,PPO (unpriced),4,0.4,default
+persistent,retry,525,PPO (unpriced),4,0.2,escalation x0.5
+persistent,switch,192,PPO (unpriced),4,0.2,escalation x0.5
+silent,retry,137,PPO (unpriced),4,0.2,escalation x0.5
+silent,switch,154,PPO (unpriced),4,0.2,escalation x0.5
+transient,retry,165,PPO (unpriced),4,0.2,escalation x0.5
+transient,switch,360,PPO (unpriced),4,0.2,escalation x0.5
+persistent,retry,1392,PPO (unpriced),4,0.4,escalation x0.5
+persistent,switch,498,PPO (unpriced),4,0.4,escalation x0.5
+silent,retry,296,PPO (unpriced),4,0.4,escalation x0.5
+silent,switch,283,PPO (unpriced),4,0.4,escalation x0.5
+transient,retry,430,PPO (unpriced),4,0.4,escalation x0.5
+transient,switch,735,PPO (unpriced),4,0.4,escalation x0.5
+persistent,retry,525,PPO (unpriced),4,0.2,escalation x2
+persistent,switch,192,PPO (unpriced),4,0.2,escalation x2
+silent,retry,137,PPO (unpriced),4,0.2,escalation x2
+silent,switch,154,PPO (unpriced),4,0.2,escalation x2
+transient,retry,165,PPO (unpriced),4,0.2,escalation x2
+transient,switch,360,PPO (unpriced),4,0.2,escalation x2
+persistent,retry,1392,PPO (unpriced),4,0.4,escalation x2
+persistent,switch,498,PPO (unpriced),4,0.4,escalation x2
+silent,retry,296,PPO (unpriced),4,0.4,escalation x2
+silent,switch,283,PPO (unpriced),4,0.4,escalation x2
+transient,retry,430,PPO (unpriced),4,0.4,escalation x2
+transient,switch,735,PPO (unpriced),4,0.4,escalation x2
+persistent,retry,525,PPO (unpriced),4,0.2,retry cost x3
+persistent,switch,192,PPO (unpriced),4,0.2,retry cost x3
+silent,retry,137,PPO (unpriced),4,0.2,retry cost x3
+silent,switch,154,PPO (unpriced),4,0.2,retry cost x3
+transient,retry,165,PPO (unpriced),4,0.2,retry cost x3
+transient,switch,360,PPO (unpriced),4,0.2,retry cost x3
+persistent,retry,1392,PPO (unpriced),4,0.4,retry cost x3
+persistent,switch,498,PPO (unpriced),4,0.4,retry cost x3
+silent,retry,296,PPO (unpriced),4,0.4,retry cost x3
+silent,switch,283,PPO (unpriced),4,0.4,retry cost x3
+transient,retry,430,PPO (unpriced),4,0.4,retry cost x3
+transient,switch,735,PPO (unpriced),4,0.4,retry cost x3
+persistent,retry,525,PPO (unpriced),4,0.2,backup cost x3
+persistent,switch,192,PPO (unpriced),4,0.2,backup cost x3
+silent,retry,137,PPO (unpriced),4,0.2,backup cost x3
+silent,switch,154,PPO (unpriced),4,0.2,backup cost x3
+transient,retry,165,PPO (unpriced),4,0.2,backup cost x3
+transient,switch,360,PPO (unpriced),4,0.2,backup cost x3
+persistent,retry,1392,PPO (unpriced),4,0.4,backup cost x3
+persistent,switch,498,PPO (unpriced),4,0.4,backup cost x3
+silent,retry,296,PPO (unpriced),4,0.4,backup cost x3
+silent,switch,283,PPO (unpriced),4,0.4,backup cost x3
+transient,retry,430,PPO (unpriced),4,0.4,backup cost x3
+transient,switch,735,PPO (unpriced),4,0.4,backup cost x3
+persistent,escalate,41,Contextual bandit,4,0.1,default
+persistent,retry,17,Contextual bandit,4,0.1,default
+persistent,switch,89,Contextual bandit,4,0.1,default
+silent,retry,74,Contextual bandit,4,0.1,default
+silent,switch,73,Contextual bandit,4,0.1,default
+transient,retry,68,Contextual bandit,4,0.1,default
+transient,switch,181,Contextual bandit,4,0.1,default
+persistent,escalate,70,Contextual bandit,4,0.2,default
+persistent,retry,40,Contextual bandit,4,0.2,default
+persistent,switch,200,Contextual bandit,4,0.2,default
+silent,retry,164,Contextual bandit,4,0.2,default
+silent,switch,148,Contextual bandit,4,0.2,default
+transient,escalate,4,Contextual bandit,4,0.2,default
+transient,retry,166,Contextual bandit,4,0.2,default
+transient,switch,343,Contextual bandit,4,0.2,default
+persistent,escalate,168,Contextual bandit,4,0.4,default
+persistent,retry,94,Contextual bandit,4,0.4,default
+persistent,switch,462,Contextual bandit,4,0.4,default
+silent,retry,290,Contextual bandit,4,0.4,default
+silent,switch,265,Contextual bandit,4,0.4,default
+transient,escalate,19,Contextual bandit,4,0.4,default
+transient,retry,340,Contextual bandit,4,0.4,default
+transient,switch,755,Contextual bandit,4,0.4,default
+persistent,escalate,70,Contextual bandit,4,0.2,escalation x0.5
+persistent,retry,40,Contextual bandit,4,0.2,escalation x0.5
+persistent,switch,200,Contextual bandit,4,0.2,escalation x0.5
+silent,retry,164,Contextual bandit,4,0.2,escalation x0.5
+silent,switch,148,Contextual bandit,4,0.2,escalation x0.5
+transient,escalate,4,Contextual bandit,4,0.2,escalation x0.5
+transient,retry,166,Contextual bandit,4,0.2,escalation x0.5
+transient,switch,343,Contextual bandit,4,0.2,escalation x0.5
+persistent,escalate,168,Contextual bandit,4,0.4,escalation x0.5
+persistent,retry,94,Contextual bandit,4,0.4,escalation x0.5
+persistent,switch,462,Contextual bandit,4,0.4,escalation x0.5
+silent,retry,290,Contextual bandit,4,0.4,escalation x0.5
+silent,switch,265,Contextual bandit,4,0.4,escalation x0.5
+transient,escalate,19,Contextual bandit,4,0.4,escalation x0.5
+transient,retry,340,Contextual bandit,4,0.4,escalation x0.5
+transient,switch,755,Contextual bandit,4,0.4,escalation x0.5
+persistent,escalate,70,Contextual bandit,4,0.2,escalation x2
+persistent,retry,40,Contextual bandit,4,0.2,escalation x2
+persistent,switch,200,Contextual bandit,4,0.2,escalation x2
+silent,retry,164,Contextual bandit,4,0.2,escalation x2
+silent,switch,148,Contextual bandit,4,0.2,escalation x2
+transient,escalate,4,Contextual bandit,4,0.2,escalation x2
+transient,retry,166,Contextual bandit,4,0.2,escalation x2
+transient,switch,343,Contextual bandit,4,0.2,escalation x2
+persistent,escalate,168,Contextual bandit,4,0.4,escalation x2
+persistent,retry,94,Contextual bandit,4,0.4,escalation x2
+persistent,switch,462,Contextual bandit,4,0.4,escalation x2
+silent,retry,290,Contextual bandit,4,0.4,escalation x2
+silent,switch,265,Contextual bandit,4,0.4,escalation x2
+transient,escalate,19,Contextual bandit,4,0.4,escalation x2
+transient,retry,340,Contextual bandit,4,0.4,escalation x2
+transient,switch,755,Contextual bandit,4,0.4,escalation x2
+persistent,escalate,70,Contextual bandit,4,0.2,retry cost x3
+persistent,retry,40,Contextual bandit,4,0.2,retry cost x3
+persistent,switch,200,Contextual bandit,4,0.2,retry cost x3
+silent,retry,164,Contextual bandit,4,0.2,retry cost x3
+silent,switch,148,Contextual bandit,4,0.2,retry cost x3
+transient,escalate,4,Contextual bandit,4,0.2,retry cost x3
+transient,retry,166,Contextual bandit,4,0.2,retry cost x3
+transient,switch,343,Contextual bandit,4,0.2,retry cost x3
+persistent,escalate,168,Contextual bandit,4,0.4,retry cost x3
+persistent,retry,94,Contextual bandit,4,0.4,retry cost x3
+persistent,switch,462,Contextual bandit,4,0.4,retry cost x3
+silent,retry,290,Contextual bandit,4,0.4,retry cost x3
+silent,switch,265,Contextual bandit,4,0.4,retry cost x3
+transient,escalate,19,Contextual bandit,4,0.4,retry cost x3
+transient,retry,340,Contextual bandit,4,0.4,retry cost x3
+transient,switch,755,Contextual bandit,4,0.4,retry cost x3
+persistent,escalate,70,Contextual bandit,4,0.2,backup cost x3
+persistent,retry,40,Contextual bandit,4,0.2,backup cost x3
+persistent,switch,200,Contextual bandit,4,0.2,backup cost x3
+silent,retry,164,Contextual bandit,4,0.2,backup cost x3
+silent,switch,148,Contextual bandit,4,0.2,backup cost x3
+transient,escalate,4,Contextual bandit,4,0.2,backup cost x3
+transient,retry,166,Contextual bandit,4,0.2,backup cost x3
+transient,switch,343,Contextual bandit,4,0.2,backup cost x3
+persistent,escalate,168,Contextual bandit,4,0.4,backup cost x3
+persistent,retry,94,Contextual bandit,4,0.4,backup cost x3
+persistent,switch,462,Contextual bandit,4,0.4,backup cost x3
+silent,retry,290,Contextual bandit,4,0.4,backup cost x3
+silent,switch,265,Contextual bandit,4,0.4,backup cost x3
+transient,escalate,19,Contextual bandit,4,0.4,backup cost x3
+transient,retry,340,Contextual bandit,4,0.4,backup cost x3
+transient,switch,755,Contextual bandit,4,0.4,backup cost x3

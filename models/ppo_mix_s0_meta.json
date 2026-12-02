@@ -1,0 +1,15 @@
+{
+ "algo": "ppo",
+ "seed": 0,
+ "steps": 300000,
+ "tag": "ppo_mix",
+ "lam_scale": 1.0,
+ "hide_error": false,
+ "no_escalate": false,
+ "v2": false,
+ "mix_only": true,
+ "out": "models",
+ "seconds": 258.7,
+ "lam_cost": 0.02,
+ "lam_lat": 0.002
+}

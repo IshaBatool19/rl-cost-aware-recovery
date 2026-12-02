@@ -1,0 +1,10 @@
+--algo ppo --seed 0 --steps 300000 --tag ppo_v2 --v2
+--algo ppo --seed 0 --steps 300000 --tag ppo_mix --mix-only
+--algo ppo --seed 1 --steps 300000 --tag ppo_v2 --v2
+--algo ppo --seed 1 --steps 300000 --tag ppo_mix --mix-only
+--algo ppo --seed 2 --steps 300000 --tag ppo_v2 --v2
+--algo ppo --seed 2 --steps 300000 --tag ppo_mix --mix-only
+--algo ppo --seed 3 --steps 300000 --tag ppo_v2 --v2
+--algo ppo --seed 3 --steps 300000 --tag ppo_mix --mix-only
+--algo ppo --seed 4 --steps 300000 --tag ppo_v2 --v2
+--algo ppo --seed 4 --steps 300000 --tag ppo_mix --mix-only

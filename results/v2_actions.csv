@@ -1,0 +1,2976 @@
+failure_type,action,n,method,seed,setting,p,prices
+persistent,retry,298,PPO v1 (original),0,original,0.1,default
+persistent,switch,102,PPO v1 (original),0,original,0.1,default
+silent,retry,192,PPO v1 (original),0,original,0.1,default
+silent,switch,10,PPO v1 (original),0,original,0.1,default
+transient,retry,302,PPO v1 (original),0,original,0.1,default
+transient,switch,3,PPO v1 (original),0,original,0.1,default
+persistent,retry,354,PPO v2 (improved),0,original,0.1,default
+persistent,switch,102,PPO v2 (improved),0,original,0.1,default
+silent,retry,173,PPO v2 (improved),0,original,0.1,default
+silent,switch,8,PPO v2 (improved),0,original,0.1,default
+transient,retry,278,PPO v2 (improved),0,original,0.1,default
+transient,switch,20,PPO v2 (improved),0,original,0.1,default
+persistent,escalate,18,PPO v2 without new state,0,original,0.1,default
+persistent,retry,342,PPO v2 without new state,0,original,0.1,default
+persistent,switch,88,PPO v2 without new state,0,original,0.1,default
+silent,retry,193,PPO v2 without new state,0,original,0.1,default
+silent,switch,8,PPO v2 without new state,0,original,0.1,default
+transient,retry,295,PPO v2 without new state,0,original,0.1,default
+transient,switch,4,PPO v2 without new state,0,original,0.1,default
+persistent,escalate,42,Contextual bandit,0,original,0.1,default
+persistent,retry,60,Contextual bandit,0,original,0.1,default
+persistent,switch,99,Contextual bandit,0,original,0.1,default
+silent,retry,66,Contextual bandit,0,original,0.1,default
+silent,switch,62,Contextual bandit,0,original,0.1,default
+transient,retry,95,Contextual bandit,0,original,0.1,default
+transient,switch,167,Contextual bandit,0,original,0.1,default
+persistent,escalate,34,Rule-based,0,original,0.1,default
+persistent,retry,281,Rule-based,0,original,0.1,default
+persistent,switch,78,Rule-based,0,original,0.1,default
+silent,escalate,9,Rule-based,0,original,0.1,default
+silent,retry,145,Rule-based,0,original,0.1,default
+silent,switch,18,Rule-based,0,original,0.1,default
+transient,escalate,3,Rule-based,0,original,0.1,default
+transient,retry,291,Rule-based,0,original,0.1,default
+transient,switch,3,Rule-based,0,original,0.1,default
+persistent,retry,530,Always-retry,0,original,0.1,default
+persistent,stop,69,Always-retry,0,original,0.1,default
+silent,retry,190,Always-retry,0,original,0.1,default
+silent,stop,5,Always-retry,0,original,0.1,default
+transient,retry,291,Always-retry,0,original,0.1,default
+persistent,retry,686,PPO v1 (original),0,original,0.2,default
+persistent,switch,210,PPO v1 (original),0,original,0.2,default
+silent,retry,389,PPO v1 (original),0,original,0.2,default
+silent,switch,22,PPO v1 (original),0,original,0.2,default
+transient,retry,561,PPO v1 (original),0,original,0.2,default
+transient,switch,16,PPO v1 (original),0,original,0.2,default
+persistent,retry,737,PPO v2 (improved),0,original,0.2,default
+persistent,switch,211,PPO v2 (improved),0,original,0.2,default
+silent,retry,393,PPO v2 (improved),0,original,0.2,default
+silent,switch,19,PPO v2 (improved),0,original,0.2,default
+transient,retry,535,PPO v2 (improved),0,original,0.2,default
+transient,switch,51,PPO v2 (improved),0,original,0.2,default
+persistent,escalate,31,PPO v2 without new state,0,original,0.2,default
+persistent,retry,588,PPO v2 without new state,0,original,0.2,default
+persistent,switch,200,PPO v2 without new state,0,original,0.2,default
+silent,retry,408,PPO v2 without new state,0,original,0.2,default
+silent,switch,15,PPO v2 without new state,0,original,0.2,default
+transient,retry,578,PPO v2 without new state,0,original,0.2,default
+transient,switch,9,PPO v2 without new state,0,original,0.2,default
+persistent,escalate,78,Contextual bandit,0,original,0.2,default
+persistent,retry,113,Contextual bandit,0,original,0.2,default
+persistent,switch,210,Contextual bandit,0,original,0.2,default
+silent,retry,162,Contextual bandit,0,original,0.2,default
+silent,switch,160,Contextual bandit,0,original,0.2,default
+transient,escalate,2,Contextual bandit,0,original,0.2,default
+transient,retry,182,Contextual bandit,0,original,0.2,default
+transient,switch,346,Contextual bandit,0,original,0.2,default
+persistent,escalate,89,Rule-based,0,original,0.2,default
+persistent,retry,535,Rule-based,0,original,0.2,default
+persistent,switch,147,Rule-based,0,original,0.2,default
+silent,escalate,25,Rule-based,0,original,0.2,default
+silent,retry,312,Rule-based,0,original,0.2,default
+silent,switch,36,Rule-based,0,original,0.2,default
+transient,escalate,12,Rule-based,0,original,0.2,default
+transient,retry,520,Rule-based,0,original,0.2,default
+transient,switch,13,Rule-based,0,original,0.2,default
+persistent,retry,1008,Always-retry,0,original,0.2,default
+persistent,stop,140,Always-retry,0,original,0.2,default
+silent,retry,386,Always-retry,0,original,0.2,default
+silent,stop,11,Always-retry,0,original,0.2,default
+transient,retry,523,Always-retry,0,original,0.2,default
+transient,stop,1,Always-retry,0,original,0.2,default
+persistent,retry,1717,PPO v1 (original),0,original,0.4,default
+persistent,switch,470,PPO v1 (original),0,original,0.4,default
+silent,retry,773,PPO v1 (original),0,original,0.4,default
+silent,switch,80,PPO v1 (original),0,original,0.4,default
+transient,retry,1256,PPO v1 (original),0,original,0.4,default
+transient,switch,72,PPO v1 (original),0,original,0.4,default
+persistent,retry,1517,PPO v2 (improved),0,original,0.4,default
+persistent,switch,481,PPO v2 (improved),0,original,0.4,default
+silent,retry,794,PPO v2 (improved),0,original,0.4,default
+silent,switch,50,PPO v2 (improved),0,original,0.4,default
+transient,retry,1162,PPO v2 (improved),0,original,0.4,default
+transient,switch,154,PPO v2 (improved),0,original,0.4,default
+persistent,escalate,59,PPO v2 without new state,0,original,0.4,default
+persistent,retry,1092,PPO v2 without new state,0,original,0.4,default
+persistent,switch,447,PPO v2 without new state,0,original,0.4,default
+silent,retry,830,PPO v2 without new state,0,original,0.4,default
+silent,switch,42,PPO v2 without new state,0,original,0.4,default
+transient,retry,1283,PPO v2 without new state,0,original,0.4,default
+transient,switch,49,PPO v2 without new state,0,original,0.4,default
+persistent,escalate,135,Contextual bandit,0,original,0.4,default
+persistent,retry,202,Contextual bandit,0,original,0.4,default
+persistent,switch,481,Contextual bandit,0,original,0.4,default
+silent,retry,255,Contextual bandit,0,original,0.4,default
+silent,switch,351,Contextual bandit,0,original,0.4,default
+transient,escalate,17,Contextual bandit,0,original,0.4,default
+transient,retry,359,Contextual bandit,0,original,0.4,default
+transient,switch,807,Contextual bandit,0,original,0.4,default
+persistent,escalate,188,Rule-based,0,original,0.4,default
+persistent,retry,952,Rule-based,0,original,0.4,default
+persistent,switch,273,Rule-based,0,original,0.4,default
+silent,escalate,45,Rule-based,0,original,0.4,default
+silent,retry,547,Rule-based,0,original,0.4,default
+silent,switch,90,Rule-based,0,original,0.4,default
+transient,escalate,38,Rule-based,0,original,0.4,default
+transient,retry,1057,Rule-based,0,original,0.4,default
+transient,switch,60,Rule-based,0,original,0.4,default
+persistent,retry,1848,Always-retry,0,original,0.4,default
+persistent,stop,252,Always-retry,0,original,0.4,default
+silent,retry,689,Always-retry,0,original,0.4,default
+silent,stop,25,Always-retry,0,original,0.4,default
+transient,retry,1124,Always-retry,0,original,0.4,default
+transient,stop,2,Always-retry,0,original,0.4,default
+persistent,retry,686,PPO v1 (original),0,original,0.2,escalation x0.5
+persistent,switch,210,PPO v1 (original),0,original,0.2,escalation x0.5
+silent,retry,389,PPO v1 (original),0,original,0.2,escalation x0.5
+silent,switch,22,PPO v1 (original),0,original,0.2,escalation x0.5
+transient,retry,561,PPO v1 (original),0,original,0.2,escalation x0.5
+transient,switch,16,PPO v1 (original),0,original,0.2,escalation x0.5
+persistent,escalate,47,PPO v2 (improved),0,original,0.2,escalation x0.5
+persistent,retry,301,PPO v2 (improved),0,original,0.2,escalation x0.5
+persistent,switch,219,PPO v2 (improved),0,original,0.2,escalation x0.5
+silent,retry,416,PPO v2 (improved),0,original,0.2,escalation x0.5
+silent,switch,18,PPO v2 (improved),0,original,0.2,escalation x0.5
+transient,retry,536,PPO v2 (improved),0,original,0.2,escalation x0.5
+transient,switch,36,PPO v2 (improved),0,original,0.2,escalation x0.5
+persistent,escalate,31,PPO v2 without new state,0,original,0.2,escalation x0.5
+persistent,retry,588,PPO v2 without new state,0,original,0.2,escalation x0.5
+persistent,switch,200,PPO v2 without new state,0,original,0.2,escalation x0.5
+silent,retry,408,PPO v2 without new state,0,original,0.2,escalation x0.5
+silent,switch,15,PPO v2 without new state,0,original,0.2,escalation x0.5
+transient,retry,578,PPO v2 without new state,0,original,0.2,escalation x0.5
+transient,switch,9,PPO v2 without new state,0,original,0.2,escalation x0.5
+persistent,escalate,78,Contextual bandit,0,original,0.2,escalation x0.5
+persistent,retry,113,Contextual bandit,0,original,0.2,escalation x0.5
+persistent,switch,210,Contextual bandit,0,original,0.2,escalation x0.5
+silent,retry,162,Contextual bandit,0,original,0.2,escalation x0.5
+silent,switch,160,Contextual bandit,0,original,0.2,escalation x0.5
+transient,escalate,2,Contextual bandit,0,original,0.2,escalation x0.5
+transient,retry,182,Contextual bandit,0,original,0.2,escalation x0.5
+transient,switch,346,Contextual bandit,0,original,0.2,escalation x0.5
+persistent,escalate,89,Rule-based,0,original,0.2,escalation x0.5
+persistent,retry,535,Rule-based,0,original,0.2,escalation x0.5
+persistent,switch,147,Rule-based,0,original,0.2,escalation x0.5
+silent,escalate,25,Rule-based,0,original,0.2,escalation x0.5
+silent,retry,312,Rule-based,0,original,0.2,escalation x0.5
+silent,switch,36,Rule-based,0,original,0.2,escalation x0.5
+transient,escalate,12,Rule-based,0,original,0.2,escalation x0.5
+transient,retry,520,Rule-based,0,original,0.2,escalation x0.5
+transient,switch,13,Rule-based,0,original,0.2,escalation x0.5
+persistent,retry,1008,Always-retry,0,original,0.2,escalation x0.5
+persistent,stop,140,Always-retry,0,original,0.2,escalation x0.5
+silent,retry,386,Always-retry,0,original,0.2,escalation x0.5
+silent,stop,11,Always-retry,0,original,0.2,escalation x0.5
+transient,retry,523,Always-retry,0,original,0.2,escalation x0.5
+transient,stop,1,Always-retry,0,original,0.2,escalation x0.5
+persistent,retry,686,PPO v1 (original),0,original,0.2,escalation x2
+persistent,switch,210,PPO v1 (original),0,original,0.2,escalation x2
+silent,retry,389,PPO v1 (original),0,original,0.2,escalation x2
+silent,switch,22,PPO v1 (original),0,original,0.2,escalation x2
+transient,retry,561,PPO v1 (original),0,original,0.2,escalation x2
+transient,switch,16,PPO v1 (original),0,original,0.2,escalation x2
+persistent,retry,707,PPO v2 (improved),0,original,0.2,escalation x2
+persistent,switch,219,PPO v2 (improved),0,original,0.2,escalation x2
+silent,retry,398,PPO v2 (improved),0,original,0.2,escalation x2
+silent,switch,20,PPO v2 (improved),0,original,0.2,escalation x2
+transient,retry,541,PPO v2 (improved),0,original,0.2,escalation x2
+transient,switch,46,PPO v2 (improved),0,original,0.2,escalation x2
+persistent,escalate,31,PPO v2 without new state,0,original,0.2,escalation x2
+persistent,retry,588,PPO v2 without new state,0,original,0.2,escalation x2
+persistent,switch,200,PPO v2 without new state,0,original,0.2,escalation x2
+silent,retry,408,PPO v2 without new state,0,original,0.2,escalation x2
+silent,switch,15,PPO v2 without new state,0,original,0.2,escalation x2
+transient,retry,578,PPO v2 without new state,0,original,0.2,escalation x2
+transient,switch,9,PPO v2 without new state,0,original,0.2,escalation x2
+persistent,escalate,78,Contextual bandit,0,original,0.2,escalation x2
+persistent,retry,113,Contextual bandit,0,original,0.2,escalation x2
+persistent,switch,210,Contextual bandit,0,original,0.2,escalation x2
+silent,retry,162,Contextual bandit,0,original,0.2,escalation x2
+silent,switch,160,Contextual bandit,0,original,0.2,escalation x2
+transient,escalate,2,Contextual bandit,0,original,0.2,escalation x2
+transient,retry,182,Contextual bandit,0,original,0.2,escalation x2
+transient,switch,346,Contextual bandit,0,original,0.2,escalation x2
+persistent,escalate,89,Rule-based,0,original,0.2,escalation x2
+persistent,retry,535,Rule-based,0,original,0.2,escalation x2
+persistent,switch,147,Rule-based,0,original,0.2,escalation x2
+silent,escalate,25,Rule-based,0,original,0.2,escalation x2
+silent,retry,312,Rule-based,0,original,0.2,escalation x2
+silent,switch,36,Rule-based,0,original,0.2,escalation x2
+transient,escalate,12,Rule-based,0,original,0.2,escalation x2
+transient,retry,520,Rule-based,0,original,0.2,escalation x2
+transient,switch,13,Rule-based,0,original,0.2,escalation x2
+persistent,retry,1008,Always-retry,0,original,0.2,escalation x2
+persistent,stop,140,Always-retry,0,original,0.2,escalation x2
+silent,retry,386,Always-retry,0,original,0.2,escalation x2
+silent,stop,11,Always-retry,0,original,0.2,escalation x2
+transient,retry,523,Always-retry,0,original,0.2,escalation x2
+transient,stop,1,Always-retry,0,original,0.2,escalation x2
+persistent,retry,905,PPO v1 (original),0,original,0.2,retry cost x3
+persistent,switch,200,PPO v1 (original),0,original,0.2,retry cost x3
+silent,retry,377,PPO v1 (original),0,original,0.2,retry cost x3
+silent,switch,36,PPO v1 (original),0,original,0.2,retry cost x3
+transient,retry,537,PPO v1 (original),0,original,0.2,retry cost x3
+transient,switch,39,PPO v1 (original),0,original,0.2,retry cost x3
+persistent,escalate,42,PPO v2 (improved),0,original,0.2,retry cost x3
+persistent,retry,385,PPO v2 (improved),0,original,0.2,retry cost x3
+persistent,switch,220,PPO v2 (improved),0,original,0.2,retry cost x3
+silent,retry,283,PPO v2 (improved),0,original,0.2,retry cost x3
+silent,switch,89,PPO v2 (improved),0,original,0.2,retry cost x3
+transient,retry,307,PPO v2 (improved),0,original,0.2,retry cost x3
+transient,switch,230,PPO v2 (improved),0,original,0.2,retry cost x3
+persistent,escalate,40,PPO v2 without new state,0,original,0.2,retry cost x3
+persistent,retry,591,PPO v2 without new state,0,original,0.2,retry cost x3
+persistent,switch,195,PPO v2 without new state,0,original,0.2,retry cost x3
+silent,retry,429,PPO v2 without new state,0,original,0.2,retry cost x3
+silent,switch,16,PPO v2 without new state,0,original,0.2,retry cost x3
+transient,retry,560,PPO v2 without new state,0,original,0.2,retry cost x3
+transient,switch,8,PPO v2 without new state,0,original,0.2,retry cost x3
+persistent,escalate,78,Contextual bandit,0,original,0.2,retry cost x3
+persistent,retry,113,Contextual bandit,0,original,0.2,retry cost x3
+persistent,switch,210,Contextual bandit,0,original,0.2,retry cost x3
+silent,retry,162,Contextual bandit,0,original,0.2,retry cost x3
+silent,switch,160,Contextual bandit,0,original,0.2,retry cost x3
+transient,escalate,2,Contextual bandit,0,original,0.2,retry cost x3
+transient,retry,182,Contextual bandit,0,original,0.2,retry cost x3
+transient,switch,346,Contextual bandit,0,original,0.2,retry cost x3
+persistent,escalate,89,Rule-based,0,original,0.2,retry cost x3
+persistent,retry,535,Rule-based,0,original,0.2,retry cost x3
+persistent,switch,147,Rule-based,0,original,0.2,retry cost x3
+silent,escalate,25,Rule-based,0,original,0.2,retry cost x3
+silent,retry,312,Rule-based,0,original,0.2,retry cost x3
+silent,switch,36,Rule-based,0,original,0.2,retry cost x3
+transient,escalate,12,Rule-based,0,original,0.2,retry cost x3
+transient,retry,520,Rule-based,0,original,0.2,retry cost x3
+transient,switch,13,Rule-based,0,original,0.2,retry cost x3
+persistent,retry,1008,Always-retry,0,original,0.2,retry cost x3
+persistent,stop,140,Always-retry,0,original,0.2,retry cost x3
+silent,retry,386,Always-retry,0,original,0.2,retry cost x3
+silent,stop,11,Always-retry,0,original,0.2,retry cost x3
+transient,retry,523,Always-retry,0,original,0.2,retry cost x3
+transient,stop,1,Always-retry,0,original,0.2,retry cost x3
+persistent,retry,752,PPO v1 (original),0,original,0.2,backup cost x3
+persistent,switch,200,PPO v1 (original),0,original,0.2,backup cost x3
+silent,retry,400,PPO v1 (original),0,original,0.2,backup cost x3
+silent,switch,30,PPO v1 (original),0,original,0.2,backup cost x3
+transient,retry,576,PPO v1 (original),0,original,0.2,backup cost x3
+transient,switch,20,PPO v1 (original),0,original,0.2,backup cost x3
+persistent,retry,1042,PPO v2 (improved),0,original,0.2,backup cost x3
+persistent,switch,164,PPO v2 (improved),0,original,0.2,backup cost x3
+silent,retry,423,PPO v2 (improved),0,original,0.2,backup cost x3
+silent,switch,8,PPO v2 (improved),0,original,0.2,backup cost x3
+transient,retry,587,PPO v2 (improved),0,original,0.2,backup cost x3
+transient,switch,1,PPO v2 (improved),0,original,0.2,backup cost x3
+persistent,escalate,31,PPO v2 without new state,0,original,0.2,backup cost x3
+persistent,retry,569,PPO v2 without new state,0,original,0.2,backup cost x3
+persistent,switch,200,PPO v2 without new state,0,original,0.2,backup cost x3
+silent,retry,410,PPO v2 without new state,0,original,0.2,backup cost x3
+silent,switch,17,PPO v2 without new state,0,original,0.2,backup cost x3
+transient,retry,564,PPO v2 without new state,0,original,0.2,backup cost x3
+transient,switch,14,PPO v2 without new state,0,original,0.2,backup cost x3
+persistent,escalate,78,Contextual bandit,0,original,0.2,backup cost x3
+persistent,retry,113,Contextual bandit,0,original,0.2,backup cost x3
+persistent,switch,210,Contextual bandit,0,original,0.2,backup cost x3
+silent,retry,162,Contextual bandit,0,original,0.2,backup cost x3
+silent,switch,160,Contextual bandit,0,original,0.2,backup cost x3
+transient,escalate,2,Contextual bandit,0,original,0.2,backup cost x3
+transient,retry,182,Contextual bandit,0,original,0.2,backup cost x3
+transient,switch,346,Contextual bandit,0,original,0.2,backup cost x3
+persistent,escalate,89,Rule-based,0,original,0.2,backup cost x3
+persistent,retry,535,Rule-based,0,original,0.2,backup cost x3
+persistent,switch,147,Rule-based,0,original,0.2,backup cost x3
+silent,escalate,25,Rule-based,0,original,0.2,backup cost x3
+silent,retry,312,Rule-based,0,original,0.2,backup cost x3
+silent,switch,36,Rule-based,0,original,0.2,backup cost x3
+transient,escalate,12,Rule-based,0,original,0.2,backup cost x3
+transient,retry,520,Rule-based,0,original,0.2,backup cost x3
+transient,switch,13,Rule-based,0,original,0.2,backup cost x3
+persistent,retry,1008,Always-retry,0,original,0.2,backup cost x3
+persistent,stop,140,Always-retry,0,original,0.2,backup cost x3
+silent,retry,386,Always-retry,0,original,0.2,backup cost x3
+silent,stop,11,Always-retry,0,original,0.2,backup cost x3
+transient,retry,523,Always-retry,0,original,0.2,backup cost x3
+transient,stop,1,Always-retry,0,original,0.2,backup cost x3
+persistent,retry,274,PPO v1 (original),0,realistic,0.1,default
+persistent,switch,97,PPO v1 (original),0,realistic,0.1,default
+silent,retry,188,PPO v1 (original),0,realistic,0.1,default
+silent,switch,10,PPO v1 (original),0,realistic,0.1,default
+transient,retry,299,PPO v1 (original),0,realistic,0.1,default
+transient,switch,5,PPO v1 (original),0,realistic,0.1,default
+persistent,escalate,36,PPO v2 (improved),0,realistic,0.1,default
+persistent,retry,241,PPO v2 (improved),0,realistic,0.1,default
+persistent,switch,100,PPO v2 (improved),0,realistic,0.1,default
+silent,retry,179,PPO v2 (improved),0,realistic,0.1,default
+silent,switch,11,PPO v2 (improved),0,realistic,0.1,default
+transient,retry,277,PPO v2 (improved),0,realistic,0.1,default
+transient,switch,24,PPO v2 (improved),0,realistic,0.1,default
+persistent,escalate,11,PPO v2 without new state,0,realistic,0.1,default
+persistent,retry,273,PPO v2 without new state,0,realistic,0.1,default
+persistent,switch,99,PPO v2 without new state,0,realistic,0.1,default
+silent,retry,191,PPO v2 without new state,0,realistic,0.1,default
+silent,switch,8,PPO v2 without new state,0,realistic,0.1,default
+transient,retry,301,PPO v2 without new state,0,realistic,0.1,default
+transient,switch,4,PPO v2 without new state,0,realistic,0.1,default
+persistent,escalate,29,Contextual bandit,0,realistic,0.1,default
+persistent,retry,44,Contextual bandit,0,realistic,0.1,default
+persistent,switch,116,Contextual bandit,0,realistic,0.1,default
+silent,retry,75,Contextual bandit,0,realistic,0.1,default
+silent,switch,69,Contextual bandit,0,realistic,0.1,default
+transient,escalate,1,Contextual bandit,0,realistic,0.1,default
+transient,retry,73,Contextual bandit,0,realistic,0.1,default
+transient,switch,184,Contextual bandit,0,realistic,0.1,default
+persistent,escalate,38,Rule-based,0,realistic,0.1,default
+persistent,retry,270,Rule-based,0,realistic,0.1,default
+persistent,switch,82,Rule-based,0,realistic,0.1,default
+silent,escalate,14,Rule-based,0,realistic,0.1,default
+silent,retry,150,Rule-based,0,realistic,0.1,default
+silent,switch,15,Rule-based,0,realistic,0.1,default
+transient,escalate,2,Rule-based,0,realistic,0.1,default
+transient,retry,292,Rule-based,0,realistic,0.1,default
+transient,switch,4,Rule-based,0,realistic,0.1,default
+persistent,retry,590,Always-retry,0,realistic,0.1,default
+persistent,stop,93,Always-retry,0,realistic,0.1,default
+silent,retry,173,Always-retry,0,realistic,0.1,default
+silent,stop,4,Always-retry,0,realistic,0.1,default
+transient,retry,278,Always-retry,0,realistic,0.1,default
+persistent,retry,552,PPO v1 (original),0,realistic,0.2,default
+persistent,switch,202,PPO v1 (original),0,realistic,0.2,default
+silent,retry,394,PPO v1 (original),0,realistic,0.2,default
+silent,switch,27,PPO v1 (original),0,realistic,0.2,default
+transient,retry,551,PPO v1 (original),0,realistic,0.2,default
+transient,switch,17,PPO v1 (original),0,realistic,0.2,default
+persistent,escalate,84,PPO v2 (improved),0,realistic,0.2,default
+persistent,retry,536,PPO v2 (improved),0,realistic,0.2,default
+persistent,switch,186,PPO v2 (improved),0,realistic,0.2,default
+silent,retry,380,PPO v2 (improved),0,realistic,0.2,default
+silent,switch,22,PPO v2 (improved),0,realistic,0.2,default
+transient,retry,510,PPO v2 (improved),0,realistic,0.2,default
+transient,switch,49,PPO v2 (improved),0,realistic,0.2,default
+persistent,escalate,30,PPO v2 without new state,0,realistic,0.2,default
+persistent,retry,555,PPO v2 without new state,0,realistic,0.2,default
+persistent,switch,197,PPO v2 without new state,0,realistic,0.2,default
+silent,retry,415,PPO v2 without new state,0,realistic,0.2,default
+silent,switch,13,PPO v2 without new state,0,realistic,0.2,default
+transient,retry,544,PPO v2 without new state,0,realistic,0.2,default
+transient,switch,14,PPO v2 without new state,0,realistic,0.2,default
+persistent,escalate,85,Contextual bandit,0,realistic,0.2,default
+persistent,retry,114,Contextual bandit,0,realistic,0.2,default
+persistent,switch,220,Contextual bandit,0,realistic,0.2,default
+silent,retry,117,Contextual bandit,0,realistic,0.2,default
+silent,switch,168,Contextual bandit,0,realistic,0.2,default
+transient,escalate,6,Contextual bandit,0,realistic,0.2,default
+transient,retry,174,Contextual bandit,0,realistic,0.2,default
+transient,switch,345,Contextual bandit,0,realistic,0.2,default
+persistent,escalate,83,Rule-based,0,realistic,0.2,default
+persistent,retry,542,Rule-based,0,realistic,0.2,default
+persistent,switch,176,Rule-based,0,realistic,0.2,default
+silent,escalate,19,Rule-based,0,realistic,0.2,default
+silent,retry,308,Rule-based,0,realistic,0.2,default
+silent,switch,42,Rule-based,0,realistic,0.2,default
+transient,escalate,10,Rule-based,0,realistic,0.2,default
+transient,retry,527,Rule-based,0,realistic,0.2,default
+transient,switch,11,Rule-based,0,realistic,0.2,default
+persistent,retry,1074,Always-retry,0,realistic,0.2,default
+persistent,stop,173,Always-retry,0,realistic,0.2,default
+silent,retry,382,Always-retry,0,realistic,0.2,default
+silent,stop,10,Always-retry,0,realistic,0.2,default
+transient,retry,522,Always-retry,0,realistic,0.2,default
+transient,stop,1,Always-retry,0,realistic,0.2,default
+persistent,retry,1046,PPO v1 (original),0,realistic,0.4,default
+persistent,switch,456,PPO v1 (original),0,realistic,0.4,default
+silent,retry,787,PPO v1 (original),0,realistic,0.4,default
+silent,switch,78,PPO v1 (original),0,realistic,0.4,default
+transient,retry,1234,PPO v1 (original),0,realistic,0.4,default
+transient,switch,78,PPO v1 (original),0,realistic,0.4,default
+persistent,escalate,118,PPO v2 (improved),0,realistic,0.4,default
+persistent,retry,799,PPO v2 (improved),0,realistic,0.4,default
+persistent,switch,468,PPO v2 (improved),0,realistic,0.4,default
+silent,retry,800,PPO v2 (improved),0,realistic,0.4,default
+silent,switch,72,PPO v2 (improved),0,realistic,0.4,default
+transient,escalate,1,PPO v2 (improved),0,realistic,0.4,default
+transient,retry,1130,PPO v2 (improved),0,realistic,0.4,default
+transient,switch,145,PPO v2 (improved),0,realistic,0.4,default
+persistent,escalate,61,PPO v2 without new state,0,realistic,0.4,default
+persistent,retry,978,PPO v2 without new state,0,realistic,0.4,default
+persistent,switch,453,PPO v2 without new state,0,realistic,0.4,default
+silent,retry,849,PPO v2 without new state,0,realistic,0.4,default
+silent,switch,47,PPO v2 without new state,0,realistic,0.4,default
+transient,retry,1248,PPO v2 without new state,0,realistic,0.4,default
+transient,switch,62,PPO v2 without new state,0,realistic,0.4,default
+persistent,escalate,146,Contextual bandit,0,realistic,0.4,default
+persistent,retry,194,Contextual bandit,0,realistic,0.4,default
+persistent,switch,500,Contextual bandit,0,realistic,0.4,default
+silent,retry,284,Contextual bandit,0,realistic,0.4,default
+silent,switch,313,Contextual bandit,0,realistic,0.4,default
+transient,escalate,17,Contextual bandit,0,realistic,0.4,default
+transient,retry,404,Contextual bandit,0,realistic,0.4,default
+transient,switch,750,Contextual bandit,0,realistic,0.4,default
+persistent,escalate,185,Rule-based,0,realistic,0.4,default
+persistent,retry,960,Rule-based,0,realistic,0.4,default
+persistent,switch,292,Rule-based,0,realistic,0.4,default
+silent,escalate,48,Rule-based,0,realistic,0.4,default
+silent,retry,537,Rule-based,0,realistic,0.4,default
+silent,switch,90,Rule-based,0,realistic,0.4,default
+transient,escalate,43,Rule-based,0,realistic,0.4,default
+transient,retry,1076,Rule-based,0,realistic,0.4,default
+transient,switch,63,Rule-based,0,realistic,0.4,default
+persistent,retry,1812,Always-retry,0,realistic,0.4,default
+persistent,stop,286,Always-retry,0,realistic,0.4,default
+silent,retry,675,Always-retry,0,realistic,0.4,default
+silent,stop,23,Always-retry,0,realistic,0.4,default
+transient,retry,1071,Always-retry,0,realistic,0.4,default
+transient,stop,3,Always-retry,0,realistic,0.4,default
+persistent,retry,552,PPO v1 (original),0,realistic,0.2,escalation x0.5
+persistent,switch,202,PPO v1 (original),0,realistic,0.2,escalation x0.5
+silent,retry,394,PPO v1 (original),0,realistic,0.2,escalation x0.5
+silent,switch,27,PPO v1 (original),0,realistic,0.2,escalation x0.5
+transient,retry,551,PPO v1 (original),0,realistic,0.2,escalation x0.5
+transient,switch,17,PPO v1 (original),0,realistic,0.2,escalation x0.5
+persistent,escalate,67,PPO v2 (improved),0,realistic,0.2,escalation x0.5
+persistent,retry,258,PPO v2 (improved),0,realistic,0.2,escalation x0.5
+persistent,switch,209,PPO v2 (improved),0,realistic,0.2,escalation x0.5
+silent,escalate,3,PPO v2 (improved),0,realistic,0.2,escalation x0.5
+silent,retry,395,PPO v2 (improved),0,realistic,0.2,escalation x0.5
+silent,switch,20,PPO v2 (improved),0,realistic,0.2,escalation x0.5
+transient,escalate,1,PPO v2 (improved),0,realistic,0.2,escalation x0.5
+transient,retry,513,PPO v2 (improved),0,realistic,0.2,escalation x0.5
+transient,switch,48,PPO v2 (improved),0,realistic,0.2,escalation x0.5
+persistent,escalate,30,PPO v2 without new state,0,realistic,0.2,escalation x0.5
+persistent,retry,555,PPO v2 without new state,0,realistic,0.2,escalation x0.5
+persistent,switch,197,PPO v2 without new state,0,realistic,0.2,escalation x0.5
+silent,retry,415,PPO v2 without new state,0,realistic,0.2,escalation x0.5
+silent,switch,13,PPO v2 without new state,0,realistic,0.2,escalation x0.5
+transient,retry,544,PPO v2 without new state,0,realistic,0.2,escalation x0.5
+transient,switch,14,PPO v2 without new state,0,realistic,0.2,escalation x0.5
+persistent,escalate,85,Contextual bandit,0,realistic,0.2,escalation x0.5
+persistent,retry,114,Contextual bandit,0,realistic,0.2,escalation x0.5
+persistent,switch,220,Contextual bandit,0,realistic,0.2,escalation x0.5
+silent,retry,117,Contextual bandit,0,realistic,0.2,escalation x0.5
+silent,switch,168,Contextual bandit,0,realistic,0.2,escalation x0.5
+transient,escalate,6,Contextual bandit,0,realistic,0.2,escalation x0.5
+transient,retry,174,Contextual bandit,0,realistic,0.2,escalation x0.5
+transient,switch,345,Contextual bandit,0,realistic,0.2,escalation x0.5
+persistent,escalate,83,Rule-based,0,realistic,0.2,escalation x0.5
+persistent,retry,542,Rule-based,0,realistic,0.2,escalation x0.5
+persistent,switch,176,Rule-based,0,realistic,0.2,escalation x0.5
+silent,escalate,19,Rule-based,0,realistic,0.2,escalation x0.5
+silent,retry,308,Rule-based,0,realistic,0.2,escalation x0.5
+silent,switch,42,Rule-based,0,realistic,0.2,escalation x0.5
+transient,escalate,10,Rule-based,0,realistic,0.2,escalation x0.5
+transient,retry,527,Rule-based,0,realistic,0.2,escalation x0.5
+transient,switch,11,Rule-based,0,realistic,0.2,escalation x0.5
+persistent,retry,1074,Always-retry,0,realistic,0.2,escalation x0.5
+persistent,stop,173,Always-retry,0,realistic,0.2,escalation x0.5
+silent,retry,382,Always-retry,0,realistic,0.2,escalation x0.5
+silent,stop,10,Always-retry,0,realistic,0.2,escalation x0.5
+transient,retry,522,Always-retry,0,realistic,0.2,escalation x0.5
+transient,stop,1,Always-retry,0,realistic,0.2,escalation x0.5
+persistent,retry,552,PPO v1 (original),0,realistic,0.2,escalation x2
+persistent,switch,202,PPO v1 (original),0,realistic,0.2,escalation x2
+silent,retry,394,PPO v1 (original),0,realistic,0.2,escalation x2
+silent,switch,27,PPO v1 (original),0,realistic,0.2,escalation x2
+transient,retry,551,PPO v1 (original),0,realistic,0.2,escalation x2
+transient,switch,17,PPO v1 (original),0,realistic,0.2,escalation x2
+persistent,retry,544,PPO v2 (improved),0,realistic,0.2,escalation x2
+persistent,switch,196,PPO v2 (improved),0,realistic,0.2,escalation x2
+silent,retry,389,PPO v2 (improved),0,realistic,0.2,escalation x2
+silent,switch,25,PPO v2 (improved),0,realistic,0.2,escalation x2
+transient,retry,513,PPO v2 (improved),0,realistic,0.2,escalation x2
+transient,switch,40,PPO v2 (improved),0,realistic,0.2,escalation x2
+persistent,escalate,30,PPO v2 without new state,0,realistic,0.2,escalation x2
+persistent,retry,555,PPO v2 without new state,0,realistic,0.2,escalation x2
+persistent,switch,197,PPO v2 without new state,0,realistic,0.2,escalation x2
+silent,retry,415,PPO v2 without new state,0,realistic,0.2,escalation x2
+silent,switch,13,PPO v2 without new state,0,realistic,0.2,escalation x2
+transient,retry,544,PPO v2 without new state,0,realistic,0.2,escalation x2
+transient,switch,14,PPO v2 without new state,0,realistic,0.2,escalation x2
+persistent,escalate,85,Contextual bandit,0,realistic,0.2,escalation x2
+persistent,retry,114,Contextual bandit,0,realistic,0.2,escalation x2
+persistent,switch,220,Contextual bandit,0,realistic,0.2,escalation x2
+silent,retry,117,Contextual bandit,0,realistic,0.2,escalation x2
+silent,switch,168,Contextual bandit,0,realistic,0.2,escalation x2
+transient,escalate,6,Contextual bandit,0,realistic,0.2,escalation x2
+transient,retry,174,Contextual bandit,0,realistic,0.2,escalation x2
+transient,switch,345,Contextual bandit,0,realistic,0.2,escalation x2
+persistent,escalate,83,Rule-based,0,realistic,0.2,escalation x2
+persistent,retry,542,Rule-based,0,realistic,0.2,escalation x2
+persistent,switch,176,Rule-based,0,realistic,0.2,escalation x2
+silent,escalate,19,Rule-based,0,realistic,0.2,escalation x2
+silent,retry,308,Rule-based,0,realistic,0.2,escalation x2
+silent,switch,42,Rule-based,0,realistic,0.2,escalation x2
+transient,escalate,10,Rule-based,0,realistic,0.2,escalation x2
+transient,retry,527,Rule-based,0,realistic,0.2,escalation x2
+transient,switch,11,Rule-based,0,realistic,0.2,escalation x2
+persistent,retry,1074,Always-retry,0,realistic,0.2,escalation x2
+persistent,stop,173,Always-retry,0,realistic,0.2,escalation x2
+silent,retry,382,Always-retry,0,realistic,0.2,escalation x2
+silent,stop,10,Always-retry,0,realistic,0.2,escalation x2
+transient,retry,522,Always-retry,0,realistic,0.2,escalation x2
+transient,stop,1,Always-retry,0,realistic,0.2,escalation x2
+persistent,retry,503,PPO v1 (original),0,realistic,0.2,retry cost x3
+persistent,switch,212,PPO v1 (original),0,realistic,0.2,retry cost x3
+silent,retry,368,PPO v1 (original),0,realistic,0.2,retry cost x3
+silent,switch,25,PPO v1 (original),0,realistic,0.2,retry cost x3
+transient,retry,525,PPO v1 (original),0,realistic,0.2,retry cost x3
+transient,switch,33,PPO v1 (original),0,realistic,0.2,retry cost x3
+persistent,escalate,85,PPO v2 (improved),0,realistic,0.2,retry cost x3
+persistent,retry,278,PPO v2 (improved),0,realistic,0.2,retry cost x3
+persistent,switch,208,PPO v2 (improved),0,realistic,0.2,retry cost x3
+silent,escalate,2,PPO v2 (improved),0,realistic,0.2,retry cost x3
+silent,retry,286,PPO v2 (improved),0,realistic,0.2,retry cost x3
+silent,switch,87,PPO v2 (improved),0,realistic,0.2,retry cost x3
+transient,escalate,2,PPO v2 (improved),0,realistic,0.2,retry cost x3
+transient,retry,296,PPO v2 (improved),0,realistic,0.2,retry cost x3
+transient,switch,229,PPO v2 (improved),0,realistic,0.2,retry cost x3
+persistent,escalate,45,PPO v2 without new state,0,realistic,0.2,retry cost x3
+persistent,retry,403,PPO v2 without new state,0,realistic,0.2,retry cost x3
+persistent,switch,217,PPO v2 without new state,0,realistic,0.2,retry cost x3
+silent,retry,382,PPO v2 without new state,0,realistic,0.2,retry cost x3
+silent,switch,17,PPO v2 without new state,0,realistic,0.2,retry cost x3
+transient,retry,547,PPO v2 without new state,0,realistic,0.2,retry cost x3
+transient,switch,19,PPO v2 without new state,0,realistic,0.2,retry cost x3
+persistent,escalate,85,Contextual bandit,0,realistic,0.2,retry cost x3
+persistent,retry,114,Contextual bandit,0,realistic,0.2,retry cost x3
+persistent,switch,220,Contextual bandit,0,realistic,0.2,retry cost x3
+silent,retry,117,Contextual bandit,0,realistic,0.2,retry cost x3
+silent,switch,168,Contextual bandit,0,realistic,0.2,retry cost x3
+transient,escalate,6,Contextual bandit,0,realistic,0.2,retry cost x3
+transient,retry,174,Contextual bandit,0,realistic,0.2,retry cost x3
+transient,switch,345,Contextual bandit,0,realistic,0.2,retry cost x3
+persistent,escalate,83,Rule-based,0,realistic,0.2,retry cost x3
+persistent,retry,542,Rule-based,0,realistic,0.2,retry cost x3
+persistent,switch,176,Rule-based,0,realistic,0.2,retry cost x3
+silent,escalate,19,Rule-based,0,realistic,0.2,retry cost x3
+silent,retry,308,Rule-based,0,realistic,0.2,retry cost x3
+silent,switch,42,Rule-based,0,realistic,0.2,retry cost x3
+transient,escalate,10,Rule-based,0,realistic,0.2,retry cost x3
+transient,retry,527,Rule-based,0,realistic,0.2,retry cost x3
+transient,switch,11,Rule-based,0,realistic,0.2,retry cost x3
+persistent,retry,1074,Always-retry,0,realistic,0.2,retry cost x3
+persistent,stop,173,Always-retry,0,realistic,0.2,retry cost x3
+silent,retry,382,Always-retry,0,realistic,0.2,retry cost x3
+silent,stop,10,Always-retry,0,realistic,0.2,retry cost x3
+transient,retry,522,Always-retry,0,realistic,0.2,retry cost x3
+transient,stop,1,Always-retry,0,realistic,0.2,retry cost x3
+persistent,retry,548,PPO v1 (original),0,realistic,0.2,backup cost x3
+persistent,switch,204,PPO v1 (original),0,realistic,0.2,backup cost x3
+silent,retry,395,PPO v1 (original),0,realistic,0.2,backup cost x3
+silent,switch,27,PPO v1 (original),0,realistic,0.2,backup cost x3
+transient,retry,553,PPO v1 (original),0,realistic,0.2,backup cost x3
+transient,switch,19,PPO v1 (original),0,realistic,0.2,backup cost x3
+persistent,escalate,74,PPO v2 (improved),0,realistic,0.2,backup cost x3
+persistent,retry,684,PPO v2 (improved),0,realistic,0.2,backup cost x3
+persistent,switch,186,PPO v2 (improved),0,realistic,0.2,backup cost x3
+silent,retry,411,PPO v2 (improved),0,realistic,0.2,backup cost x3
+silent,switch,7,PPO v2 (improved),0,realistic,0.2,backup cost x3
+transient,retry,566,PPO v2 (improved),0,realistic,0.2,backup cost x3
+transient,switch,2,PPO v2 (improved),0,realistic,0.2,backup cost x3
+persistent,escalate,33,PPO v2 without new state,0,realistic,0.2,backup cost x3
+persistent,retry,546,PPO v2 without new state,0,realistic,0.2,backup cost x3
+persistent,switch,194,PPO v2 without new state,0,realistic,0.2,backup cost x3
+silent,retry,407,PPO v2 without new state,0,realistic,0.2,backup cost x3
+silent,switch,17,PPO v2 without new state,0,realistic,0.2,backup cost x3
+transient,retry,543,PPO v2 without new state,0,realistic,0.2,backup cost x3
+transient,switch,14,PPO v2 without new state,0,realistic,0.2,backup cost x3
+persistent,escalate,85,Contextual bandit,0,realistic,0.2,backup cost x3
+persistent,retry,114,Contextual bandit,0,realistic,0.2,backup cost x3
+persistent,switch,220,Contextual bandit,0,realistic,0.2,backup cost x3
+silent,retry,117,Contextual bandit,0,realistic,0.2,backup cost x3
+silent,switch,168,Contextual bandit,0,realistic,0.2,backup cost x3
+transient,escalate,6,Contextual bandit,0,realistic,0.2,backup cost x3
+transient,retry,174,Contextual bandit,0,realistic,0.2,backup cost x3
+transient,switch,345,Contextual bandit,0,realistic,0.2,backup cost x3
+persistent,escalate,83,Rule-based,0,realistic,0.2,backup cost x3
+persistent,retry,542,Rule-based,0,realistic,0.2,backup cost x3
+persistent,switch,176,Rule-based,0,realistic,0.2,backup cost x3
+silent,escalate,19,Rule-based,0,realistic,0.2,backup cost x3
+silent,retry,308,Rule-based,0,realistic,0.2,backup cost x3
+silent,switch,42,Rule-based,0,realistic,0.2,backup cost x3
+transient,escalate,10,Rule-based,0,realistic,0.2,backup cost x3
+transient,retry,527,Rule-based,0,realistic,0.2,backup cost x3
+transient,switch,11,Rule-based,0,realistic,0.2,backup cost x3
+persistent,retry,1074,Always-retry,0,realistic,0.2,backup cost x3
+persistent,stop,173,Always-retry,0,realistic,0.2,backup cost x3
+silent,retry,382,Always-retry,0,realistic,0.2,backup cost x3
+silent,stop,10,Always-retry,0,realistic,0.2,backup cost x3
+transient,retry,522,Always-retry,0,realistic,0.2,backup cost x3
+transient,stop,1,Always-retry,0,realistic,0.2,backup cost x3
+persistent,retry,366,PPO v1 (original),1,original,0.1,default
+persistent,switch,94,PPO v1 (original),1,original,0.1,default
+silent,retry,132,PPO v1 (original),1,original,0.1,default
+silent,switch,24,PPO v1 (original),1,original,0.1,default
+transient,retry,273,PPO v1 (original),1,original,0.1,default
+transient,switch,21,PPO v1 (original),1,original,0.1,default
+persistent,retry,429,PPO v2 (improved),1,original,0.1,default
+persistent,switch,80,PPO v2 (improved),1,original,0.1,default
+silent,retry,143,PPO v2 (improved),1,original,0.1,default
+silent,switch,25,PPO v2 (improved),1,original,0.1,default
+transient,retry,293,PPO v2 (improved),1,original,0.1,default
+transient,switch,3,PPO v2 (improved),1,original,0.1,default
+persistent,retry,379,PPO v2 without new state,1,original,0.1,default
+persistent,switch,85,PPO v2 without new state,1,original,0.1,default
+silent,retry,175,PPO v2 without new state,1,original,0.1,default
+silent,switch,6,PPO v2 without new state,1,original,0.1,default
+transient,retry,279,PPO v2 without new state,1,original,0.1,default
+transient,switch,9,PPO v2 without new state,1,original,0.1,default
+persistent,escalate,32,Contextual bandit,1,original,0.1,default
+persistent,retry,22,Contextual bandit,1,original,0.1,default
+persistent,switch,99,Contextual bandit,1,original,0.1,default
+silent,retry,53,Contextual bandit,1,original,0.1,default
+silent,switch,64,Contextual bandit,1,original,0.1,default
+transient,escalate,1,Contextual bandit,1,original,0.1,default
+transient,retry,89,Contextual bandit,1,original,0.1,default
+transient,switch,161,Contextual bandit,1,original,0.1,default
+persistent,escalate,40,Rule-based,1,original,0.1,default
+persistent,retry,249,Rule-based,1,original,0.1,default
+persistent,switch,67,Rule-based,1,original,0.1,default
+silent,escalate,9,Rule-based,1,original,0.1,default
+silent,retry,126,Rule-based,1,original,0.1,default
+silent,switch,16,Rule-based,1,original,0.1,default
+transient,escalate,2,Rule-based,1,original,0.1,default
+transient,retry,287,Rule-based,1,original,0.1,default
+transient,switch,3,Rule-based,1,original,0.1,default
+persistent,retry,490,Always-retry,1,original,0.1,default
+persistent,stop,61,Always-retry,1,original,0.1,default
+silent,retry,165,Always-retry,1,original,0.1,default
+silent,stop,5,Always-retry,1,original,0.1,default
+transient,retry,282,Always-retry,1,original,0.1,default
+persistent,retry,544,PPO v1 (original),1,original,0.2,default
+persistent,switch,218,PPO v1 (original),1,original,0.2,default
+silent,retry,277,PPO v1 (original),1,original,0.2,default
+silent,switch,59,PPO v1 (original),1,original,0.2,default
+transient,retry,518,PPO v1 (original),1,original,0.2,default
+transient,switch,48,PPO v1 (original),1,original,0.2,default
+persistent,retry,699,PPO v2 (improved),1,original,0.2,default
+persistent,switch,210,PPO v2 (improved),1,original,0.2,default
+silent,retry,342,PPO v2 (improved),1,original,0.2,default
+silent,switch,42,PPO v2 (improved),1,original,0.2,default
+transient,retry,557,PPO v2 (improved),1,original,0.2,default
+transient,switch,12,PPO v2 (improved),1,original,0.2,default
+persistent,retry,802,PPO v2 without new state,1,original,0.2,default
+persistent,switch,203,PPO v2 without new state,1,original,0.2,default
+silent,retry,361,PPO v2 without new state,1,original,0.2,default
+silent,switch,17,PPO v2 without new state,1,original,0.2,default
+transient,retry,538,PPO v2 without new state,1,original,0.2,default
+transient,switch,30,PPO v2 without new state,1,original,0.2,default
+persistent,escalate,71,Contextual bandit,1,original,0.2,default
+persistent,retry,34,Contextual bandit,1,original,0.2,default
+persistent,switch,207,Contextual bandit,1,original,0.2,default
+silent,retry,123,Contextual bandit,1,original,0.2,default
+silent,switch,141,Contextual bandit,1,original,0.2,default
+transient,escalate,1,Contextual bandit,1,original,0.2,default
+transient,retry,172,Contextual bandit,1,original,0.2,default
+transient,switch,341,Contextual bandit,1,original,0.2,default
+persistent,escalate,67,Rule-based,1,original,0.2,default
+persistent,retry,484,Rule-based,1,original,0.2,default
+persistent,switch,144,Rule-based,1,original,0.2,default
+silent,escalate,19,Rule-based,1,original,0.2,default
+silent,retry,268,Rule-based,1,original,0.2,default
+silent,switch,43,Rule-based,1,original,0.2,default
+transient,escalate,10,Rule-based,1,original,0.2,default
+transient,retry,549,Rule-based,1,original,0.2,default
+transient,switch,14,Rule-based,1,original,0.2,default
+persistent,retry,977,Always-retry,1,original,0.2,default
+persistent,stop,131,Always-retry,1,original,0.2,default
+silent,retry,349,Always-retry,1,original,0.2,default
+silent,stop,8,Always-retry,1,original,0.2,default
+transient,retry,510,Always-retry,1,original,0.2,default
+transient,stop,1,Always-retry,1,original,0.2,default
+persistent,retry,1648,PPO v1 (original),1,original,0.4,default
+persistent,switch,506,PPO v1 (original),1,original,0.4,default
+silent,retry,612,PPO v1 (original),1,original,0.4,default
+silent,switch,164,PPO v1 (original),1,original,0.4,default
+transient,retry,1114,PPO v1 (original),1,original,0.4,default
+transient,switch,140,PPO v1 (original),1,original,0.4,default
+persistent,escalate,2,PPO v2 (improved),1,original,0.4,default
+persistent,retry,1575,PPO v2 (improved),1,original,0.4,default
+persistent,switch,474,PPO v2 (improved),1,original,0.4,default
+silent,retry,682,PPO v2 (improved),1,original,0.4,default
+silent,switch,117,PPO v2 (improved),1,original,0.4,default
+transient,retry,1197,PPO v2 (improved),1,original,0.4,default
+transient,switch,54,PPO v2 (improved),1,original,0.4,default
+persistent,retry,1591,PPO v2 without new state,1,original,0.4,default
+persistent,switch,478,PPO v2 without new state,1,original,0.4,default
+silent,retry,751,PPO v2 without new state,1,original,0.4,default
+silent,switch,58,PPO v2 without new state,1,original,0.4,default
+transient,retry,1203,PPO v2 without new state,1,original,0.4,default
+transient,switch,81,PPO v2 without new state,1,original,0.4,default
+persistent,escalate,156,Contextual bandit,1,original,0.4,default
+persistent,retry,77,Contextual bandit,1,original,0.4,default
+persistent,switch,485,Contextual bandit,1,original,0.4,default
+silent,retry,251,Contextual bandit,1,original,0.4,default
+silent,switch,307,Contextual bandit,1,original,0.4,default
+transient,escalate,14,Contextual bandit,1,original,0.4,default
+transient,retry,377,Contextual bandit,1,original,0.4,default
+transient,switch,758,Contextual bandit,1,original,0.4,default
+persistent,escalate,161,Rule-based,1,original,0.4,default
+persistent,retry,985,Rule-based,1,original,0.4,default
+persistent,switch,290,Rule-based,1,original,0.4,default
+silent,escalate,62,Rule-based,1,original,0.4,default
+silent,retry,557,Rule-based,1,original,0.4,default
+silent,switch,87,Rule-based,1,original,0.4,default
+transient,escalate,38,Rule-based,1,original,0.4,default
+transient,retry,1065,Rule-based,1,original,0.4,default
+transient,switch,51,Rule-based,1,original,0.4,default
+persistent,retry,1915,Always-retry,1,original,0.4,default
+persistent,stop,267,Always-retry,1,original,0.4,default
+silent,retry,704,Always-retry,1,original,0.4,default
+silent,stop,17,Always-retry,1,original,0.4,default
+transient,retry,1061,Always-retry,1,original,0.4,default
+transient,stop,4,Always-retry,1,original,0.4,default
+persistent,retry,544,PPO v1 (original),1,original,0.2,escalation x0.5
+persistent,switch,218,PPO v1 (original),1,original,0.2,escalation x0.5
+silent,retry,277,PPO v1 (original),1,original,0.2,escalation x0.5
+silent,switch,59,PPO v1 (original),1,original,0.2,escalation x0.5
+transient,retry,518,PPO v1 (original),1,original,0.2,escalation x0.5
+transient,switch,48,PPO v1 (original),1,original,0.2,escalation x0.5
+persistent,escalate,60,PPO v2 (improved),1,original,0.2,escalation x0.5
+persistent,retry,214,PPO v2 (improved),1,original,0.2,escalation x0.5
+persistent,switch,189,PPO v2 (improved),1,original,0.2,escalation x0.5
+silent,retry,289,PPO v2 (improved),1,original,0.2,escalation x0.5
+silent,switch,48,PPO v2 (improved),1,original,0.2,escalation x0.5
+transient,escalate,7,PPO v2 (improved),1,original,0.2,escalation x0.5
+transient,retry,513,PPO v2 (improved),1,original,0.2,escalation x0.5
+transient,switch,24,PPO v2 (improved),1,original,0.2,escalation x0.5
+persistent,retry,802,PPO v2 without new state,1,original,0.2,escalation x0.5
+persistent,switch,203,PPO v2 without new state,1,original,0.2,escalation x0.5
+silent,retry,361,PPO v2 without new state,1,original,0.2,escalation x0.5
+silent,switch,17,PPO v2 without new state,1,original,0.2,escalation x0.5
+transient,retry,538,PPO v2 without new state,1,original,0.2,escalation x0.5
+transient,switch,30,PPO v2 without new state,1,original,0.2,escalation x0.5
+persistent,escalate,71,Contextual bandit,1,original,0.2,escalation x0.5
+persistent,retry,34,Contextual bandit,1,original,0.2,escalation x0.5
+persistent,switch,207,Contextual bandit,1,original,0.2,escalation x0.5
+silent,retry,123,Contextual bandit,1,original,0.2,escalation x0.5
+silent,switch,141,Contextual bandit,1,original,0.2,escalation x0.5
+transient,escalate,1,Contextual bandit,1,original,0.2,escalation x0.5
+transient,retry,172,Contextual bandit,1,original,0.2,escalation x0.5
+transient,switch,341,Contextual bandit,1,original,0.2,escalation x0.5
+persistent,escalate,67,Rule-based,1,original,0.2,escalation x0.5
+persistent,retry,484,Rule-based,1,original,0.2,escalation x0.5
+persistent,switch,144,Rule-based,1,original,0.2,escalation x0.5
+silent,escalate,19,Rule-based,1,original,0.2,escalation x0.5
+silent,retry,268,Rule-based,1,original,0.2,escalation x0.5
+silent,switch,43,Rule-based,1,original,0.2,escalation x0.5
+transient,escalate,10,Rule-based,1,original,0.2,escalation x0.5
+transient,retry,549,Rule-based,1,original,0.2,escalation x0.5
+transient,switch,14,Rule-based,1,original,0.2,escalation x0.5
+persistent,retry,977,Always-retry,1,original,0.2,escalation x0.5
+persistent,stop,131,Always-retry,1,original,0.2,escalation x0.5
+silent,retry,349,Always-retry,1,original,0.2,escalation x0.5
+silent,stop,8,Always-retry,1,original,0.2,escalation x0.5
+transient,retry,510,Always-retry,1,original,0.2,escalation x0.5
+transient,stop,1,Always-retry,1,original,0.2,escalation x0.5
+persistent,retry,544,PPO v1 (original),1,original,0.2,escalation x2
+persistent,switch,218,PPO v1 (original),1,original,0.2,escalation x2
+silent,retry,277,PPO v1 (original),1,original,0.2,escalation x2
+silent,switch,59,PPO v1 (original),1,original,0.2,escalation x2
+transient,retry,518,PPO v1 (original),1,original,0.2,escalation x2
+transient,switch,48,PPO v1 (original),1,original,0.2,escalation x2
+persistent,retry,713,PPO v2 (improved),1,original,0.2,escalation x2
+persistent,switch,205,PPO v2 (improved),1,original,0.2,escalation x2
+silent,retry,343,PPO v2 (improved),1,original,0.2,escalation x2
+silent,switch,42,PPO v2 (improved),1,original,0.2,escalation x2
+transient,retry,555,PPO v2 (improved),1,original,0.2,escalation x2
+transient,switch,12,PPO v2 (improved),1,original,0.2,escalation x2
+persistent,retry,802,PPO v2 without new state,1,original,0.2,escalation x2
+persistent,switch,203,PPO v2 without new state,1,original,0.2,escalation x2
+silent,retry,361,PPO v2 without new state,1,original,0.2,escalation x2
+silent,switch,17,PPO v2 without new state,1,original,0.2,escalation x2
+transient,retry,538,PPO v2 without new state,1,original,0.2,escalation x2
+transient,switch,30,PPO v2 without new state,1,original,0.2,escalation x2
+persistent,escalate,71,Contextual bandit,1,original,0.2,escalation x2
+persistent,retry,34,Contextual bandit,1,original,0.2,escalation x2
+persistent,switch,207,Contextual bandit,1,original,0.2,escalation x2
+silent,retry,123,Contextual bandit,1,original,0.2,escalation x2
+silent,switch,141,Contextual bandit,1,original,0.2,escalation x2
+transient,escalate,1,Contextual bandit,1,original,0.2,escalation x2
+transient,retry,172,Contextual bandit,1,original,0.2,escalation x2
+transient,switch,341,Contextual bandit,1,original,0.2,escalation x2
+persistent,escalate,67,Rule-based,1,original,0.2,escalation x2
+persistent,retry,484,Rule-based,1,original,0.2,escalation x2
+persistent,switch,144,Rule-based,1,original,0.2,escalation x2
+silent,escalate,19,Rule-based,1,original,0.2,escalation x2
+silent,retry,268,Rule-based,1,original,0.2,escalation x2
+silent,switch,43,Rule-based,1,original,0.2,escalation x2
+transient,escalate,10,Rule-based,1,original,0.2,escalation x2
+transient,retry,549,Rule-based,1,original,0.2,escalation x2
+transient,switch,14,Rule-based,1,original,0.2,escalation x2
+persistent,retry,977,Always-retry,1,original,0.2,escalation x2
+persistent,stop,131,Always-retry,1,original,0.2,escalation x2
+silent,retry,349,Always-retry,1,original,0.2,escalation x2
+silent,stop,8,Always-retry,1,original,0.2,escalation x2
+transient,retry,510,Always-retry,1,original,0.2,escalation x2
+transient,stop,1,Always-retry,1,original,0.2,escalation x2
+persistent,retry,660,PPO v1 (original),1,original,0.2,retry cost x3
+persistent,switch,213,PPO v1 (original),1,original,0.2,retry cost x3
+silent,retry,240,PPO v1 (original),1,original,0.2,retry cost x3
+silent,switch,69,PPO v1 (original),1,original,0.2,retry cost x3
+transient,retry,508,PPO v1 (original),1,original,0.2,retry cost x3
+transient,switch,56,PPO v1 (original),1,original,0.2,retry cost x3
+persistent,escalate,34,PPO v2 (improved),1,original,0.2,retry cost x3
+persistent,retry,414,PPO v2 (improved),1,original,0.2,retry cost x3
+persistent,switch,204,PPO v2 (improved),1,original,0.2,retry cost x3
+silent,retry,101,PPO v2 (improved),1,original,0.2,retry cost x3
+silent,switch,128,PPO v2 (improved),1,original,0.2,retry cost x3
+transient,retry,305,PPO v2 (improved),1,original,0.2,retry cost x3
+transient,switch,220,PPO v2 (improved),1,original,0.2,retry cost x3
+persistent,retry,840,PPO v2 without new state,1,original,0.2,retry cost x3
+persistent,switch,193,PPO v2 without new state,1,original,0.2,retry cost x3
+silent,retry,361,PPO v2 without new state,1,original,0.2,retry cost x3
+silent,switch,25,PPO v2 without new state,1,original,0.2,retry cost x3
+transient,retry,522,PPO v2 without new state,1,original,0.2,retry cost x3
+transient,switch,42,PPO v2 without new state,1,original,0.2,retry cost x3
+persistent,escalate,71,Contextual bandit,1,original,0.2,retry cost x3
+persistent,retry,34,Contextual bandit,1,original,0.2,retry cost x3
+persistent,switch,207,Contextual bandit,1,original,0.2,retry cost x3
+silent,retry,123,Contextual bandit,1,original,0.2,retry cost x3
+silent,switch,141,Contextual bandit,1,original,0.2,retry cost x3
+transient,escalate,1,Contextual bandit,1,original,0.2,retry cost x3
+transient,retry,172,Contextual bandit,1,original,0.2,retry cost x3
+transient,switch,341,Contextual bandit,1,original,0.2,retry cost x3
+persistent,escalate,67,Rule-based,1,original,0.2,retry cost x3
+persistent,retry,484,Rule-based,1,original,0.2,retry cost x3
+persistent,switch,144,Rule-based,1,original,0.2,retry cost x3
+silent,escalate,19,Rule-based,1,original,0.2,retry cost x3
+silent,retry,268,Rule-based,1,original,0.2,retry cost x3
+silent,switch,43,Rule-based,1,original,0.2,retry cost x3
+transient,escalate,10,Rule-based,1,original,0.2,retry cost x3
+transient,retry,549,Rule-based,1,original,0.2,retry cost x3
+transient,switch,14,Rule-based,1,original,0.2,retry cost x3
+persistent,retry,977,Always-retry,1,original,0.2,retry cost x3
+persistent,stop,131,Always-retry,1,original,0.2,retry cost x3
+silent,retry,349,Always-retry,1,original,0.2,retry cost x3
+silent,stop,8,Always-retry,1,original,0.2,retry cost x3
+transient,retry,510,Always-retry,1,original,0.2,retry cost x3
+transient,stop,1,Always-retry,1,original,0.2,retry cost x3
+persistent,retry,538,PPO v1 (original),1,original,0.2,backup cost x3
+persistent,switch,217,PPO v1 (original),1,original,0.2,backup cost x3
+silent,retry,250,PPO v1 (original),1,original,0.2,backup cost x3
+silent,switch,65,PPO v1 (original),1,original,0.2,backup cost x3
+transient,retry,527,PPO v1 (original),1,original,0.2,backup cost x3
+transient,switch,53,PPO v1 (original),1,original,0.2,backup cost x3
+persistent,escalate,1,PPO v2 (improved),1,original,0.2,backup cost x3
+persistent,retry,757,PPO v2 (improved),1,original,0.2,backup cost x3
+persistent,switch,195,PPO v2 (improved),1,original,0.2,backup cost x3
+silent,retry,356,PPO v2 (improved),1,original,0.2,backup cost x3
+silent,switch,10,PPO v2 (improved),1,original,0.2,backup cost x3
+transient,retry,569,PPO v2 (improved),1,original,0.2,backup cost x3
+transient,switch,4,PPO v2 (improved),1,original,0.2,backup cost x3
+persistent,retry,864,PPO v2 without new state,1,original,0.2,backup cost x3
+persistent,switch,194,PPO v2 without new state,1,original,0.2,backup cost x3
+silent,retry,381,PPO v2 without new state,1,original,0.2,backup cost x3
+silent,switch,19,PPO v2 without new state,1,original,0.2,backup cost x3
+transient,retry,541,PPO v2 without new state,1,original,0.2,backup cost x3
+transient,switch,31,PPO v2 without new state,1,original,0.2,backup cost x3
+persistent,escalate,71,Contextual bandit,1,original,0.2,backup cost x3
+persistent,retry,34,Contextual bandit,1,original,0.2,backup cost x3
+persistent,switch,207,Contextual bandit,1,original,0.2,backup cost x3
+silent,retry,123,Contextual bandit,1,original,0.2,backup cost x3
+silent,switch,141,Contextual bandit,1,original,0.2,backup cost x3
+transient,escalate,1,Contextual bandit,1,original,0.2,backup cost x3
+transient,retry,172,Contextual bandit,1,original,0.2,backup cost x3
+transient,switch,341,Contextual bandit,1,original,0.2,backup cost x3
+persistent,escalate,67,Rule-based,1,original,0.2,backup cost x3
+persistent,retry,484,Rule-based,1,original,0.2,backup cost x3
+persistent,switch,144,Rule-based,1,original,0.2,backup cost x3
+silent,escalate,19,Rule-based,1,original,0.2,backup cost x3
+silent,retry,268,Rule-based,1,original,0.2,backup cost x3
+silent,switch,43,Rule-based,1,original,0.2,backup cost x3
+transient,escalate,10,Rule-based,1,original,0.2,backup cost x3
+transient,retry,549,Rule-based,1,original,0.2,backup cost x3
+transient,switch,14,Rule-based,1,original,0.2,backup cost x3
+persistent,retry,977,Always-retry,1,original,0.2,backup cost x3
+persistent,stop,131,Always-retry,1,original,0.2,backup cost x3
+silent,retry,349,Always-retry,1,original,0.2,backup cost x3
+silent,stop,8,Always-retry,1,original,0.2,backup cost x3
+transient,retry,510,Always-retry,1,original,0.2,backup cost x3
+transient,stop,1,Always-retry,1,original,0.2,backup cost x3
+persistent,retry,235,PPO v1 (original),1,realistic,0.1,default
+persistent,switch,84,PPO v1 (original),1,realistic,0.1,default
+silent,retry,118,PPO v1 (original),1,realistic,0.1,default
+silent,switch,33,PPO v1 (original),1,realistic,0.1,default
+transient,retry,276,PPO v1 (original),1,realistic,0.1,default
+transient,switch,20,PPO v1 (original),1,realistic,0.1,default
+persistent,escalate,38,PPO v2 (improved),1,realistic,0.1,default
+persistent,retry,246,PPO v2 (improved),1,realistic,0.1,default
+persistent,switch,80,PPO v2 (improved),1,realistic,0.1,default
+silent,retry,150,PPO v2 (improved),1,realistic,0.1,default
+silent,switch,20,PPO v2 (improved),1,realistic,0.1,default
+transient,retry,287,PPO v2 (improved),1,realistic,0.1,default
+transient,switch,8,PPO v2 (improved),1,realistic,0.1,default
+persistent,retry,267,PPO v2 without new state,1,realistic,0.1,default
+persistent,switch,83,PPO v2 without new state,1,realistic,0.1,default
+silent,retry,177,PPO v2 without new state,1,realistic,0.1,default
+silent,switch,8,PPO v2 without new state,1,realistic,0.1,default
+transient,retry,274,PPO v2 without new state,1,realistic,0.1,default
+transient,switch,11,PPO v2 without new state,1,realistic,0.1,default
+persistent,escalate,33,Contextual bandit,1,realistic,0.1,default
+persistent,retry,10,Contextual bandit,1,realistic,0.1,default
+persistent,switch,107,Contextual bandit,1,realistic,0.1,default
+silent,retry,49,Contextual bandit,1,realistic,0.1,default
+silent,switch,63,Contextual bandit,1,realistic,0.1,default
+transient,escalate,2,Contextual bandit,1,realistic,0.1,default
+transient,retry,88,Contextual bandit,1,realistic,0.1,default
+transient,switch,175,Contextual bandit,1,realistic,0.1,default
+persistent,escalate,47,Rule-based,1,realistic,0.1,default
+persistent,retry,251,Rule-based,1,realistic,0.1,default
+persistent,switch,75,Rule-based,1,realistic,0.1,default
+silent,escalate,6,Rule-based,1,realistic,0.1,default
+silent,retry,128,Rule-based,1,realistic,0.1,default
+silent,switch,20,Rule-based,1,realistic,0.1,default
+transient,escalate,1,Rule-based,1,realistic,0.1,default
+transient,retry,284,Rule-based,1,realistic,0.1,default
+transient,switch,4,Rule-based,1,realistic,0.1,default
+persistent,retry,544,Always-retry,1,realistic,0.1,default
+persistent,stop,81,Always-retry,1,realistic,0.1,default
+silent,retry,163,Always-retry,1,realistic,0.1,default
+silent,stop,5,Always-retry,1,realistic,0.1,default
+transient,retry,271,Always-retry,1,realistic,0.1,default
+persistent,retry,464,PPO v1 (original),1,realistic,0.2,default
+persistent,switch,195,PPO v1 (original),1,realistic,0.2,default
+silent,retry,282,PPO v1 (original),1,realistic,0.2,default
+silent,switch,65,PPO v1 (original),1,realistic,0.2,default
+transient,retry,513,PPO v1 (original),1,realistic,0.2,default
+transient,switch,51,PPO v1 (original),1,realistic,0.2,default
+persistent,escalate,60,PPO v2 (improved),1,realistic,0.2,default
+persistent,retry,409,PPO v2 (improved),1,realistic,0.2,default
+persistent,switch,167,PPO v2 (improved),1,realistic,0.2,default
+silent,retry,311,PPO v2 (improved),1,realistic,0.2,default
+silent,switch,43,PPO v2 (improved),1,realistic,0.2,default
+transient,escalate,1,PPO v2 (improved),1,realistic,0.2,default
+transient,retry,547,PPO v2 (improved),1,realistic,0.2,default
+transient,switch,19,PPO v2 (improved),1,realistic,0.2,default
+persistent,retry,416,PPO v2 without new state,1,realistic,0.2,default
+persistent,switch,216,PPO v2 without new state,1,realistic,0.2,default
+silent,retry,360,PPO v2 without new state,1,realistic,0.2,default
+silent,switch,19,PPO v2 without new state,1,realistic,0.2,default
+transient,retry,546,PPO v2 without new state,1,realistic,0.2,default
+transient,switch,25,PPO v2 without new state,1,realistic,0.2,default
+persistent,escalate,73,Contextual bandit,1,realistic,0.2,default
+persistent,retry,44,Contextual bandit,1,realistic,0.2,default
+persistent,switch,211,Contextual bandit,1,realistic,0.2,default
+silent,retry,114,Contextual bandit,1,realistic,0.2,default
+silent,switch,144,Contextual bandit,1,realistic,0.2,default
+transient,escalate,5,Contextual bandit,1,realistic,0.2,default
+transient,retry,139,Contextual bandit,1,realistic,0.2,default
+transient,switch,348,Contextual bandit,1,realistic,0.2,default
+persistent,escalate,80,Rule-based,1,realistic,0.2,default
+persistent,retry,492,Rule-based,1,realistic,0.2,default
+persistent,switch,151,Rule-based,1,realistic,0.2,default
+silent,escalate,21,Rule-based,1,realistic,0.2,default
+silent,retry,280,Rule-based,1,realistic,0.2,default
+silent,switch,43,Rule-based,1,realistic,0.2,default
+transient,escalate,9,Rule-based,1,realistic,0.2,default
+transient,retry,529,Rule-based,1,realistic,0.2,default
+transient,switch,13,Rule-based,1,realistic,0.2,default
+persistent,retry,989,Always-retry,1,realistic,0.2,default
+persistent,stop,144,Always-retry,1,realistic,0.2,default
+silent,retry,348,Always-retry,1,realistic,0.2,default
+silent,stop,8,Always-retry,1,realistic,0.2,default
+transient,retry,515,Always-retry,1,realistic,0.2,default
+transient,stop,1,Always-retry,1,realistic,0.2,default
+persistent,retry,995,PPO v1 (original),1,realistic,0.4,default
+persistent,switch,467,PPO v1 (original),1,realistic,0.4,default
+silent,retry,601,PPO v1 (original),1,realistic,0.4,default
+silent,switch,167,PPO v1 (original),1,realistic,0.4,default
+transient,retry,1104,PPO v1 (original),1,realistic,0.4,default
+transient,switch,151,PPO v1 (original),1,realistic,0.4,default
+persistent,escalate,118,PPO v2 (improved),1,realistic,0.4,default
+persistent,retry,760,PPO v2 (improved),1,realistic,0.4,default
+persistent,switch,477,PPO v2 (improved),1,realistic,0.4,default
+silent,retry,665,PPO v2 (improved),1,realistic,0.4,default
+silent,switch,116,PPO v2 (improved),1,realistic,0.4,default
+transient,escalate,1,PPO v2 (improved),1,realistic,0.4,default
+transient,retry,1183,PPO v2 (improved),1,realistic,0.4,default
+transient,switch,80,PPO v2 (improved),1,realistic,0.4,default
+persistent,retry,1051,PPO v2 without new state,1,realistic,0.4,default
+persistent,switch,455,PPO v2 without new state,1,realistic,0.4,default
+silent,retry,745,PPO v2 without new state,1,realistic,0.4,default
+silent,switch,48,PPO v2 without new state,1,realistic,0.4,default
+transient,retry,1197,PPO v2 without new state,1,realistic,0.4,default
+transient,switch,74,PPO v2 without new state,1,realistic,0.4,default
+persistent,escalate,141,Contextual bandit,1,realistic,0.4,default
+persistent,retry,77,Contextual bandit,1,realistic,0.4,default
+persistent,switch,484,Contextual bandit,1,realistic,0.4,default
+silent,retry,202,Contextual bandit,1,realistic,0.4,default
+silent,switch,336,Contextual bandit,1,realistic,0.4,default
+transient,escalate,20,Contextual bandit,1,realistic,0.4,default
+transient,retry,401,Contextual bandit,1,realistic,0.4,default
+transient,switch,720,Contextual bandit,1,realistic,0.4,default
+persistent,escalate,192,Rule-based,1,realistic,0.4,default
+persistent,retry,1003,Rule-based,1,realistic,0.4,default
+persistent,switch,310,Rule-based,1,realistic,0.4,default
+silent,escalate,54,Rule-based,1,realistic,0.4,default
+silent,retry,553,Rule-based,1,realistic,0.4,default
+silent,switch,91,Rule-based,1,realistic,0.4,default
+transient,escalate,34,Rule-based,1,realistic,0.4,default
+transient,retry,1050,Rule-based,1,realistic,0.4,default
+transient,switch,62,Rule-based,1,realistic,0.4,default
+persistent,retry,2009,Always-retry,1,realistic,0.4,default
+persistent,stop,300,Always-retry,1,realistic,0.4,default
+silent,retry,694,Always-retry,1,realistic,0.4,default
+silent,stop,16,Always-retry,1,realistic,0.4,default
+transient,retry,1008,Always-retry,1,realistic,0.4,default
+transient,stop,4,Always-retry,1,realistic,0.4,default
+persistent,retry,464,PPO v1 (original),1,realistic,0.2,escalation x0.5
+persistent,switch,195,PPO v1 (original),1,realistic,0.2,escalation x0.5
+silent,retry,282,PPO v1 (original),1,realistic,0.2,escalation x0.5
+silent,switch,65,PPO v1 (original),1,realistic,0.2,escalation x0.5
+transient,retry,513,PPO v1 (original),1,realistic,0.2,escalation x0.5
+transient,switch,51,PPO v1 (original),1,realistic,0.2,escalation x0.5
+persistent,escalate,79,PPO v2 (improved),1,realistic,0.2,escalation x0.5
+persistent,retry,194,PPO v2 (improved),1,realistic,0.2,escalation x0.5
+persistent,switch,162,PPO v2 (improved),1,realistic,0.2,escalation x0.5
+silent,escalate,3,PPO v2 (improved),1,realistic,0.2,escalation x0.5
+silent,retry,280,PPO v2 (improved),1,realistic,0.2,escalation x0.5
+silent,switch,48,PPO v2 (improved),1,realistic,0.2,escalation x0.5
+transient,escalate,17,PPO v2 (improved),1,realistic,0.2,escalation x0.5
+transient,retry,459,PPO v2 (improved),1,realistic,0.2,escalation x0.5
+transient,switch,39,PPO v2 (improved),1,realistic,0.2,escalation x0.5
+persistent,retry,416,PPO v2 without new state,1,realistic,0.2,escalation x0.5
+persistent,switch,216,PPO v2 without new state,1,realistic,0.2,escalation x0.5
+silent,retry,360,PPO v2 without new state,1,realistic,0.2,escalation x0.5
+silent,switch,19,PPO v2 without new state,1,realistic,0.2,escalation x0.5
+transient,retry,546,PPO v2 without new state,1,realistic,0.2,escalation x0.5
+transient,switch,25,PPO v2 without new state,1,realistic,0.2,escalation x0.5
+persistent,escalate,73,Contextual bandit,1,realistic,0.2,escalation x0.5
+persistent,retry,44,Contextual bandit,1,realistic,0.2,escalation x0.5
+persistent,switch,211,Contextual bandit,1,realistic,0.2,escalation x0.5
+silent,retry,114,Contextual bandit,1,realistic,0.2,escalation x0.5
+silent,switch,144,Contextual bandit,1,realistic,0.2,escalation x0.5
+transient,escalate,5,Contextual bandit,1,realistic,0.2,escalation x0.5
+transient,retry,139,Contextual bandit,1,realistic,0.2,escalation x0.5
+transient,switch,348,Contextual bandit,1,realistic,0.2,escalation x0.5
+persistent,escalate,80,Rule-based,1,realistic,0.2,escalation x0.5
+persistent,retry,492,Rule-based,1,realistic,0.2,escalation x0.5
+persistent,switch,151,Rule-based,1,realistic,0.2,escalation x0.5
+silent,escalate,21,Rule-based,1,realistic,0.2,escalation x0.5
+silent,retry,280,Rule-based,1,realistic,0.2,escalation x0.5
+silent,switch,43,Rule-based,1,realistic,0.2,escalation x0.5
+transient,escalate,9,Rule-based,1,realistic,0.2,escalation x0.5
+transient,retry,529,Rule-based,1,realistic,0.2,escalation x0.5
+transient,switch,13,Rule-based,1,realistic,0.2,escalation x0.5
+persistent,retry,989,Always-retry,1,realistic,0.2,escalation x0.5
+persistent,stop,144,Always-retry,1,realistic,0.2,escalation x0.5
+silent,retry,348,Always-retry,1,realistic,0.2,escalation x0.5
+silent,stop,8,Always-retry,1,realistic,0.2,escalation x0.5
+transient,retry,515,Always-retry,1,realistic,0.2,escalation x0.5
+transient,stop,1,Always-retry,1,realistic,0.2,escalation x0.5
+persistent,retry,464,PPO v1 (original),1,realistic,0.2,escalation x2
+persistent,switch,195,PPO v1 (original),1,realistic,0.2,escalation x2
+silent,retry,282,PPO v1 (original),1,realistic,0.2,escalation x2
+silent,switch,65,PPO v1 (original),1,realistic,0.2,escalation x2
+transient,retry,513,PPO v1 (original),1,realistic,0.2,escalation x2
+transient,switch,51,PPO v1 (original),1,realistic,0.2,escalation x2
+persistent,retry,468,PPO v2 (improved),1,realistic,0.2,escalation x2
+persistent,switch,191,PPO v2 (improved),1,realistic,0.2,escalation x2
+silent,retry,315,PPO v2 (improved),1,realistic,0.2,escalation x2
+silent,switch,41,PPO v2 (improved),1,realistic,0.2,escalation x2
+transient,retry,561,PPO v2 (improved),1,realistic,0.2,escalation x2
+transient,switch,14,PPO v2 (improved),1,realistic,0.2,escalation x2
+persistent,retry,416,PPO v2 without new state,1,realistic,0.2,escalation x2
+persistent,switch,216,PPO v2 without new state,1,realistic,0.2,escalation x2
+silent,retry,360,PPO v2 without new state,1,realistic,0.2,escalation x2
+silent,switch,19,PPO v2 without new state,1,realistic,0.2,escalation x2
+transient,retry,546,PPO v2 without new state,1,realistic,0.2,escalation x2
+transient,switch,25,PPO v2 without new state,1,realistic,0.2,escalation x2
+persistent,escalate,73,Contextual bandit,1,realistic,0.2,escalation x2
+persistent,retry,44,Contextual bandit,1,realistic,0.2,escalation x2
+persistent,switch,211,Contextual bandit,1,realistic,0.2,escalation x2
+silent,retry,114,Contextual bandit,1,realistic,0.2,escalation x2
+silent,switch,144,Contextual bandit,1,realistic,0.2,escalation x2
+transient,escalate,5,Contextual bandit,1,realistic,0.2,escalation x2
+transient,retry,139,Contextual bandit,1,realistic,0.2,escalation x2
+transient,switch,348,Contextual bandit,1,realistic,0.2,escalation x2
+persistent,escalate,80,Rule-based,1,realistic,0.2,escalation x2
+persistent,retry,492,Rule-based,1,realistic,0.2,escalation x2
+persistent,switch,151,Rule-based,1,realistic,0.2,escalation x2
+silent,escalate,21,Rule-based,1,realistic,0.2,escalation x2
+silent,retry,280,Rule-based,1,realistic,0.2,escalation x2
+silent,switch,43,Rule-based,1,realistic,0.2,escalation x2
+transient,escalate,9,Rule-based,1,realistic,0.2,escalation x2
+transient,retry,529,Rule-based,1,realistic,0.2,escalation x2
+transient,switch,13,Rule-based,1,realistic,0.2,escalation x2
+persistent,retry,989,Always-retry,1,realistic,0.2,escalation x2
+persistent,stop,144,Always-retry,1,realistic,0.2,escalation x2
+silent,retry,348,Always-retry,1,realistic,0.2,escalation x2
+silent,stop,8,Always-retry,1,realistic,0.2,escalation x2
+transient,retry,515,Always-retry,1,realistic,0.2,escalation x2
+transient,stop,1,Always-retry,1,realistic,0.2,escalation x2
+persistent,retry,404,PPO v1 (original),1,realistic,0.2,retry cost x3
+persistent,switch,208,PPO v1 (original),1,realistic,0.2,retry cost x3
+silent,retry,238,PPO v1 (original),1,realistic,0.2,retry cost x3
+silent,switch,73,PPO v1 (original),1,realistic,0.2,retry cost x3
+transient,retry,501,PPO v1 (original),1,realistic,0.2,retry cost x3
+transient,switch,56,PPO v1 (original),1,realistic,0.2,retry cost x3
+persistent,escalate,57,PPO v2 (improved),1,realistic,0.2,retry cost x3
+persistent,retry,188,PPO v2 (improved),1,realistic,0.2,retry cost x3
+persistent,switch,216,PPO v2 (improved),1,realistic,0.2,retry cost x3
+silent,escalate,2,PPO v2 (improved),1,realistic,0.2,retry cost x3
+silent,retry,138,PPO v2 (improved),1,realistic,0.2,retry cost x3
+silent,switch,124,PPO v2 (improved),1,realistic,0.2,retry cost x3
+transient,escalate,2,PPO v2 (improved),1,realistic,0.2,retry cost x3
+transient,retry,312,PPO v2 (improved),1,realistic,0.2,retry cost x3
+transient,switch,210,PPO v2 (improved),1,realistic,0.2,retry cost x3
+persistent,retry,469,PPO v2 without new state,1,realistic,0.2,retry cost x3
+persistent,switch,197,PPO v2 without new state,1,realistic,0.2,retry cost x3
+silent,retry,344,PPO v2 without new state,1,realistic,0.2,retry cost x3
+silent,switch,29,PPO v2 without new state,1,realistic,0.2,retry cost x3
+transient,retry,523,PPO v2 without new state,1,realistic,0.2,retry cost x3
+transient,switch,46,PPO v2 without new state,1,realistic,0.2,retry cost x3
+persistent,escalate,73,Contextual bandit,1,realistic,0.2,retry cost x3
+persistent,retry,44,Contextual bandit,1,realistic,0.2,retry cost x3
+persistent,switch,211,Contextual bandit,1,realistic,0.2,retry cost x3
+silent,retry,114,Contextual bandit,1,realistic,0.2,retry cost x3
+silent,switch,144,Contextual bandit,1,realistic,0.2,retry cost x3
+transient,escalate,5,Contextual bandit,1,realistic,0.2,retry cost x3
+transient,retry,139,Contextual bandit,1,realistic,0.2,retry cost x3
+transient,switch,348,Contextual bandit,1,realistic,0.2,retry cost x3
+persistent,escalate,80,Rule-based,1,realistic,0.2,retry cost x3
+persistent,retry,492,Rule-based,1,realistic,0.2,retry cost x3
+persistent,switch,151,Rule-based,1,realistic,0.2,retry cost x3
+silent,escalate,21,Rule-based,1,realistic,0.2,retry cost x3
+silent,retry,280,Rule-based,1,realistic,0.2,retry cost x3
+silent,switch,43,Rule-based,1,realistic,0.2,retry cost x3
+transient,escalate,9,Rule-based,1,realistic,0.2,retry cost x3
+transient,retry,529,Rule-based,1,realistic,0.2,retry cost x3
+transient,switch,13,Rule-based,1,realistic,0.2,retry cost x3
+persistent,retry,989,Always-retry,1,realistic,0.2,retry cost x3
+persistent,stop,144,Always-retry,1,realistic,0.2,retry cost x3
+silent,retry,348,Always-retry,1,realistic,0.2,retry cost x3
+silent,stop,8,Always-retry,1,realistic,0.2,retry cost x3
+transient,retry,515,Always-retry,1,realistic,0.2,retry cost x3
+transient,stop,1,Always-retry,1,realistic,0.2,retry cost x3
+persistent,retry,485,PPO v1 (original),1,realistic,0.2,backup cost x3
+persistent,switch,197,PPO v1 (original),1,realistic,0.2,backup cost x3
+silent,retry,257,PPO v1 (original),1,realistic,0.2,backup cost x3
+silent,switch,75,PPO v1 (original),1,realistic,0.2,backup cost x3
+transient,retry,505,PPO v1 (original),1,realistic,0.2,backup cost x3
+transient,switch,56,PPO v1 (original),1,realistic,0.2,backup cost x3
+persistent,escalate,55,PPO v2 (improved),1,realistic,0.2,backup cost x3
+persistent,retry,457,PPO v2 (improved),1,realistic,0.2,backup cost x3
+persistent,switch,187,PPO v2 (improved),1,realistic,0.2,backup cost x3
+silent,retry,370,PPO v2 (improved),1,realistic,0.2,backup cost x3
+silent,switch,17,PPO v2 (improved),1,realistic,0.2,backup cost x3
+transient,retry,565,PPO v2 (improved),1,realistic,0.2,backup cost x3
+transient,switch,5,PPO v2 (improved),1,realistic,0.2,backup cost x3
+persistent,retry,414,PPO v2 without new state,1,realistic,0.2,backup cost x3
+persistent,switch,216,PPO v2 without new state,1,realistic,0.2,backup cost x3
+silent,retry,360,PPO v2 without new state,1,realistic,0.2,backup cost x3
+silent,switch,19,PPO v2 without new state,1,realistic,0.2,backup cost x3
+transient,retry,545,PPO v2 without new state,1,realistic,0.2,backup cost x3
+transient,switch,26,PPO v2 without new state,1,realistic,0.2,backup cost x3
+persistent,escalate,73,Contextual bandit,1,realistic,0.2,backup cost x3
+persistent,retry,44,Contextual bandit,1,realistic,0.2,backup cost x3
+persistent,switch,211,Contextual bandit,1,realistic,0.2,backup cost x3
+silent,retry,114,Contextual bandit,1,realistic,0.2,backup cost x3
+silent,switch,144,Contextual bandit,1,realistic,0.2,backup cost x3
+transient,escalate,5,Contextual bandit,1,realistic,0.2,backup cost x3
+transient,retry,139,Contextual bandit,1,realistic,0.2,backup cost x3
+transient,switch,348,Contextual bandit,1,realistic,0.2,backup cost x3
+persistent,escalate,80,Rule-based,1,realistic,0.2,backup cost x3
+persistent,retry,492,Rule-based,1,realistic,0.2,backup cost x3
+persistent,switch,151,Rule-based,1,realistic,0.2,backup cost x3
+silent,escalate,21,Rule-based,1,realistic,0.2,backup cost x3
+silent,retry,280,Rule-based,1,realistic,0.2,backup cost x3
+silent,switch,43,Rule-based,1,realistic,0.2,backup cost x3
+transient,escalate,9,Rule-based,1,realistic,0.2,backup cost x3
+transient,retry,529,Rule-based,1,realistic,0.2,backup cost x3
+transient,switch,13,Rule-based,1,realistic,0.2,backup cost x3
+persistent,retry,989,Always-retry,1,realistic,0.2,backup cost x3
+persistent,stop,144,Always-retry,1,realistic,0.2,backup cost x3
+silent,retry,348,Always-retry,1,realistic,0.2,backup cost x3
+silent,stop,8,Always-retry,1,realistic,0.2,backup cost x3
+transient,retry,515,Always-retry,1,realistic,0.2,backup cost x3
+transient,stop,1,Always-retry,1,realistic,0.2,backup cost x3
+persistent,retry,331,PPO v1 (original),2,original,0.1,default
+persistent,switch,82,PPO v1 (original),2,original,0.1,default
+silent,retry,181,PPO v1 (original),2,original,0.1,default
+silent,switch,10,PPO v1 (original),2,original,0.1,default
+transient,retry,280,PPO v1 (original),2,original,0.1,default
+transient,switch,6,PPO v1 (original),2,original,0.1,default
+persistent,retry,273,PPO v2 (improved),2,original,0.1,default
+persistent,switch,94,PPO v2 (improved),2,original,0.1,default
+silent,retry,151,PPO v2 (improved),2,original,0.1,default
+silent,switch,20,PPO v2 (improved),2,original,0.1,default
+transient,retry,263,PPO v2 (improved),2,original,0.1,default
+transient,switch,19,PPO v2 (improved),2,original,0.1,default
+persistent,escalate,17,PPO v2 without new state,2,original,0.1,default
+persistent,retry,215,PPO v2 without new state,2,original,0.1,default
+persistent,switch,89,PPO v2 without new state,2,original,0.1,default
+silent,retry,180,PPO v2 without new state,2,original,0.1,default
+silent,switch,7,PPO v2 without new state,2,original,0.1,default
+transient,retry,271,PPO v2 without new state,2,original,0.1,default
+transient,switch,7,PPO v2 without new state,2,original,0.1,default
+persistent,escalate,38,Contextual bandit,2,original,0.1,default
+persistent,retry,26,Contextual bandit,2,original,0.1,default
+persistent,switch,99,Contextual bandit,2,original,0.1,default
+silent,retry,51,Contextual bandit,2,original,0.1,default
+silent,switch,63,Contextual bandit,2,original,0.1,default
+transient,escalate,1,Contextual bandit,2,original,0.1,default
+transient,retry,104,Contextual bandit,2,original,0.1,default
+transient,switch,153,Contextual bandit,2,original,0.1,default
+persistent,escalate,35,Rule-based,2,original,0.1,default
+persistent,retry,256,Rule-based,2,original,0.1,default
+persistent,switch,68,Rule-based,2,original,0.1,default
+silent,escalate,7,Rule-based,2,original,0.1,default
+silent,retry,134,Rule-based,2,original,0.1,default
+silent,switch,16,Rule-based,2,original,0.1,default
+transient,escalate,6,Rule-based,2,original,0.1,default
+transient,retry,261,Rule-based,2,original,0.1,default
+transient,switch,7,Rule-based,2,original,0.1,default
+persistent,retry,502,Always-retry,2,original,0.1,default
+persistent,stop,59,Always-retry,2,original,0.1,default
+silent,retry,184,Always-retry,2,original,0.1,default
+silent,stop,6,Always-retry,2,original,0.1,default
+transient,retry,272,Always-retry,2,original,0.1,default
+transient,stop,1,Always-retry,2,original,0.1,default
+persistent,retry,711,PPO v1 (original),2,original,0.2,default
+persistent,switch,212,PPO v1 (original),2,original,0.2,default
+silent,retry,378,PPO v1 (original),2,original,0.2,default
+silent,switch,40,PPO v1 (original),2,original,0.2,default
+transient,retry,565,PPO v1 (original),2,original,0.2,default
+transient,switch,17,PPO v1 (original),2,original,0.2,default
+persistent,retry,647,PPO v2 (improved),2,original,0.2,default
+persistent,switch,216,PPO v2 (improved),2,original,0.2,default
+silent,retry,341,PPO v2 (improved),2,original,0.2,default
+silent,switch,55,PPO v2 (improved),2,original,0.2,default
+transient,retry,535,PPO v2 (improved),2,original,0.2,default
+transient,switch,57,PPO v2 (improved),2,original,0.2,default
+persistent,escalate,38,PPO v2 without new state,2,original,0.2,default
+persistent,retry,458,PPO v2 without new state,2,original,0.2,default
+persistent,switch,216,PPO v2 without new state,2,original,0.2,default
+silent,retry,420,PPO v2 without new state,2,original,0.2,default
+silent,switch,22,PPO v2 without new state,2,original,0.2,default
+transient,retry,565,PPO v2 without new state,2,original,0.2,default
+transient,switch,14,PPO v2 without new state,2,original,0.2,default
+persistent,escalate,61,Contextual bandit,2,original,0.2,default
+persistent,retry,56,Contextual bandit,2,original,0.2,default
+persistent,switch,215,Contextual bandit,2,original,0.2,default
+silent,retry,157,Contextual bandit,2,original,0.2,default
+silent,switch,138,Contextual bandit,2,original,0.2,default
+transient,escalate,1,Contextual bandit,2,original,0.2,default
+transient,retry,197,Contextual bandit,2,original,0.2,default
+transient,switch,321,Contextual bandit,2,original,0.2,default
+persistent,escalate,74,Rule-based,2,original,0.2,default
+persistent,retry,515,Rule-based,2,original,0.2,default
+persistent,switch,148,Rule-based,2,original,0.2,default
+silent,escalate,20,Rule-based,2,original,0.2,default
+silent,retry,285,Rule-based,2,original,0.2,default
+silent,switch,44,Rule-based,2,original,0.2,default
+transient,escalate,8,Rule-based,2,original,0.2,default
+transient,retry,534,Rule-based,2,original,0.2,default
+transient,switch,23,Rule-based,2,original,0.2,default
+persistent,retry,1014,Always-retry,2,original,0.2,default
+persistent,stop,124,Always-retry,2,original,0.2,default
+silent,retry,394,Always-retry,2,original,0.2,default
+silent,stop,14,Always-retry,2,original,0.2,default
+transient,retry,550,Always-retry,2,original,0.2,default
+persistent,retry,1494,PPO v1 (original),2,original,0.4,default
+persistent,switch,418,PPO v1 (original),2,original,0.4,default
+silent,retry,690,PPO v1 (original),2,original,0.4,default
+silent,switch,106,PPO v1 (original),2,original,0.4,default
+transient,retry,1306,PPO v1 (original),2,original,0.4,default
+transient,switch,51,PPO v1 (original),2,original,0.4,default
+persistent,retry,1273,PPO v2 (improved),2,original,0.4,default
+persistent,switch,446,PPO v2 (improved),2,original,0.4,default
+silent,retry,669,PPO v2 (improved),2,original,0.4,default
+silent,switch,140,PPO v2 (improved),2,original,0.4,default
+transient,retry,1186,PPO v2 (improved),2,original,0.4,default
+transient,switch,150,PPO v2 (improved),2,original,0.4,default
+persistent,escalate,71,PPO v2 without new state,2,original,0.4,default
+persistent,retry,844,PPO v2 without new state,2,original,0.4,default
+persistent,switch,423,PPO v2 without new state,2,original,0.4,default
+silent,retry,815,PPO v2 without new state,2,original,0.4,default
+silent,switch,40,PPO v2 without new state,2,original,0.4,default
+transient,retry,1254,PPO v2 without new state,2,original,0.4,default
+transient,switch,66,PPO v2 without new state,2,original,0.4,default
+persistent,escalate,125,Contextual bandit,2,original,0.4,default
+persistent,retry,86,Contextual bandit,2,original,0.4,default
+persistent,switch,458,Contextual bandit,2,original,0.4,default
+silent,retry,275,Contextual bandit,2,original,0.4,default
+silent,switch,323,Contextual bandit,2,original,0.4,default
+transient,escalate,4,Contextual bandit,2,original,0.4,default
+transient,retry,406,Contextual bandit,2,original,0.4,default
+transient,switch,766,Contextual bandit,2,original,0.4,default
+persistent,escalate,160,Rule-based,2,original,0.4,default
+persistent,retry,893,Rule-based,2,original,0.4,default
+persistent,switch,250,Rule-based,2,original,0.4,default
+silent,escalate,55,Rule-based,2,original,0.4,default
+silent,retry,591,Rule-based,2,original,0.4,default
+silent,switch,84,Rule-based,2,original,0.4,default
+transient,escalate,39,Rule-based,2,original,0.4,default
+transient,retry,1111,Rule-based,2,original,0.4,default
+transient,switch,61,Rule-based,2,original,0.4,default
+persistent,retry,1668,Always-retry,2,original,0.4,default
+persistent,stop,220,Always-retry,2,original,0.4,default
+silent,retry,771,Always-retry,2,original,0.4,default
+silent,stop,27,Always-retry,2,original,0.4,default
+transient,retry,1141,Always-retry,2,original,0.4,default
+transient,stop,1,Always-retry,2,original,0.4,default
+persistent,retry,711,PPO v1 (original),2,original,0.2,escalation x0.5
+persistent,switch,212,PPO v1 (original),2,original,0.2,escalation x0.5
+silent,retry,378,PPO v1 (original),2,original,0.2,escalation x0.5
+silent,switch,40,PPO v1 (original),2,original,0.2,escalation x0.5
+transient,retry,565,PPO v1 (original),2,original,0.2,escalation x0.5
+transient,switch,17,PPO v1 (original),2,original,0.2,escalation x0.5
+persistent,escalate,70,PPO v2 (improved),2,original,0.2,escalation x0.5
+persistent,retry,338,PPO v2 (improved),2,original,0.2,escalation x0.5
+persistent,switch,191,PPO v2 (improved),2,original,0.2,escalation x0.5
+silent,retry,337,PPO v2 (improved),2,original,0.2,escalation x0.5
+silent,switch,47,PPO v2 (improved),2,original,0.2,escalation x0.5
+transient,retry,565,PPO v2 (improved),2,original,0.2,escalation x0.5
+transient,switch,16,PPO v2 (improved),2,original,0.2,escalation x0.5
+persistent,escalate,38,PPO v2 without new state,2,original,0.2,escalation x0.5
+persistent,retry,458,PPO v2 without new state,2,original,0.2,escalation x0.5
+persistent,switch,216,PPO v2 without new state,2,original,0.2,escalation x0.5
+silent,retry,420,PPO v2 without new state,2,original,0.2,escalation x0.5
+silent,switch,22,PPO v2 without new state,2,original,0.2,escalation x0.5
+transient,retry,565,PPO v2 without new state,2,original,0.2,escalation x0.5
+transient,switch,14,PPO v2 without new state,2,original,0.2,escalation x0.5
+persistent,escalate,61,Contextual bandit,2,original,0.2,escalation x0.5
+persistent,retry,56,Contextual bandit,2,original,0.2,escalation x0.5
+persistent,switch,215,Contextual bandit,2,original,0.2,escalation x0.5
+silent,retry,157,Contextual bandit,2,original,0.2,escalation x0.5
+silent,switch,138,Contextual bandit,2,original,0.2,escalation x0.5
+transient,escalate,1,Contextual bandit,2,original,0.2,escalation x0.5
+transient,retry,197,Contextual bandit,2,original,0.2,escalation x0.5
+transient,switch,321,Contextual bandit,2,original,0.2,escalation x0.5
+persistent,escalate,74,Rule-based,2,original,0.2,escalation x0.5
+persistent,retry,515,Rule-based,2,original,0.2,escalation x0.5
+persistent,switch,148,Rule-based,2,original,0.2,escalation x0.5
+silent,escalate,20,Rule-based,2,original,0.2,escalation x0.5
+silent,retry,285,Rule-based,2,original,0.2,escalation x0.5
+silent,switch,44,Rule-based,2,original,0.2,escalation x0.5
+transient,escalate,8,Rule-based,2,original,0.2,escalation x0.5
+transient,retry,534,Rule-based,2,original,0.2,escalation x0.5
+transient,switch,23,Rule-based,2,original,0.2,escalation x0.5
+persistent,retry,1014,Always-retry,2,original,0.2,escalation x0.5
+persistent,stop,124,Always-retry,2,original,0.2,escalation x0.5
+silent,retry,394,Always-retry,2,original,0.2,escalation x0.5
+silent,stop,14,Always-retry,2,original,0.2,escalation x0.5
+transient,retry,550,Always-retry,2,original,0.2,escalation x0.5
+persistent,retry,711,PPO v1 (original),2,original,0.2,escalation x2
+persistent,switch,212,PPO v1 (original),2,original,0.2,escalation x2
+silent,retry,378,PPO v1 (original),2,original,0.2,escalation x2
+silent,switch,40,PPO v1 (original),2,original,0.2,escalation x2
+transient,retry,565,PPO v1 (original),2,original,0.2,escalation x2
+transient,switch,17,PPO v1 (original),2,original,0.2,escalation x2
+persistent,retry,634,PPO v2 (improved),2,original,0.2,escalation x2
+persistent,switch,213,PPO v2 (improved),2,original,0.2,escalation x2
+silent,retry,271,PPO v2 (improved),2,original,0.2,escalation x2
+silent,switch,91,PPO v2 (improved),2,original,0.2,escalation x2
+transient,retry,494,PPO v2 (improved),2,original,0.2,escalation x2
+transient,switch,85,PPO v2 (improved),2,original,0.2,escalation x2
+persistent,escalate,38,PPO v2 without new state,2,original,0.2,escalation x2
+persistent,retry,458,PPO v2 without new state,2,original,0.2,escalation x2
+persistent,switch,216,PPO v2 without new state,2,original,0.2,escalation x2
+silent,retry,420,PPO v2 without new state,2,original,0.2,escalation x2
+silent,switch,22,PPO v2 without new state,2,original,0.2,escalation x2
+transient,retry,565,PPO v2 without new state,2,original,0.2,escalation x2
+transient,switch,14,PPO v2 without new state,2,original,0.2,escalation x2
+persistent,escalate,61,Contextual bandit,2,original,0.2,escalation x2
+persistent,retry,56,Contextual bandit,2,original,0.2,escalation x2
+persistent,switch,215,Contextual bandit,2,original,0.2,escalation x2
+silent,retry,157,Contextual bandit,2,original,0.2,escalation x2
+silent,switch,138,Contextual bandit,2,original,0.2,escalation x2
+transient,escalate,1,Contextual bandit,2,original,0.2,escalation x2
+transient,retry,197,Contextual bandit,2,original,0.2,escalation x2
+transient,switch,321,Contextual bandit,2,original,0.2,escalation x2
+persistent,escalate,74,Rule-based,2,original,0.2,escalation x2
+persistent,retry,515,Rule-based,2,original,0.2,escalation x2
+persistent,switch,148,Rule-based,2,original,0.2,escalation x2
+silent,escalate,20,Rule-based,2,original,0.2,escalation x2
+silent,retry,285,Rule-based,2,original,0.2,escalation x2
+silent,switch,44,Rule-based,2,original,0.2,escalation x2
+transient,escalate,8,Rule-based,2,original,0.2,escalation x2
+transient,retry,534,Rule-based,2,original,0.2,escalation x2
+transient,switch,23,Rule-based,2,original,0.2,escalation x2
+persistent,retry,1014,Always-retry,2,original,0.2,escalation x2
+persistent,stop,124,Always-retry,2,original,0.2,escalation x2
+silent,retry,394,Always-retry,2,original,0.2,escalation x2
+silent,stop,14,Always-retry,2,original,0.2,escalation x2
+transient,retry,550,Always-retry,2,original,0.2,escalation x2
+persistent,retry,561,PPO v1 (original),2,original,0.2,retry cost x3
+persistent,switch,216,PPO v1 (original),2,original,0.2,retry cost x3
+silent,retry,334,PPO v1 (original),2,original,0.2,retry cost x3
+silent,switch,47,PPO v1 (original),2,original,0.2,retry cost x3
+transient,retry,576,PPO v1 (original),2,original,0.2,retry cost x3
+transient,switch,23,PPO v1 (original),2,original,0.2,retry cost x3
+persistent,escalate,8,PPO v2 (improved),2,original,0.2,retry cost x3
+persistent,retry,582,PPO v2 (improved),2,original,0.2,retry cost x3
+persistent,switch,221,PPO v2 (improved),2,original,0.2,retry cost x3
+silent,retry,107,PPO v2 (improved),2,original,0.2,retry cost x3
+silent,switch,151,PPO v2 (improved),2,original,0.2,retry cost x3
+transient,retry,319,PPO v2 (improved),2,original,0.2,retry cost x3
+transient,switch,234,PPO v2 (improved),2,original,0.2,retry cost x3
+persistent,escalate,45,PPO v2 without new state,2,original,0.2,retry cost x3
+persistent,retry,442,PPO v2 without new state,2,original,0.2,retry cost x3
+persistent,switch,208,PPO v2 without new state,2,original,0.2,retry cost x3
+silent,retry,375,PPO v2 without new state,2,original,0.2,retry cost x3
+silent,switch,22,PPO v2 without new state,2,original,0.2,retry cost x3
+transient,retry,558,PPO v2 without new state,2,original,0.2,retry cost x3
+transient,switch,21,PPO v2 without new state,2,original,0.2,retry cost x3
+persistent,escalate,61,Contextual bandit,2,original,0.2,retry cost x3
+persistent,retry,56,Contextual bandit,2,original,0.2,retry cost x3
+persistent,switch,215,Contextual bandit,2,original,0.2,retry cost x3
+silent,retry,157,Contextual bandit,2,original,0.2,retry cost x3
+silent,switch,138,Contextual bandit,2,original,0.2,retry cost x3
+transient,escalate,1,Contextual bandit,2,original,0.2,retry cost x3
+transient,retry,197,Contextual bandit,2,original,0.2,retry cost x3
+transient,switch,321,Contextual bandit,2,original,0.2,retry cost x3
+persistent,escalate,74,Rule-based,2,original,0.2,retry cost x3
+persistent,retry,515,Rule-based,2,original,0.2,retry cost x3
+persistent,switch,148,Rule-based,2,original,0.2,retry cost x3
+silent,escalate,20,Rule-based,2,original,0.2,retry cost x3
+silent,retry,285,Rule-based,2,original,0.2,retry cost x3
+silent,switch,44,Rule-based,2,original,0.2,retry cost x3
+transient,escalate,8,Rule-based,2,original,0.2,retry cost x3
+transient,retry,534,Rule-based,2,original,0.2,retry cost x3
+transient,switch,23,Rule-based,2,original,0.2,retry cost x3
+persistent,retry,1014,Always-retry,2,original,0.2,retry cost x3
+persistent,stop,124,Always-retry,2,original,0.2,retry cost x3
+silent,retry,394,Always-retry,2,original,0.2,retry cost x3
+silent,stop,14,Always-retry,2,original,0.2,retry cost x3
+transient,retry,550,Always-retry,2,original,0.2,retry cost x3
+persistent,retry,606,PPO v1 (original),2,original,0.2,backup cost x3
+persistent,switch,223,PPO v1 (original),2,original,0.2,backup cost x3
+silent,retry,361,PPO v1 (original),2,original,0.2,backup cost x3
+silent,switch,40,PPO v1 (original),2,original,0.2,backup cost x3
+transient,retry,572,PPO v1 (original),2,original,0.2,backup cost x3
+transient,switch,12,PPO v1 (original),2,original,0.2,backup cost x3
+persistent,escalate,1,PPO v2 (improved),2,original,0.2,backup cost x3
+persistent,retry,728,PPO v2 (improved),2,original,0.2,backup cost x3
+persistent,switch,203,PPO v2 (improved),2,original,0.2,backup cost x3
+silent,retry,414,PPO v2 (improved),2,original,0.2,backup cost x3
+silent,switch,18,PPO v2 (improved),2,original,0.2,backup cost x3
+transient,retry,601,PPO v2 (improved),2,original,0.2,backup cost x3
+transient,switch,1,PPO v2 (improved),2,original,0.2,backup cost x3
+persistent,escalate,35,PPO v2 without new state,2,original,0.2,backup cost x3
+persistent,retry,462,PPO v2 without new state,2,original,0.2,backup cost x3
+persistent,switch,211,PPO v2 without new state,2,original,0.2,backup cost x3
+silent,retry,407,PPO v2 without new state,2,original,0.2,backup cost x3
+silent,switch,25,PPO v2 without new state,2,original,0.2,backup cost x3
+transient,retry,570,PPO v2 without new state,2,original,0.2,backup cost x3
+transient,switch,15,PPO v2 without new state,2,original,0.2,backup cost x3
+persistent,escalate,61,Contextual bandit,2,original,0.2,backup cost x3
+persistent,retry,56,Contextual bandit,2,original,0.2,backup cost x3
+persistent,switch,215,Contextual bandit,2,original,0.2,backup cost x3
+silent,retry,157,Contextual bandit,2,original,0.2,backup cost x3
+silent,switch,138,Contextual bandit,2,original,0.2,backup cost x3
+transient,escalate,1,Contextual bandit,2,original,0.2,backup cost x3
+transient,retry,197,Contextual bandit,2,original,0.2,backup cost x3
+transient,switch,321,Contextual bandit,2,original,0.2,backup cost x3
+persistent,escalate,74,Rule-based,2,original,0.2,backup cost x3
+persistent,retry,515,Rule-based,2,original,0.2,backup cost x3
+persistent,switch,148,Rule-based,2,original,0.2,backup cost x3
+silent,escalate,20,Rule-based,2,original,0.2,backup cost x3
+silent,retry,285,Rule-based,2,original,0.2,backup cost x3
+silent,switch,44,Rule-based,2,original,0.2,backup cost x3
+transient,escalate,8,Rule-based,2,original,0.2,backup cost x3
+transient,retry,534,Rule-based,2,original,0.2,backup cost x3
+transient,switch,23,Rule-based,2,original,0.2,backup cost x3
+persistent,retry,1014,Always-retry,2,original,0.2,backup cost x3
+persistent,stop,124,Always-retry,2,original,0.2,backup cost x3
+silent,retry,394,Always-retry,2,original,0.2,backup cost x3
+silent,stop,14,Always-retry,2,original,0.2,backup cost x3
+transient,retry,550,Always-retry,2,original,0.2,backup cost x3
+persistent,retry,203,PPO v1 (original),2,realistic,0.1,default
+persistent,switch,102,PPO v1 (original),2,realistic,0.1,default
+silent,retry,155,PPO v1 (original),2,realistic,0.1,default
+silent,switch,12,PPO v1 (original),2,realistic,0.1,default
+transient,retry,272,PPO v1 (original),2,realistic,0.1,default
+transient,switch,6,PPO v1 (original),2,realistic,0.1,default
+persistent,escalate,24,PPO v2 (improved),2,realistic,0.1,default
+persistent,retry,177,PPO v2 (improved),2,realistic,0.1,default
+persistent,switch,103,PPO v2 (improved),2,realistic,0.1,default
+silent,retry,148,PPO v2 (improved),2,realistic,0.1,default
+silent,switch,20,PPO v2 (improved),2,realistic,0.1,default
+transient,retry,251,PPO v2 (improved),2,realistic,0.1,default
+transient,switch,23,PPO v2 (improved),2,realistic,0.1,default
+persistent,escalate,18,PPO v2 without new state,2,realistic,0.1,default
+persistent,retry,193,PPO v2 without new state,2,realistic,0.1,default
+persistent,switch,102,PPO v2 without new state,2,realistic,0.1,default
+silent,retry,169,PPO v2 without new state,2,realistic,0.1,default
+silent,switch,6,PPO v2 without new state,2,realistic,0.1,default
+transient,retry,272,PPO v2 without new state,2,realistic,0.1,default
+transient,switch,6,PPO v2 without new state,2,realistic,0.1,default
+persistent,escalate,30,Contextual bandit,2,realistic,0.1,default
+persistent,retry,21,Contextual bandit,2,realistic,0.1,default
+persistent,switch,115,Contextual bandit,2,realistic,0.1,default
+silent,retry,82,Contextual bandit,2,realistic,0.1,default
+silent,switch,50,Contextual bandit,2,realistic,0.1,default
+transient,escalate,1,Contextual bandit,2,realistic,0.1,default
+transient,retry,91,Contextual bandit,2,realistic,0.1,default
+transient,switch,159,Contextual bandit,2,realistic,0.1,default
+persistent,escalate,36,Rule-based,2,realistic,0.1,default
+persistent,retry,256,Rule-based,2,realistic,0.1,default
+persistent,switch,74,Rule-based,2,realistic,0.1,default
+silent,escalate,4,Rule-based,2,realistic,0.1,default
+silent,retry,132,Rule-based,2,realistic,0.1,default
+silent,switch,19,Rule-based,2,realistic,0.1,default
+transient,escalate,7,Rule-based,2,realistic,0.1,default
+transient,retry,265,Rule-based,2,realistic,0.1,default
+transient,switch,6,Rule-based,2,realistic,0.1,default
+persistent,retry,542,Always-retry,2,realistic,0.1,default
+persistent,stop,82,Always-retry,2,realistic,0.1,default
+silent,retry,174,Always-retry,2,realistic,0.1,default
+silent,stop,6,Always-retry,2,realistic,0.1,default
+transient,retry,267,Always-retry,2,realistic,0.1,default
+transient,stop,1,Always-retry,2,realistic,0.1,default
+persistent,retry,529,PPO v1 (original),2,realistic,0.2,default
+persistent,switch,209,PPO v1 (original),2,realistic,0.2,default
+silent,retry,343,PPO v1 (original),2,realistic,0.2,default
+silent,switch,29,PPO v1 (original),2,realistic,0.2,default
+transient,retry,579,PPO v1 (original),2,realistic,0.2,default
+transient,switch,16,PPO v1 (original),2,realistic,0.2,default
+persistent,escalate,49,PPO v2 (improved),2,realistic,0.2,default
+persistent,retry,361,PPO v2 (improved),2,realistic,0.2,default
+persistent,switch,206,PPO v2 (improved),2,realistic,0.2,default
+silent,retry,288,PPO v2 (improved),2,realistic,0.2,default
+silent,switch,77,PPO v2 (improved),2,realistic,0.2,default
+transient,retry,516,PPO v2 (improved),2,realistic,0.2,default
+transient,switch,58,PPO v2 (improved),2,realistic,0.2,default
+persistent,escalate,42,PPO v2 without new state,2,realistic,0.2,default
+persistent,retry,510,PPO v2 without new state,2,realistic,0.2,default
+persistent,switch,195,PPO v2 without new state,2,realistic,0.2,default
+silent,retry,391,PPO v2 without new state,2,realistic,0.2,default
+silent,switch,18,PPO v2 without new state,2,realistic,0.2,default
+transient,retry,572,PPO v2 without new state,2,realistic,0.2,default
+transient,switch,12,PPO v2 without new state,2,realistic,0.2,default
+persistent,escalate,80,Contextual bandit,2,realistic,0.2,default
+persistent,retry,88,Contextual bandit,2,realistic,0.2,default
+persistent,switch,204,Contextual bandit,2,realistic,0.2,default
+silent,retry,121,Contextual bandit,2,realistic,0.2,default
+silent,switch,143,Contextual bandit,2,realistic,0.2,default
+transient,escalate,1,Contextual bandit,2,realistic,0.2,default
+transient,retry,183,Contextual bandit,2,realistic,0.2,default
+transient,switch,334,Contextual bandit,2,realistic,0.2,default
+persistent,escalate,79,Rule-based,2,realistic,0.2,default
+persistent,retry,527,Rule-based,2,realistic,0.2,default
+persistent,switch,166,Rule-based,2,realistic,0.2,default
+silent,escalate,20,Rule-based,2,realistic,0.2,default
+silent,retry,281,Rule-based,2,realistic,0.2,default
+silent,switch,40,Rule-based,2,realistic,0.2,default
+transient,escalate,14,Rule-based,2,realistic,0.2,default
+transient,retry,526,Rule-based,2,realistic,0.2,default
+transient,switch,18,Rule-based,2,realistic,0.2,default
+persistent,retry,1065,Always-retry,2,realistic,0.2,default
+persistent,stop,160,Always-retry,2,realistic,0.2,default
+silent,retry,367,Always-retry,2,realistic,0.2,default
+silent,stop,13,Always-retry,2,realistic,0.2,default
+transient,retry,521,Always-retry,2,realistic,0.2,default
+persistent,retry,942,PPO v1 (original),2,realistic,0.4,default
+persistent,switch,422,PPO v1 (original),2,realistic,0.4,default
+silent,retry,728,PPO v1 (original),2,realistic,0.4,default
+silent,switch,114,PPO v1 (original),2,realistic,0.4,default
+transient,retry,1226,PPO v1 (original),2,realistic,0.4,default
+transient,switch,56,PPO v1 (original),2,realistic,0.4,default
+persistent,escalate,103,PPO v2 (improved),2,realistic,0.4,default
+persistent,retry,674,PPO v2 (improved),2,realistic,0.4,default
+persistent,switch,449,PPO v2 (improved),2,realistic,0.4,default
+silent,retry,587,PPO v2 (improved),2,realistic,0.4,default
+silent,switch,174,PPO v2 (improved),2,realistic,0.4,default
+transient,retry,1127,PPO v2 (improved),2,realistic,0.4,default
+transient,switch,163,PPO v2 (improved),2,realistic,0.4,default
+persistent,escalate,78,PPO v2 without new state,2,realistic,0.4,default
+persistent,retry,852,PPO v2 without new state,2,realistic,0.4,default
+persistent,switch,416,PPO v2 without new state,2,realistic,0.4,default
+silent,retry,804,PPO v2 without new state,2,realistic,0.4,default
+silent,switch,48,PPO v2 without new state,2,realistic,0.4,default
+transient,retry,1266,PPO v2 without new state,2,realistic,0.4,default
+transient,switch,54,PPO v2 without new state,2,realistic,0.4,default
+persistent,escalate,153,Contextual bandit,2,realistic,0.4,default
+persistent,retry,136,Contextual bandit,2,realistic,0.4,default
+persistent,switch,416,Contextual bandit,2,realistic,0.4,default
+silent,retry,269,Contextual bandit,2,realistic,0.4,default
+silent,switch,325,Contextual bandit,2,realistic,0.4,default
+transient,escalate,7,Contextual bandit,2,realistic,0.4,default
+transient,retry,387,Contextual bandit,2,realistic,0.4,default
+transient,switch,772,Contextual bandit,2,realistic,0.4,default
+persistent,escalate,166,Rule-based,2,realistic,0.4,default
+persistent,retry,883,Rule-based,2,realistic,0.4,default
+persistent,switch,288,Rule-based,2,realistic,0.4,default
+silent,escalate,59,Rule-based,2,realistic,0.4,default
+silent,retry,569,Rule-based,2,realistic,0.4,default
+silent,switch,82,Rule-based,2,realistic,0.4,default
+transient,escalate,36,Rule-based,2,realistic,0.4,default
+transient,retry,1064,Rule-based,2,realistic,0.4,default
+transient,switch,64,Rule-based,2,realistic,0.4,default
+persistent,retry,1773,Always-retry,2,realistic,0.4,default
+persistent,stop,268,Always-retry,2,realistic,0.4,default
+silent,retry,763,Always-retry,2,realistic,0.4,default
+silent,stop,26,Always-retry,2,realistic,0.4,default
+transient,retry,1075,Always-retry,2,realistic,0.4,default
+transient,stop,1,Always-retry,2,realistic,0.4,default
+persistent,retry,529,PPO v1 (original),2,realistic,0.2,escalation x0.5
+persistent,switch,209,PPO v1 (original),2,realistic,0.2,escalation x0.5
+silent,retry,343,PPO v1 (original),2,realistic,0.2,escalation x0.5
+silent,switch,29,PPO v1 (original),2,realistic,0.2,escalation x0.5
+transient,retry,579,PPO v1 (original),2,realistic,0.2,escalation x0.5
+transient,switch,16,PPO v1 (original),2,realistic,0.2,escalation x0.5
+persistent,escalate,70,PPO v2 (improved),2,realistic,0.2,escalation x0.5
+persistent,retry,233,PPO v2 (improved),2,realistic,0.2,escalation x0.5
+persistent,switch,211,PPO v2 (improved),2,realistic,0.2,escalation x0.5
+silent,escalate,4,PPO v2 (improved),2,realistic,0.2,escalation x0.5
+silent,retry,311,PPO v2 (improved),2,realistic,0.2,escalation x0.5
+silent,switch,46,PPO v2 (improved),2,realistic,0.2,escalation x0.5
+transient,retry,552,PPO v2 (improved),2,realistic,0.2,escalation x0.5
+transient,switch,19,PPO v2 (improved),2,realistic,0.2,escalation x0.5
+persistent,escalate,42,PPO v2 without new state,2,realistic,0.2,escalation x0.5
+persistent,retry,510,PPO v2 without new state,2,realistic,0.2,escalation x0.5
+persistent,switch,195,PPO v2 without new state,2,realistic,0.2,escalation x0.5
+silent,retry,391,PPO v2 without new state,2,realistic,0.2,escalation x0.5
+silent,switch,18,PPO v2 without new state,2,realistic,0.2,escalation x0.5
+transient,retry,572,PPO v2 without new state,2,realistic,0.2,escalation x0.5
+transient,switch,12,PPO v2 without new state,2,realistic,0.2,escalation x0.5
+persistent,escalate,80,Contextual bandit,2,realistic,0.2,escalation x0.5
+persistent,retry,88,Contextual bandit,2,realistic,0.2,escalation x0.5
+persistent,switch,204,Contextual bandit,2,realistic,0.2,escalation x0.5
+silent,retry,121,Contextual bandit,2,realistic,0.2,escalation x0.5
+silent,switch,143,Contextual bandit,2,realistic,0.2,escalation x0.5
+transient,escalate,1,Contextual bandit,2,realistic,0.2,escalation x0.5
+transient,retry,183,Contextual bandit,2,realistic,0.2,escalation x0.5
+transient,switch,334,Contextual bandit,2,realistic,0.2,escalation x0.5
+persistent,escalate,79,Rule-based,2,realistic,0.2,escalation x0.5
+persistent,retry,527,Rule-based,2,realistic,0.2,escalation x0.5
+persistent,switch,166,Rule-based,2,realistic,0.2,escalation x0.5
+silent,escalate,20,Rule-based,2,realistic,0.2,escalation x0.5
+silent,retry,281,Rule-based,2,realistic,0.2,escalation x0.5
+silent,switch,40,Rule-based,2,realistic,0.2,escalation x0.5
+transient,escalate,14,Rule-based,2,realistic,0.2,escalation x0.5
+transient,retry,526,Rule-based,2,realistic,0.2,escalation x0.5
+transient,switch,18,Rule-based,2,realistic,0.2,escalation x0.5
+persistent,retry,1065,Always-retry,2,realistic,0.2,escalation x0.5
+persistent,stop,160,Always-retry,2,realistic,0.2,escalation x0.5
+silent,retry,367,Always-retry,2,realistic,0.2,escalation x0.5
+silent,stop,13,Always-retry,2,realistic,0.2,escalation x0.5
+transient,retry,521,Always-retry,2,realistic,0.2,escalation x0.5
+persistent,retry,529,PPO v1 (original),2,realistic,0.2,escalation x2
+persistent,switch,209,PPO v1 (original),2,realistic,0.2,escalation x2
+silent,retry,343,PPO v1 (original),2,realistic,0.2,escalation x2
+silent,switch,29,PPO v1 (original),2,realistic,0.2,escalation x2
+transient,retry,579,PPO v1 (original),2,realistic,0.2,escalation x2
+transient,switch,16,PPO v1 (original),2,realistic,0.2,escalation x2
+persistent,retry,437,PPO v2 (improved),2,realistic,0.2,escalation x2
+persistent,switch,209,PPO v2 (improved),2,realistic,0.2,escalation x2
+silent,retry,264,PPO v2 (improved),2,realistic,0.2,escalation x2
+silent,switch,75,PPO v2 (improved),2,realistic,0.2,escalation x2
+transient,retry,438,PPO v2 (improved),2,realistic,0.2,escalation x2
+transient,switch,122,PPO v2 (improved),2,realistic,0.2,escalation x2
+persistent,escalate,42,PPO v2 without new state,2,realistic,0.2,escalation x2
+persistent,retry,510,PPO v2 without new state,2,realistic,0.2,escalation x2
+persistent,switch,195,PPO v2 without new state,2,realistic,0.2,escalation x2
+silent,retry,391,PPO v2 without new state,2,realistic,0.2,escalation x2
+silent,switch,18,PPO v2 without new state,2,realistic,0.2,escalation x2
+transient,retry,572,PPO v2 without new state,2,realistic,0.2,escalation x2
+transient,switch,12,PPO v2 without new state,2,realistic,0.2,escalation x2
+persistent,escalate,80,Contextual bandit,2,realistic,0.2,escalation x2
+persistent,retry,88,Contextual bandit,2,realistic,0.2,escalation x2
+persistent,switch,204,Contextual bandit,2,realistic,0.2,escalation x2
+silent,retry,121,Contextual bandit,2,realistic,0.2,escalation x2
+silent,switch,143,Contextual bandit,2,realistic,0.2,escalation x2
+transient,escalate,1,Contextual bandit,2,realistic,0.2,escalation x2
+transient,retry,183,Contextual bandit,2,realistic,0.2,escalation x2
+transient,switch,334,Contextual bandit,2,realistic,0.2,escalation x2
+persistent,escalate,79,Rule-based,2,realistic,0.2,escalation x2
+persistent,retry,527,Rule-based,2,realistic,0.2,escalation x2
+persistent,switch,166,Rule-based,2,realistic,0.2,escalation x2
+silent,escalate,20,Rule-based,2,realistic,0.2,escalation x2
+silent,retry,281,Rule-based,2,realistic,0.2,escalation x2
+silent,switch,40,Rule-based,2,realistic,0.2,escalation x2
+transient,escalate,14,Rule-based,2,realistic,0.2,escalation x2
+transient,retry,526,Rule-based,2,realistic,0.2,escalation x2
+transient,switch,18,Rule-based,2,realistic,0.2,escalation x2
+persistent,retry,1065,Always-retry,2,realistic,0.2,escalation x2
+persistent,stop,160,Always-retry,2,realistic,0.2,escalation x2
+silent,retry,367,Always-retry,2,realistic,0.2,escalation x2
+silent,stop,13,Always-retry,2,realistic,0.2,escalation x2
+transient,retry,521,Always-retry,2,realistic,0.2,escalation x2
+persistent,retry,540,PPO v1 (original),2,realistic,0.2,retry cost x3
+persistent,switch,208,PPO v1 (original),2,realistic,0.2,retry cost x3
+silent,retry,332,PPO v1 (original),2,realistic,0.2,retry cost x3
+silent,switch,39,PPO v1 (original),2,realistic,0.2,retry cost x3
+transient,retry,567,PPO v1 (original),2,realistic,0.2,retry cost x3
+transient,switch,25,PPO v1 (original),2,realistic,0.2,retry cost x3
+persistent,escalate,63,PPO v2 (improved),2,realistic,0.2,retry cost x3
+persistent,retry,228,PPO v2 (improved),2,realistic,0.2,retry cost x3
+persistent,switch,203,PPO v2 (improved),2,realistic,0.2,retry cost x3
+silent,escalate,1,PPO v2 (improved),2,realistic,0.2,retry cost x3
+silent,retry,112,PPO v2 (improved),2,realistic,0.2,retry cost x3
+silent,switch,147,PPO v2 (improved),2,realistic,0.2,retry cost x3
+transient,retry,341,PPO v2 (improved),2,realistic,0.2,retry cost x3
+transient,switch,205,PPO v2 (improved),2,realistic,0.2,retry cost x3
+persistent,escalate,39,PPO v2 without new state,2,realistic,0.2,retry cost x3
+persistent,retry,429,PPO v2 without new state,2,realistic,0.2,retry cost x3
+persistent,switch,210,PPO v2 without new state,2,realistic,0.2,retry cost x3
+silent,retry,359,PPO v2 without new state,2,realistic,0.2,retry cost x3
+silent,switch,23,PPO v2 without new state,2,realistic,0.2,retry cost x3
+transient,retry,558,PPO v2 without new state,2,realistic,0.2,retry cost x3
+transient,switch,17,PPO v2 without new state,2,realistic,0.2,retry cost x3
+persistent,escalate,80,Contextual bandit,2,realistic,0.2,retry cost x3
+persistent,retry,88,Contextual bandit,2,realistic,0.2,retry cost x3
+persistent,switch,204,Contextual bandit,2,realistic,0.2,retry cost x3
+silent,retry,121,Contextual bandit,2,realistic,0.2,retry cost x3
+silent,switch,143,Contextual bandit,2,realistic,0.2,retry cost x3
+transient,escalate,1,Contextual bandit,2,realistic,0.2,retry cost x3
+transient,retry,183,Contextual bandit,2,realistic,0.2,retry cost x3
+transient,switch,334,Contextual bandit,2,realistic,0.2,retry cost x3
+persistent,escalate,79,Rule-based,2,realistic,0.2,retry cost x3
+persistent,retry,527,Rule-based,2,realistic,0.2,retry cost x3
+persistent,switch,166,Rule-based,2,realistic,0.2,retry cost x3
+silent,escalate,20,Rule-based,2,realistic,0.2,retry cost x3
+silent,retry,281,Rule-based,2,realistic,0.2,retry cost x3
+silent,switch,40,Rule-based,2,realistic,0.2,retry cost x3
+transient,escalate,14,Rule-based,2,realistic,0.2,retry cost x3
+transient,retry,526,Rule-based,2,realistic,0.2,retry cost x3
+transient,switch,18,Rule-based,2,realistic,0.2,retry cost x3
+persistent,retry,1065,Always-retry,2,realistic,0.2,retry cost x3
+persistent,stop,160,Always-retry,2,realistic,0.2,retry cost x3
+silent,retry,367,Always-retry,2,realistic,0.2,retry cost x3
+silent,stop,13,Always-retry,2,realistic,0.2,retry cost x3
+transient,retry,521,Always-retry,2,realistic,0.2,retry cost x3
+persistent,retry,530,PPO v1 (original),2,realistic,0.2,backup cost x3
+persistent,switch,208,PPO v1 (original),2,realistic,0.2,backup cost x3
+silent,retry,342,PPO v1 (original),2,realistic,0.2,backup cost x3
+silent,switch,30,PPO v1 (original),2,realistic,0.2,backup cost x3
+transient,retry,577,PPO v1 (original),2,realistic,0.2,backup cost x3
+transient,switch,18,PPO v1 (original),2,realistic,0.2,backup cost x3
+persistent,escalate,65,PPO v2 (improved),2,realistic,0.2,backup cost x3
+persistent,retry,512,PPO v2 (improved),2,realistic,0.2,backup cost x3
+persistent,switch,197,PPO v2 (improved),2,realistic,0.2,backup cost x3
+silent,escalate,1,PPO v2 (improved),2,realistic,0.2,backup cost x3
+silent,retry,389,PPO v2 (improved),2,realistic,0.2,backup cost x3
+silent,switch,17,PPO v2 (improved),2,realistic,0.2,backup cost x3
+transient,retry,580,PPO v2 (improved),2,realistic,0.2,backup cost x3
+transient,switch,1,PPO v2 (improved),2,realistic,0.2,backup cost x3
+persistent,escalate,43,PPO v2 without new state,2,realistic,0.2,backup cost x3
+persistent,retry,516,PPO v2 without new state,2,realistic,0.2,backup cost x3
+persistent,switch,195,PPO v2 without new state,2,realistic,0.2,backup cost x3
+silent,retry,386,PPO v2 without new state,2,realistic,0.2,backup cost x3
+silent,switch,21,PPO v2 without new state,2,realistic,0.2,backup cost x3
+transient,retry,571,PPO v2 without new state,2,realistic,0.2,backup cost x3
+transient,switch,12,PPO v2 without new state,2,realistic,0.2,backup cost x3
+persistent,escalate,80,Contextual bandit,2,realistic,0.2,backup cost x3
+persistent,retry,88,Contextual bandit,2,realistic,0.2,backup cost x3
+persistent,switch,204,Contextual bandit,2,realistic,0.2,backup cost x3
+silent,retry,121,Contextual bandit,2,realistic,0.2,backup cost x3
+silent,switch,143,Contextual bandit,2,realistic,0.2,backup cost x3
+transient,escalate,1,Contextual bandit,2,realistic,0.2,backup cost x3
+transient,retry,183,Contextual bandit,2,realistic,0.2,backup cost x3
+transient,switch,334,Contextual bandit,2,realistic,0.2,backup cost x3
+persistent,escalate,79,Rule-based,2,realistic,0.2,backup cost x3
+persistent,retry,527,Rule-based,2,realistic,0.2,backup cost x3
+persistent,switch,166,Rule-based,2,realistic,0.2,backup cost x3
+silent,escalate,20,Rule-based,2,realistic,0.2,backup cost x3
+silent,retry,281,Rule-based,2,realistic,0.2,backup cost x3
+silent,switch,40,Rule-based,2,realistic,0.2,backup cost x3
+transient,escalate,14,Rule-based,2,realistic,0.2,backup cost x3
+transient,retry,526,Rule-based,2,realistic,0.2,backup cost x3
+transient,switch,18,Rule-based,2,realistic,0.2,backup cost x3
+persistent,retry,1065,Always-retry,2,realistic,0.2,backup cost x3
+persistent,stop,160,Always-retry,2,realistic,0.2,backup cost x3
+silent,retry,367,Always-retry,2,realistic,0.2,backup cost x3
+silent,stop,13,Always-retry,2,realistic,0.2,backup cost x3
+transient,retry,521,Always-retry,2,realistic,0.2,backup cost x3
+persistent,retry,326,PPO v1 (original),3,original,0.1,default
+persistent,switch,75,PPO v1 (original),3,original,0.1,default
+silent,retry,121,PPO v1 (original),3,original,0.1,default
+silent,switch,26,PPO v1 (original),3,original,0.1,default
+transient,retry,294,PPO v1 (original),3,original,0.1,default
+transient,switch,3,PPO v1 (original),3,original,0.1,default
+persistent,retry,338,PPO v2 (improved),3,original,0.1,default
+persistent,switch,81,PPO v2 (improved),3,original,0.1,default
+silent,retry,154,PPO v2 (improved),3,original,0.1,default
+silent,switch,9,PPO v2 (improved),3,original,0.1,default
+transient,retry,290,PPO v2 (improved),3,original,0.1,default
+transient,switch,6,PPO v2 (improved),3,original,0.1,default
+persistent,escalate,14,PPO v2 without new state,3,original,0.1,default
+persistent,retry,237,PPO v2 without new state,3,original,0.1,default
+persistent,switch,73,PPO v2 without new state,3,original,0.1,default
+silent,retry,158,PPO v2 without new state,3,original,0.1,default
+silent,switch,5,PPO v2 without new state,3,original,0.1,default
+transient,retry,295,PPO v2 without new state,3,original,0.1,default
+transient,switch,6,PPO v2 without new state,3,original,0.1,default
+persistent,escalate,44,Contextual bandit,3,original,0.1,default
+persistent,retry,27,Contextual bandit,3,original,0.1,default
+persistent,switch,92,Contextual bandit,3,original,0.1,default
+silent,escalate,8,Contextual bandit,3,original,0.1,default
+silent,retry,52,Contextual bandit,3,original,0.1,default
+silent,switch,50,Contextual bandit,3,original,0.1,default
+transient,escalate,3,Contextual bandit,3,original,0.1,default
+transient,retry,84,Contextual bandit,3,original,0.1,default
+transient,switch,167,Contextual bandit,3,original,0.1,default
+persistent,escalate,33,Rule-based,3,original,0.1,default
+persistent,retry,224,Rule-based,3,original,0.1,default
+persistent,switch,56,Rule-based,3,original,0.1,default
+silent,escalate,8,Rule-based,3,original,0.1,default
+silent,retry,131,Rule-based,3,original,0.1,default
+silent,switch,13,Rule-based,3,original,0.1,default
+transient,escalate,4,Rule-based,3,original,0.1,default
+transient,retry,288,Rule-based,3,original,0.1,default
+transient,switch,6,Rule-based,3,original,0.1,default
+persistent,retry,438,Always-retry,3,original,0.1,default
+persistent,stop,55,Always-retry,3,original,0.1,default
+silent,retry,162,Always-retry,3,original,0.1,default
+silent,stop,1,Always-retry,3,original,0.1,default
+transient,retry,293,Always-retry,3,original,0.1,default
+persistent,retry,559,PPO v1 (original),3,original,0.2,default
+persistent,switch,190,PPO v1 (original),3,original,0.2,default
+silent,retry,277,PPO v1 (original),3,original,0.2,default
+silent,switch,64,PPO v1 (original),3,original,0.2,default
+transient,retry,592,PPO v1 (original),3,original,0.2,default
+transient,switch,10,PPO v1 (original),3,original,0.2,default
+persistent,retry,678,PPO v2 (improved),3,original,0.2,default
+persistent,switch,182,PPO v2 (improved),3,original,0.2,default
+silent,retry,333,PPO v2 (improved),3,original,0.2,default
+silent,switch,21,PPO v2 (improved),3,original,0.2,default
+transient,retry,586,PPO v2 (improved),3,original,0.2,default
+transient,switch,13,PPO v2 (improved),3,original,0.2,default
+persistent,escalate,22,PPO v2 without new state,3,original,0.2,default
+persistent,retry,489,PPO v2 without new state,3,original,0.2,default
+persistent,switch,197,PPO v2 without new state,3,original,0.2,default
+silent,retry,362,PPO v2 without new state,3,original,0.2,default
+silent,switch,16,PPO v2 without new state,3,original,0.2,default
+transient,retry,592,PPO v2 without new state,3,original,0.2,default
+transient,switch,7,PPO v2 without new state,3,original,0.2,default
+persistent,escalate,65,Contextual bandit,3,original,0.2,default
+persistent,retry,36,Contextual bandit,3,original,0.2,default
+persistent,switch,204,Contextual bandit,3,original,0.2,default
+silent,escalate,27,Contextual bandit,3,original,0.2,default
+silent,retry,95,Contextual bandit,3,original,0.2,default
+silent,switch,105,Contextual bandit,3,original,0.2,default
+transient,escalate,3,Contextual bandit,3,original,0.2,default
+transient,retry,196,Contextual bandit,3,original,0.2,default
+transient,switch,333,Contextual bandit,3,original,0.2,default
+persistent,escalate,74,Rule-based,3,original,0.2,default
+persistent,retry,443,Rule-based,3,original,0.2,default
+persistent,switch,128,Rule-based,3,original,0.2,default
+silent,escalate,17,Rule-based,3,original,0.2,default
+silent,retry,246,Rule-based,3,original,0.2,default
+silent,switch,38,Rule-based,3,original,0.2,default
+transient,escalate,8,Rule-based,3,original,0.2,default
+transient,retry,545,Rule-based,3,original,0.2,default
+transient,switch,15,Rule-based,3,original,0.2,default
+persistent,retry,888,Always-retry,3,original,0.2,default
+persistent,stop,120,Always-retry,3,original,0.2,default
+silent,retry,353,Always-retry,3,original,0.2,default
+silent,stop,9,Always-retry,3,original,0.2,default
+transient,retry,561,Always-retry,3,original,0.2,default
+transient,stop,3,Always-retry,3,original,0.2,default
+persistent,retry,1715,PPO v1 (original),3,original,0.4,default
+persistent,switch,447,PPO v1 (original),3,original,0.4,default
+silent,retry,549,PPO v1 (original),3,original,0.4,default
+silent,switch,168,PPO v1 (original),3,original,0.4,default
+transient,retry,1303,PPO v1 (original),3,original,0.4,default
+transient,switch,60,PPO v1 (original),3,original,0.4,default
+persistent,retry,1711,PPO v2 (improved),3,original,0.4,default
+persistent,switch,438,PPO v2 (improved),3,original,0.4,default
+silent,retry,741,PPO v2 (improved),3,original,0.4,default
+silent,switch,63,PPO v2 (improved),3,original,0.4,default
+transient,retry,1311,PPO v2 (improved),3,original,0.4,default
+transient,switch,78,PPO v2 (improved),3,original,0.4,default
+persistent,escalate,55,PPO v2 without new state,3,original,0.4,default
+persistent,retry,1077,PPO v2 without new state,3,original,0.4,default
+persistent,switch,447,PPO v2 without new state,3,original,0.4,default
+silent,retry,786,PPO v2 without new state,3,original,0.4,default
+silent,switch,42,PPO v2 without new state,3,original,0.4,default
+transient,retry,1307,PPO v2 without new state,3,original,0.4,default
+transient,switch,44,PPO v2 without new state,3,original,0.4,default
+persistent,escalate,134,Contextual bandit,3,original,0.4,default
+persistent,retry,90,Contextual bandit,3,original,0.4,default
+persistent,switch,444,Contextual bandit,3,original,0.4,default
+silent,escalate,38,Contextual bandit,3,original,0.4,default
+silent,retry,167,Contextual bandit,3,original,0.4,default
+silent,switch,313,Contextual bandit,3,original,0.4,default
+transient,escalate,13,Contextual bandit,3,original,0.4,default
+transient,retry,346,Contextual bandit,3,original,0.4,default
+transient,switch,797,Contextual bandit,3,original,0.4,default
+persistent,escalate,168,Rule-based,3,original,0.4,default
+persistent,retry,892,Rule-based,3,original,0.4,default
+persistent,switch,278,Rule-based,3,original,0.4,default
+silent,escalate,45,Rule-based,3,original,0.4,default
+silent,retry,524,Rule-based,3,original,0.4,default
+silent,switch,91,Rule-based,3,original,0.4,default
+transient,escalate,43,Rule-based,3,original,0.4,default
+transient,retry,1083,Rule-based,3,original,0.4,default
+transient,switch,57,Rule-based,3,original,0.4,default
+persistent,retry,1752,Always-retry,3,original,0.4,default
+persistent,stop,243,Always-retry,3,original,0.4,default
+silent,retry,695,Always-retry,3,original,0.4,default
+silent,stop,26,Always-retry,3,original,0.4,default
+transient,retry,1104,Always-retry,3,original,0.4,default
+transient,stop,4,Always-retry,3,original,0.4,default
+persistent,retry,559,PPO v1 (original),3,original,0.2,escalation x0.5
+persistent,switch,190,PPO v1 (original),3,original,0.2,escalation x0.5
+silent,retry,277,PPO v1 (original),3,original,0.2,escalation x0.5
+silent,switch,64,PPO v1 (original),3,original,0.2,escalation x0.5
+transient,retry,592,PPO v1 (original),3,original,0.2,escalation x0.5
+transient,switch,10,PPO v1 (original),3,original,0.2,escalation x0.5
+persistent,escalate,18,PPO v2 (improved),3,original,0.2,escalation x0.5
+persistent,retry,544,PPO v2 (improved),3,original,0.2,escalation x0.5
+persistent,switch,182,PPO v2 (improved),3,original,0.2,escalation x0.5
+silent,retry,334,PPO v2 (improved),3,original,0.2,escalation x0.5
+silent,switch,24,PPO v2 (improved),3,original,0.2,escalation x0.5
+transient,retry,585,PPO v2 (improved),3,original,0.2,escalation x0.5
+transient,switch,8,PPO v2 (improved),3,original,0.2,escalation x0.5
+persistent,escalate,22,PPO v2 without new state,3,original,0.2,escalation x0.5
+persistent,retry,489,PPO v2 without new state,3,original,0.2,escalation x0.5
+persistent,switch,197,PPO v2 without new state,3,original,0.2,escalation x0.5
+silent,retry,362,PPO v2 without new state,3,original,0.2,escalation x0.5
+silent,switch,16,PPO v2 without new state,3,original,0.2,escalation x0.5
+transient,retry,592,PPO v2 without new state,3,original,0.2,escalation x0.5
+transient,switch,7,PPO v2 without new state,3,original,0.2,escalation x0.5
+persistent,escalate,65,Contextual bandit,3,original,0.2,escalation x0.5
+persistent,retry,36,Contextual bandit,3,original,0.2,escalation x0.5
+persistent,switch,204,Contextual bandit,3,original,0.2,escalation x0.5
+silent,escalate,27,Contextual bandit,3,original,0.2,escalation x0.5
+silent,retry,95,Contextual bandit,3,original,0.2,escalation x0.5
+silent,switch,105,Contextual bandit,3,original,0.2,escalation x0.5
+transient,escalate,3,Contextual bandit,3,original,0.2,escalation x0.5
+transient,retry,196,Contextual bandit,3,original,0.2,escalation x0.5
+transient,switch,333,Contextual bandit,3,original,0.2,escalation x0.5
+persistent,escalate,74,Rule-based,3,original,0.2,escalation x0.5
+persistent,retry,443,Rule-based,3,original,0.2,escalation x0.5
+persistent,switch,128,Rule-based,3,original,0.2,escalation x0.5
+silent,escalate,17,Rule-based,3,original,0.2,escalation x0.5
+silent,retry,246,Rule-based,3,original,0.2,escalation x0.5
+silent,switch,38,Rule-based,3,original,0.2,escalation x0.5
+transient,escalate,8,Rule-based,3,original,0.2,escalation x0.5
+transient,retry,545,Rule-based,3,original,0.2,escalation x0.5
+transient,switch,15,Rule-based,3,original,0.2,escalation x0.5
+persistent,retry,888,Always-retry,3,original,0.2,escalation x0.5
+persistent,stop,120,Always-retry,3,original,0.2,escalation x0.5
+silent,retry,353,Always-retry,3,original,0.2,escalation x0.5
+silent,stop,9,Always-retry,3,original,0.2,escalation x0.5
+transient,retry,561,Always-retry,3,original,0.2,escalation x0.5
+transient,stop,3,Always-retry,3,original,0.2,escalation x0.5
+persistent,retry,559,PPO v1 (original),3,original,0.2,escalation x2
+persistent,switch,190,PPO v1 (original),3,original,0.2,escalation x2
+silent,retry,277,PPO v1 (original),3,original,0.2,escalation x2
+silent,switch,64,PPO v1 (original),3,original,0.2,escalation x2
+transient,retry,592,PPO v1 (original),3,original,0.2,escalation x2
+transient,switch,10,PPO v1 (original),3,original,0.2,escalation x2
+persistent,retry,662,PPO v2 (improved),3,original,0.2,escalation x2
+persistent,switch,187,PPO v2 (improved),3,original,0.2,escalation x2
+silent,retry,288,PPO v2 (improved),3,original,0.2,escalation x2
+silent,switch,39,PPO v2 (improved),3,original,0.2,escalation x2
+transient,retry,533,PPO v2 (improved),3,original,0.2,escalation x2
+transient,switch,58,PPO v2 (improved),3,original,0.2,escalation x2
+persistent,escalate,22,PPO v2 without new state,3,original,0.2,escalation x2
+persistent,retry,489,PPO v2 without new state,3,original,0.2,escalation x2
+persistent,switch,197,PPO v2 without new state,3,original,0.2,escalation x2
+silent,retry,362,PPO v2 without new state,3,original,0.2,escalation x2
+silent,switch,16,PPO v2 without new state,3,original,0.2,escalation x2
+transient,retry,592,PPO v2 without new state,3,original,0.2,escalation x2
+transient,switch,7,PPO v2 without new state,3,original,0.2,escalation x2
+persistent,escalate,65,Contextual bandit,3,original,0.2,escalation x2
+persistent,retry,36,Contextual bandit,3,original,0.2,escalation x2
+persistent,switch,204,Contextual bandit,3,original,0.2,escalation x2
+silent,escalate,27,Contextual bandit,3,original,0.2,escalation x2
+silent,retry,95,Contextual bandit,3,original,0.2,escalation x2
+silent,switch,105,Contextual bandit,3,original,0.2,escalation x2
+transient,escalate,3,Contextual bandit,3,original,0.2,escalation x2
+transient,retry,196,Contextual bandit,3,original,0.2,escalation x2
+transient,switch,333,Contextual bandit,3,original,0.2,escalation x2
+persistent,escalate,74,Rule-based,3,original,0.2,escalation x2
+persistent,retry,443,Rule-based,3,original,0.2,escalation x2
+persistent,switch,128,Rule-based,3,original,0.2,escalation x2
+silent,escalate,17,Rule-based,3,original,0.2,escalation x2
+silent,retry,246,Rule-based,3,original,0.2,escalation x2
+silent,switch,38,Rule-based,3,original,0.2,escalation x2
+transient,escalate,8,Rule-based,3,original,0.2,escalation x2
+transient,retry,545,Rule-based,3,original,0.2,escalation x2
+transient,switch,15,Rule-based,3,original,0.2,escalation x2
+persistent,retry,888,Always-retry,3,original,0.2,escalation x2
+persistent,stop,120,Always-retry,3,original,0.2,escalation x2
+silent,retry,353,Always-retry,3,original,0.2,escalation x2
+silent,stop,9,Always-retry,3,original,0.2,escalation x2
+transient,retry,561,Always-retry,3,original,0.2,escalation x2
+transient,stop,3,Always-retry,3,original,0.2,escalation x2
+persistent,retry,643,PPO v1 (original),3,original,0.2,retry cost x3
+persistent,switch,185,PPO v1 (original),3,original,0.2,retry cost x3
+silent,retry,264,PPO v1 (original),3,original,0.2,retry cost x3
+silent,switch,58,PPO v1 (original),3,original,0.2,retry cost x3
+transient,retry,601,PPO v1 (original),3,original,0.2,retry cost x3
+transient,switch,11,PPO v1 (original),3,original,0.2,retry cost x3
+persistent,escalate,34,PPO v2 (improved),3,original,0.2,retry cost x3
+persistent,retry,222,PPO v2 (improved),3,original,0.2,retry cost x3
+persistent,switch,208,PPO v2 (improved),3,original,0.2,retry cost x3
+silent,retry,224,PPO v2 (improved),3,original,0.2,retry cost x3
+silent,switch,68,PPO v2 (improved),3,original,0.2,retry cost x3
+transient,escalate,1,PPO v2 (improved),3,original,0.2,retry cost x3
+transient,retry,358,PPO v2 (improved),3,original,0.2,retry cost x3
+transient,switch,211,PPO v2 (improved),3,original,0.2,retry cost x3
+persistent,escalate,36,PPO v2 without new state,3,original,0.2,retry cost x3
+persistent,retry,431,PPO v2 without new state,3,original,0.2,retry cost x3
+persistent,switch,183,PPO v2 without new state,3,original,0.2,retry cost x3
+silent,retry,358,PPO v2 without new state,3,original,0.2,retry cost x3
+silent,switch,22,PPO v2 without new state,3,original,0.2,retry cost x3
+transient,retry,581,PPO v2 without new state,3,original,0.2,retry cost x3
+transient,switch,22,PPO v2 without new state,3,original,0.2,retry cost x3
+persistent,escalate,65,Contextual bandit,3,original,0.2,retry cost x3
+persistent,retry,36,Contextual bandit,3,original,0.2,retry cost x3
+persistent,switch,204,Contextual bandit,3,original,0.2,retry cost x3
+silent,escalate,27,Contextual bandit,3,original,0.2,retry cost x3
+silent,retry,95,Contextual bandit,3,original,0.2,retry cost x3
+silent,switch,105,Contextual bandit,3,original,0.2,retry cost x3
+transient,escalate,3,Contextual bandit,3,original,0.2,retry cost x3
+transient,retry,196,Contextual bandit,3,original,0.2,retry cost x3
+transient,switch,333,Contextual bandit,3,original,0.2,retry cost x3
+persistent,escalate,74,Rule-based,3,original,0.2,retry cost x3
+persistent,retry,443,Rule-based,3,original,0.2,retry cost x3
+persistent,switch,128,Rule-based,3,original,0.2,retry cost x3
+silent,escalate,17,Rule-based,3,original,0.2,retry cost x3
+silent,retry,246,Rule-based,3,original,0.2,retry cost x3
+silent,switch,38,Rule-based,3,original,0.2,retry cost x3
+transient,escalate,8,Rule-based,3,original,0.2,retry cost x3
+transient,retry,545,Rule-based,3,original,0.2,retry cost x3
+transient,switch,15,Rule-based,3,original,0.2,retry cost x3
+persistent,retry,888,Always-retry,3,original,0.2,retry cost x3
+persistent,stop,120,Always-retry,3,original,0.2,retry cost x3
+silent,retry,353,Always-retry,3,original,0.2,retry cost x3
+silent,stop,9,Always-retry,3,original,0.2,retry cost x3
+transient,retry,561,Always-retry,3,original,0.2,retry cost x3
+transient,stop,3,Always-retry,3,original,0.2,retry cost x3
+persistent,retry,651,PPO v1 (original),3,original,0.2,backup cost x3
+persistent,switch,191,PPO v1 (original),3,original,0.2,backup cost x3
+silent,retry,248,PPO v1 (original),3,original,0.2,backup cost x3
+silent,switch,69,PPO v1 (original),3,original,0.2,backup cost x3
+transient,retry,589,PPO v1 (original),3,original,0.2,backup cost x3
+transient,switch,7,PPO v1 (original),3,original,0.2,backup cost x3
+persistent,retry,690,PPO v2 (improved),3,original,0.2,backup cost x3
+persistent,switch,175,PPO v2 (improved),3,original,0.2,backup cost x3
+silent,retry,376,PPO v2 (improved),3,original,0.2,backup cost x3
+silent,switch,10,PPO v2 (improved),3,original,0.2,backup cost x3
+transient,retry,605,PPO v2 (improved),3,original,0.2,backup cost x3
+transient,switch,7,PPO v2 (improved),3,original,0.2,backup cost x3
+persistent,escalate,27,PPO v2 without new state,3,original,0.2,backup cost x3
+persistent,retry,497,PPO v2 without new state,3,original,0.2,backup cost x3
+persistent,switch,188,PPO v2 without new state,3,original,0.2,backup cost x3
+silent,retry,354,PPO v2 without new state,3,original,0.2,backup cost x3
+silent,switch,17,PPO v2 without new state,3,original,0.2,backup cost x3
+transient,retry,590,PPO v2 without new state,3,original,0.2,backup cost x3
+transient,switch,12,PPO v2 without new state,3,original,0.2,backup cost x3
+persistent,escalate,65,Contextual bandit,3,original,0.2,backup cost x3
+persistent,retry,36,Contextual bandit,3,original,0.2,backup cost x3
+persistent,switch,204,Contextual bandit,3,original,0.2,backup cost x3
+silent,escalate,27,Contextual bandit,3,original,0.2,backup cost x3
+silent,retry,95,Contextual bandit,3,original,0.2,backup cost x3
+silent,switch,105,Contextual bandit,3,original,0.2,backup cost x3
+transient,escalate,3,Contextual bandit,3,original,0.2,backup cost x3
+transient,retry,196,Contextual bandit,3,original,0.2,backup cost x3
+transient,switch,333,Contextual bandit,3,original,0.2,backup cost x3
+persistent,escalate,74,Rule-based,3,original,0.2,backup cost x3
+persistent,retry,443,Rule-based,3,original,0.2,backup cost x3
+persistent,switch,128,Rule-based,3,original,0.2,backup cost x3
+silent,escalate,17,Rule-based,3,original,0.2,backup cost x3
+silent,retry,246,Rule-based,3,original,0.2,backup cost x3
+silent,switch,38,Rule-based,3,original,0.2,backup cost x3
+transient,escalate,8,Rule-based,3,original,0.2,backup cost x3
+transient,retry,545,Rule-based,3,original,0.2,backup cost x3
+transient,switch,15,Rule-based,3,original,0.2,backup cost x3
+persistent,retry,888,Always-retry,3,original,0.2,backup cost x3
+persistent,stop,120,Always-retry,3,original,0.2,backup cost x3
+silent,retry,353,Always-retry,3,original,0.2,backup cost x3
+silent,stop,9,Always-retry,3,original,0.2,backup cost x3
+transient,retry,561,Always-retry,3,original,0.2,backup cost x3
+transient,stop,3,Always-retry,3,original,0.2,backup cost x3
+persistent,retry,237,PPO v1 (original),3,realistic,0.1,default
+persistent,switch,82,PPO v1 (original),3,realistic,0.1,default
+silent,retry,118,PPO v1 (original),3,realistic,0.1,default
+silent,switch,23,PPO v1 (original),3,realistic,0.1,default
+transient,retry,290,PPO v1 (original),3,realistic,0.1,default
+transient,switch,7,PPO v1 (original),3,realistic,0.1,default
+persistent,escalate,23,PPO v2 (improved),3,realistic,0.1,default
+persistent,retry,199,PPO v2 (improved),3,realistic,0.1,default
+persistent,switch,88,PPO v2 (improved),3,realistic,0.1,default
+silent,retry,144,PPO v2 (improved),3,realistic,0.1,default
+silent,switch,13,PPO v2 (improved),3,realistic,0.1,default
+transient,retry,290,PPO v2 (improved),3,realistic,0.1,default
+transient,switch,6,PPO v2 (improved),3,realistic,0.1,default
+persistent,escalate,11,PPO v2 without new state,3,realistic,0.1,default
+persistent,retry,243,PPO v2 without new state,3,realistic,0.1,default
+persistent,switch,79,PPO v2 without new state,3,realistic,0.1,default
+silent,retry,156,PPO v2 without new state,3,realistic,0.1,default
+silent,switch,5,PPO v2 without new state,3,realistic,0.1,default
+transient,retry,291,PPO v2 without new state,3,realistic,0.1,default
+transient,switch,7,PPO v2 without new state,3,realistic,0.1,default
+persistent,escalate,38,Contextual bandit,3,realistic,0.1,default
+persistent,retry,16,Contextual bandit,3,realistic,0.1,default
+persistent,switch,96,Contextual bandit,3,realistic,0.1,default
+silent,escalate,8,Contextual bandit,3,realistic,0.1,default
+silent,retry,53,Contextual bandit,3,realistic,0.1,default
+silent,switch,53,Contextual bandit,3,realistic,0.1,default
+transient,retry,91,Contextual bandit,3,realistic,0.1,default
+transient,switch,170,Contextual bandit,3,realistic,0.1,default
+persistent,escalate,32,Rule-based,3,realistic,0.1,default
+persistent,retry,229,Rule-based,3,realistic,0.1,default
+persistent,switch,77,Rule-based,3,realistic,0.1,default
+silent,escalate,7,Rule-based,3,realistic,0.1,default
+silent,retry,123,Rule-based,3,realistic,0.1,default
+silent,switch,13,Rule-based,3,realistic,0.1,default
+transient,escalate,3,Rule-based,3,realistic,0.1,default
+transient,retry,286,Rule-based,3,realistic,0.1,default
+transient,switch,6,Rule-based,3,realistic,0.1,default
+persistent,retry,482,Always-retry,3,realistic,0.1,default
+persistent,stop,71,Always-retry,3,realistic,0.1,default
+silent,retry,156,Always-retry,3,realistic,0.1,default
+silent,stop,1,Always-retry,3,realistic,0.1,default
+transient,retry,295,Always-retry,3,realistic,0.1,default
+transient,stop,1,Always-retry,3,realistic,0.1,default
+persistent,retry,527,PPO v1 (original),3,realistic,0.2,default
+persistent,switch,165,PPO v1 (original),3,realistic,0.2,default
+silent,retry,274,PPO v1 (original),3,realistic,0.2,default
+silent,switch,59,PPO v1 (original),3,realistic,0.2,default
+transient,retry,606,PPO v1 (original),3,realistic,0.2,default
+transient,switch,7,PPO v1 (original),3,realistic,0.2,default
+persistent,escalate,35,PPO v2 (improved),3,realistic,0.2,default
+persistent,retry,362,PPO v2 (improved),3,realistic,0.2,default
+persistent,switch,193,PPO v2 (improved),3,realistic,0.2,default
+silent,retry,317,PPO v2 (improved),3,realistic,0.2,default
+silent,switch,31,PPO v2 (improved),3,realistic,0.2,default
+transient,retry,580,PPO v2 (improved),3,realistic,0.2,default
+transient,switch,28,PPO v2 (improved),3,realistic,0.2,default
+persistent,escalate,15,PPO v2 without new state,3,realistic,0.2,default
+persistent,retry,447,PPO v2 without new state,3,realistic,0.2,default
+persistent,switch,175,PPO v2 without new state,3,realistic,0.2,default
+silent,retry,363,PPO v2 without new state,3,realistic,0.2,default
+silent,switch,17,PPO v2 without new state,3,realistic,0.2,default
+transient,retry,600,PPO v2 without new state,3,realistic,0.2,default
+transient,switch,7,PPO v2 without new state,3,realistic,0.2,default
+persistent,escalate,73,Contextual bandit,3,realistic,0.2,default
+persistent,retry,49,Contextual bandit,3,realistic,0.2,default
+persistent,switch,184,Contextual bandit,3,realistic,0.2,default
+silent,escalate,17,Contextual bandit,3,realistic,0.2,default
+silent,retry,68,Contextual bandit,3,realistic,0.2,default
+silent,switch,126,Contextual bandit,3,realistic,0.2,default
+transient,escalate,4,Contextual bandit,3,realistic,0.2,default
+transient,retry,170,Contextual bandit,3,realistic,0.2,default
+transient,switch,350,Contextual bandit,3,realistic,0.2,default
+persistent,escalate,82,Rule-based,3,realistic,0.2,default
+persistent,retry,487,Rule-based,3,realistic,0.2,default
+persistent,switch,147,Rule-based,3,realistic,0.2,default
+silent,escalate,18,Rule-based,3,realistic,0.2,default
+silent,retry,254,Rule-based,3,realistic,0.2,default
+silent,switch,37,Rule-based,3,realistic,0.2,default
+transient,escalate,8,Rule-based,3,realistic,0.2,default
+transient,retry,550,Rule-based,3,realistic,0.2,default
+transient,switch,13,Rule-based,3,realistic,0.2,default
+persistent,retry,995,Always-retry,3,realistic,0.2,default
+persistent,stop,153,Always-retry,3,realistic,0.2,default
+silent,retry,328,Always-retry,3,realistic,0.2,default
+silent,stop,7,Always-retry,3,realistic,0.2,default
+transient,retry,547,Always-retry,3,realistic,0.2,default
+transient,stop,2,Always-retry,3,realistic,0.2,default
+persistent,retry,1069,PPO v1 (original),3,realistic,0.4,default
+persistent,switch,418,PPO v1 (original),3,realistic,0.4,default
+silent,retry,552,PPO v1 (original),3,realistic,0.4,default
+silent,switch,163,PPO v1 (original),3,realistic,0.4,default
+transient,retry,1261,PPO v1 (original),3,realistic,0.4,default
+transient,switch,48,PPO v1 (original),3,realistic,0.4,default
+persistent,escalate,102,PPO v2 (improved),3,realistic,0.4,default
+persistent,retry,820,PPO v2 (improved),3,realistic,0.4,default
+persistent,switch,446,PPO v2 (improved),3,realistic,0.4,default
+silent,retry,717,PPO v2 (improved),3,realistic,0.4,default
+silent,switch,94,PPO v2 (improved),3,realistic,0.4,default
+transient,escalate,2,PPO v2 (improved),3,realistic,0.4,default
+transient,retry,1222,PPO v2 (improved),3,realistic,0.4,default
+transient,switch,89,PPO v2 (improved),3,realistic,0.4,default
+persistent,escalate,48,PPO v2 without new state,3,realistic,0.4,default
+persistent,retry,940,PPO v2 without new state,3,realistic,0.4,default
+persistent,switch,437,PPO v2 without new state,3,realistic,0.4,default
+silent,retry,787,PPO v2 without new state,3,realistic,0.4,default
+silent,switch,55,PPO v2 without new state,3,realistic,0.4,default
+transient,retry,1267,PPO v2 without new state,3,realistic,0.4,default
+transient,switch,50,PPO v2 without new state,3,realistic,0.4,default
+persistent,escalate,136,Contextual bandit,3,realistic,0.4,default
+persistent,retry,81,Contextual bandit,3,realistic,0.4,default
+persistent,switch,433,Contextual bandit,3,realistic,0.4,default
+silent,escalate,37,Contextual bandit,3,realistic,0.4,default
+silent,retry,177,Contextual bandit,3,realistic,0.4,default
+silent,switch,330,Contextual bandit,3,realistic,0.4,default
+transient,escalate,14,Contextual bandit,3,realistic,0.4,default
+transient,retry,384,Contextual bandit,3,realistic,0.4,default
+transient,switch,733,Contextual bandit,3,realistic,0.4,default
+persistent,escalate,177,Rule-based,3,realistic,0.4,default
+persistent,retry,905,Rule-based,3,realistic,0.4,default
+persistent,switch,265,Rule-based,3,realistic,0.4,default
+silent,escalate,52,Rule-based,3,realistic,0.4,default
+silent,retry,565,Rule-based,3,realistic,0.4,default
+silent,switch,92,Rule-based,3,realistic,0.4,default
+transient,escalate,42,Rule-based,3,realistic,0.4,default
+transient,retry,1064,Rule-based,3,realistic,0.4,default
+transient,switch,55,Rule-based,3,realistic,0.4,default
+persistent,retry,1852,Always-retry,3,realistic,0.4,default
+persistent,stop,277,Always-retry,3,realistic,0.4,default
+silent,retry,732,Always-retry,3,realistic,0.4,default
+silent,stop,25,Always-retry,3,realistic,0.4,default
+transient,retry,1091,Always-retry,3,realistic,0.4,default
+transient,stop,3,Always-retry,3,realistic,0.4,default
+persistent,retry,527,PPO v1 (original),3,realistic,0.2,escalation x0.5
+persistent,switch,165,PPO v1 (original),3,realistic,0.2,escalation x0.5
+silent,retry,274,PPO v1 (original),3,realistic,0.2,escalation x0.5
+silent,switch,59,PPO v1 (original),3,realistic,0.2,escalation x0.5
+transient,retry,606,PPO v1 (original),3,realistic,0.2,escalation x0.5
+transient,switch,7,PPO v1 (original),3,realistic,0.2,escalation x0.5
+persistent,escalate,48,PPO v2 (improved),3,realistic,0.2,escalation x0.5
+persistent,retry,250,PPO v2 (improved),3,realistic,0.2,escalation x0.5
+persistent,switch,192,PPO v2 (improved),3,realistic,0.2,escalation x0.5
+silent,retry,322,PPO v2 (improved),3,realistic,0.2,escalation x0.5
+silent,switch,33,PPO v2 (improved),3,realistic,0.2,escalation x0.5
+transient,retry,590,PPO v2 (improved),3,realistic,0.2,escalation x0.5
+transient,switch,18,PPO v2 (improved),3,realistic,0.2,escalation x0.5
+persistent,escalate,15,PPO v2 without new state,3,realistic,0.2,escalation x0.5
+persistent,retry,447,PPO v2 without new state,3,realistic,0.2,escalation x0.5
+persistent,switch,175,PPO v2 without new state,3,realistic,0.2,escalation x0.5
+silent,retry,363,PPO v2 without new state,3,realistic,0.2,escalation x0.5
+silent,switch,17,PPO v2 without new state,3,realistic,0.2,escalation x0.5
+transient,retry,600,PPO v2 without new state,3,realistic,0.2,escalation x0.5
+transient,switch,7,PPO v2 without new state,3,realistic,0.2,escalation x0.5
+persistent,escalate,73,Contextual bandit,3,realistic,0.2,escalation x0.5
+persistent,retry,49,Contextual bandit,3,realistic,0.2,escalation x0.5
+persistent,switch,184,Contextual bandit,3,realistic,0.2,escalation x0.5
+silent,escalate,17,Contextual bandit,3,realistic,0.2,escalation x0.5
+silent,retry,68,Contextual bandit,3,realistic,0.2,escalation x0.5
+silent,switch,126,Contextual bandit,3,realistic,0.2,escalation x0.5
+transient,escalate,4,Contextual bandit,3,realistic,0.2,escalation x0.5
+transient,retry,170,Contextual bandit,3,realistic,0.2,escalation x0.5
+transient,switch,350,Contextual bandit,3,realistic,0.2,escalation x0.5
+persistent,escalate,82,Rule-based,3,realistic,0.2,escalation x0.5
+persistent,retry,487,Rule-based,3,realistic,0.2,escalation x0.5
+persistent,switch,147,Rule-based,3,realistic,0.2,escalation x0.5
+silent,escalate,18,Rule-based,3,realistic,0.2,escalation x0.5
+silent,retry,254,Rule-based,3,realistic,0.2,escalation x0.5
+silent,switch,37,Rule-based,3,realistic,0.2,escalation x0.5
+transient,escalate,8,Rule-based,3,realistic,0.2,escalation x0.5
+transient,retry,550,Rule-based,3,realistic,0.2,escalation x0.5
+transient,switch,13,Rule-based,3,realistic,0.2,escalation x0.5
+persistent,retry,995,Always-retry,3,realistic,0.2,escalation x0.5
+persistent,stop,153,Always-retry,3,realistic,0.2,escalation x0.5
+silent,retry,328,Always-retry,3,realistic,0.2,escalation x0.5
+silent,stop,7,Always-retry,3,realistic,0.2,escalation x0.5
+transient,retry,547,Always-retry,3,realistic,0.2,escalation x0.5
+transient,stop,2,Always-retry,3,realistic,0.2,escalation x0.5
+persistent,retry,527,PPO v1 (original),3,realistic,0.2,escalation x2
+persistent,switch,165,PPO v1 (original),3,realistic,0.2,escalation x2
+silent,retry,274,PPO v1 (original),3,realistic,0.2,escalation x2
+silent,switch,59,PPO v1 (original),3,realistic,0.2,escalation x2
+transient,retry,606,PPO v1 (original),3,realistic,0.2,escalation x2
+transient,switch,7,PPO v1 (original),3,realistic,0.2,escalation x2
+persistent,retry,470,PPO v2 (improved),3,realistic,0.2,escalation x2
+persistent,switch,169,PPO v2 (improved),3,realistic,0.2,escalation x2
+silent,retry,289,PPO v2 (improved),3,realistic,0.2,escalation x2
+silent,switch,39,PPO v2 (improved),3,realistic,0.2,escalation x2
+transient,retry,532,PPO v2 (improved),3,realistic,0.2,escalation x2
+transient,switch,57,PPO v2 (improved),3,realistic,0.2,escalation x2
+persistent,escalate,15,PPO v2 without new state,3,realistic,0.2,escalation x2
+persistent,retry,447,PPO v2 without new state,3,realistic,0.2,escalation x2
+persistent,switch,175,PPO v2 without new state,3,realistic,0.2,escalation x2
+silent,retry,363,PPO v2 without new state,3,realistic,0.2,escalation x2
+silent,switch,17,PPO v2 without new state,3,realistic,0.2,escalation x2
+transient,retry,600,PPO v2 without new state,3,realistic,0.2,escalation x2
+transient,switch,7,PPO v2 without new state,3,realistic,0.2,escalation x2
+persistent,escalate,73,Contextual bandit,3,realistic,0.2,escalation x2
+persistent,retry,49,Contextual bandit,3,realistic,0.2,escalation x2
+persistent,switch,184,Contextual bandit,3,realistic,0.2,escalation x2
+silent,escalate,17,Contextual bandit,3,realistic,0.2,escalation x2
+silent,retry,68,Contextual bandit,3,realistic,0.2,escalation x2
+silent,switch,126,Contextual bandit,3,realistic,0.2,escalation x2
+transient,escalate,4,Contextual bandit,3,realistic,0.2,escalation x2
+transient,retry,170,Contextual bandit,3,realistic,0.2,escalation x2
+transient,switch,350,Contextual bandit,3,realistic,0.2,escalation x2
+persistent,escalate,82,Rule-based,3,realistic,0.2,escalation x2
+persistent,retry,487,Rule-based,3,realistic,0.2,escalation x2
+persistent,switch,147,Rule-based,3,realistic,0.2,escalation x2
+silent,escalate,18,Rule-based,3,realistic,0.2,escalation x2
+silent,retry,254,Rule-based,3,realistic,0.2,escalation x2
+silent,switch,37,Rule-based,3,realistic,0.2,escalation x2
+transient,escalate,8,Rule-based,3,realistic,0.2,escalation x2
+transient,retry,550,Rule-based,3,realistic,0.2,escalation x2
+transient,switch,13,Rule-based,3,realistic,0.2,escalation x2
+persistent,retry,995,Always-retry,3,realistic,0.2,escalation x2
+persistent,stop,153,Always-retry,3,realistic,0.2,escalation x2
+silent,retry,328,Always-retry,3,realistic,0.2,escalation x2
+silent,stop,7,Always-retry,3,realistic,0.2,escalation x2
+transient,retry,547,Always-retry,3,realistic,0.2,escalation x2
+transient,stop,2,Always-retry,3,realistic,0.2,escalation x2
+persistent,retry,484,PPO v1 (original),3,realistic,0.2,retry cost x3
+persistent,switch,174,PPO v1 (original),3,realistic,0.2,retry cost x3
+silent,retry,243,PPO v1 (original),3,realistic,0.2,retry cost x3
+silent,switch,66,PPO v1 (original),3,realistic,0.2,retry cost x3
+transient,retry,601,PPO v1 (original),3,realistic,0.2,retry cost x3
+transient,switch,7,PPO v1 (original),3,realistic,0.2,retry cost x3
+persistent,escalate,71,PPO v2 (improved),3,realistic,0.2,retry cost x3
+persistent,retry,144,PPO v2 (improved),3,realistic,0.2,retry cost x3
+persistent,switch,177,PPO v2 (improved),3,realistic,0.2,retry cost x3
+silent,escalate,4,PPO v2 (improved),3,realistic,0.2,retry cost x3
+silent,retry,249,PPO v2 (improved),3,realistic,0.2,retry cost x3
+silent,switch,59,PPO v2 (improved),3,realistic,0.2,retry cost x3
+transient,retry,332,PPO v2 (improved),3,realistic,0.2,retry cost x3
+transient,switch,238,PPO v2 (improved),3,realistic,0.2,retry cost x3
+persistent,escalate,36,PPO v2 without new state,3,realistic,0.2,retry cost x3
+persistent,retry,364,PPO v2 without new state,3,realistic,0.2,retry cost x3
+persistent,switch,181,PPO v2 without new state,3,realistic,0.2,retry cost x3
+silent,retry,331,PPO v2 without new state,3,realistic,0.2,retry cost x3
+silent,switch,21,PPO v2 without new state,3,realistic,0.2,retry cost x3
+transient,retry,590,PPO v2 without new state,3,realistic,0.2,retry cost x3
+transient,switch,26,PPO v2 without new state,3,realistic,0.2,retry cost x3
+persistent,escalate,73,Contextual bandit,3,realistic,0.2,retry cost x3
+persistent,retry,49,Contextual bandit,3,realistic,0.2,retry cost x3
+persistent,switch,184,Contextual bandit,3,realistic,0.2,retry cost x3
+silent,escalate,17,Contextual bandit,3,realistic,0.2,retry cost x3
+silent,retry,68,Contextual bandit,3,realistic,0.2,retry cost x3
+silent,switch,126,Contextual bandit,3,realistic,0.2,retry cost x3
+transient,escalate,4,Contextual bandit,3,realistic,0.2,retry cost x3
+transient,retry,170,Contextual bandit,3,realistic,0.2,retry cost x3
+transient,switch,350,Contextual bandit,3,realistic,0.2,retry cost x3
+persistent,escalate,82,Rule-based,3,realistic,0.2,retry cost x3
+persistent,retry,487,Rule-based,3,realistic,0.2,retry cost x3
+persistent,switch,147,Rule-based,3,realistic,0.2,retry cost x3
+silent,escalate,18,Rule-based,3,realistic,0.2,retry cost x3
+silent,retry,254,Rule-based,3,realistic,0.2,retry cost x3
+silent,switch,37,Rule-based,3,realistic,0.2,retry cost x3
+transient,escalate,8,Rule-based,3,realistic,0.2,retry cost x3
+transient,retry,550,Rule-based,3,realistic,0.2,retry cost x3
+transient,switch,13,Rule-based,3,realistic,0.2,retry cost x3
+persistent,retry,995,Always-retry,3,realistic,0.2,retry cost x3
+persistent,stop,153,Always-retry,3,realistic,0.2,retry cost x3
+silent,retry,328,Always-retry,3,realistic,0.2,retry cost x3
+silent,stop,7,Always-retry,3,realistic,0.2,retry cost x3
+transient,retry,547,Always-retry,3,realistic,0.2,retry cost x3
+transient,stop,2,Always-retry,3,realistic,0.2,retry cost x3
+persistent,retry,528,PPO v1 (original),3,realistic,0.2,backup cost x3
+persistent,switch,165,PPO v1 (original),3,realistic,0.2,backup cost x3
+silent,retry,275,PPO v1 (original),3,realistic,0.2,backup cost x3
+silent,switch,59,PPO v1 (original),3,realistic,0.2,backup cost x3
+transient,retry,606,PPO v1 (original),3,realistic,0.2,backup cost x3
+transient,switch,7,PPO v1 (original),3,realistic,0.2,backup cost x3
+persistent,escalate,50,PPO v2 (improved),3,realistic,0.2,backup cost x3
+persistent,retry,388,PPO v2 (improved),3,realistic,0.2,backup cost x3
+persistent,switch,174,PPO v2 (improved),3,realistic,0.2,backup cost x3
+silent,retry,358,PPO v2 (improved),3,realistic,0.2,backup cost x3
+silent,switch,14,PPO v2 (improved),3,realistic,0.2,backup cost x3
+transient,escalate,1,PPO v2 (improved),3,realistic,0.2,backup cost x3
+transient,retry,609,PPO v2 (improved),3,realistic,0.2,backup cost x3
+transient,switch,3,PPO v2 (improved),3,realistic,0.2,backup cost x3
+persistent,escalate,18,PPO v2 without new state,3,realistic,0.2,backup cost x3
+persistent,retry,462,PPO v2 without new state,3,realistic,0.2,backup cost x3
+persistent,switch,173,PPO v2 without new state,3,realistic,0.2,backup cost x3
+silent,retry,359,PPO v2 without new state,3,realistic,0.2,backup cost x3
+silent,switch,22,PPO v2 without new state,3,realistic,0.2,backup cost x3
+transient,retry,592,PPO v2 without new state,3,realistic,0.2,backup cost x3
+transient,switch,9,PPO v2 without new state,3,realistic,0.2,backup cost x3
+persistent,escalate,73,Contextual bandit,3,realistic,0.2,backup cost x3
+persistent,retry,49,Contextual bandit,3,realistic,0.2,backup cost x3
+persistent,switch,184,Contextual bandit,3,realistic,0.2,backup cost x3
+silent,escalate,17,Contextual bandit,3,realistic,0.2,backup cost x3
+silent,retry,68,Contextual bandit,3,realistic,0.2,backup cost x3
+silent,switch,126,Contextual bandit,3,realistic,0.2,backup cost x3
+transient,escalate,4,Contextual bandit,3,realistic,0.2,backup cost x3
+transient,retry,170,Contextual bandit,3,realistic,0.2,backup cost x3
+transient,switch,350,Contextual bandit,3,realistic,0.2,backup cost x3
+persistent,escalate,82,Rule-based,3,realistic,0.2,backup cost x3
+persistent,retry,487,Rule-based,3,realistic,0.2,backup cost x3
+persistent,switch,147,Rule-based,3,realistic,0.2,backup cost x3
+silent,escalate,18,Rule-based,3,realistic,0.2,backup cost x3
+silent,retry,254,Rule-based,3,realistic,0.2,backup cost x3
+silent,switch,37,Rule-based,3,realistic,0.2,backup cost x3
+transient,escalate,8,Rule-based,3,realistic,0.2,backup cost x3
+transient,retry,550,Rule-based,3,realistic,0.2,backup cost x3
+transient,switch,13,Rule-based,3,realistic,0.2,backup cost x3
+persistent,retry,995,Always-retry,3,realistic,0.2,backup cost x3
+persistent,stop,153,Always-retry,3,realistic,0.2,backup cost x3
+silent,retry,328,Always-retry,3,realistic,0.2,backup cost x3
+silent,stop,7,Always-retry,3,realistic,0.2,backup cost x3
+transient,retry,547,Always-retry,3,realistic,0.2,backup cost x3
+transient,stop,2,Always-retry,3,realistic,0.2,backup cost x3
+persistent,retry,278,PPO v1 (original),4,original,0.1,default
+persistent,switch,98,PPO v1 (original),4,original,0.1,default
+silent,retry,203,PPO v1 (original),4,original,0.1,default
+silent,switch,14,PPO v1 (original),4,original,0.1,default
+transient,retry,279,PPO v1 (original),4,original,0.1,default
+transient,switch,1,PPO v1 (original),4,original,0.1,default
+persistent,retry,281,PPO v2 (improved),4,original,0.1,default
+persistent,switch,91,PPO v2 (improved),4,original,0.1,default
+silent,retry,167,PPO v2 (improved),4,original,0.1,default
+silent,switch,29,PPO v2 (improved),4,original,0.1,default
+transient,retry,271,PPO v2 (improved),4,original,0.1,default
+transient,switch,7,PPO v2 (improved),4,original,0.1,default
+persistent,escalate,16,PPO v2 without new state,4,original,0.1,default
+persistent,retry,263,PPO v2 without new state,4,original,0.1,default
+persistent,switch,78,PPO v2 without new state,4,original,0.1,default
+silent,retry,212,PPO v2 without new state,4,original,0.1,default
+silent,switch,11,PPO v2 without new state,4,original,0.1,default
+transient,retry,271,PPO v2 without new state,4,original,0.1,default
+transient,switch,2,PPO v2 without new state,4,original,0.1,default
+persistent,escalate,41,Contextual bandit,4,original,0.1,default
+persistent,retry,17,Contextual bandit,4,original,0.1,default
+persistent,switch,89,Contextual bandit,4,original,0.1,default
+silent,retry,74,Contextual bandit,4,original,0.1,default
+silent,switch,73,Contextual bandit,4,original,0.1,default
+transient,retry,68,Contextual bandit,4,original,0.1,default
+transient,switch,181,Contextual bandit,4,original,0.1,default
+persistent,escalate,25,Rule-based,4,original,0.1,default
+persistent,retry,240,Rule-based,4,original,0.1,default
+persistent,switch,62,Rule-based,4,original,0.1,default
+silent,escalate,10,Rule-based,4,original,0.1,default
+silent,retry,155,Rule-based,4,original,0.1,default
+silent,switch,19,Rule-based,4,original,0.1,default
+transient,escalate,4,Rule-based,4,original,0.1,default
+transient,retry,262,Rule-based,4,original,0.1,default
+transient,switch,6,Rule-based,4,original,0.1,default
+persistent,retry,477,Always-retry,4,original,0.1,default
+persistent,stop,53,Always-retry,4,original,0.1,default
+silent,retry,208,Always-retry,4,original,0.1,default
+silent,stop,5,Always-retry,4,original,0.1,default
+transient,retry,270,Always-retry,4,original,0.1,default
+persistent,retry,757,PPO v1 (original),4,original,0.2,default
+persistent,switch,196,PPO v1 (original),4,original,0.2,default
+silent,retry,367,PPO v1 (original),4,original,0.2,default
+silent,switch,33,PPO v1 (original),4,original,0.2,default
+transient,retry,581,PPO v1 (original),4,original,0.2,default
+transient,switch,5,PPO v1 (original),4,original,0.2,default
+persistent,escalate,1,PPO v2 (improved),4,original,0.2,default
+persistent,retry,802,PPO v2 (improved),4,original,0.2,default
+persistent,switch,188,PPO v2 (improved),4,original,0.2,default
+silent,retry,285,PPO v2 (improved),4,original,0.2,default
+silent,switch,66,PPO v2 (improved),4,original,0.2,default
+transient,retry,555,PPO v2 (improved),4,original,0.2,default
+transient,switch,19,PPO v2 (improved),4,original,0.2,default
+persistent,escalate,34,PPO v2 without new state,4,original,0.2,default
+persistent,retry,498,PPO v2 without new state,4,original,0.2,default
+persistent,switch,185,PPO v2 without new state,4,original,0.2,default
+silent,retry,381,PPO v2 without new state,4,original,0.2,default
+silent,switch,29,PPO v2 without new state,4,original,0.2,default
+transient,retry,573,PPO v2 without new state,4,original,0.2,default
+transient,switch,7,PPO v2 without new state,4,original,0.2,default
+persistent,escalate,70,Contextual bandit,4,original,0.2,default
+persistent,retry,40,Contextual bandit,4,original,0.2,default
+persistent,switch,200,Contextual bandit,4,original,0.2,default
+silent,retry,164,Contextual bandit,4,original,0.2,default
+silent,switch,148,Contextual bandit,4,original,0.2,default
+transient,escalate,4,Contextual bandit,4,original,0.2,default
+transient,retry,166,Contextual bandit,4,original,0.2,default
+transient,switch,343,Contextual bandit,4,original,0.2,default
+persistent,escalate,75,Rule-based,4,original,0.2,default
+persistent,retry,476,Rule-based,4,original,0.2,default
+persistent,switch,133,Rule-based,4,original,0.2,default
+silent,escalate,22,Rule-based,4,original,0.2,default
+silent,retry,288,Rule-based,4,original,0.2,default
+silent,switch,42,Rule-based,4,original,0.2,default
+transient,escalate,6,Rule-based,4,original,0.2,default
+transient,retry,525,Rule-based,4,original,0.2,default
+transient,switch,17,Rule-based,4,original,0.2,default
+persistent,retry,951,Always-retry,4,original,0.2,default
+persistent,stop,121,Always-retry,4,original,0.2,default
+silent,retry,395,Always-retry,4,original,0.2,default
+silent,stop,13,Always-retry,4,original,0.2,default
+transient,retry,544,Always-retry,4,original,0.2,default
+persistent,retry,1886,PPO v1 (original),4,original,0.4,default
+persistent,switch,422,PPO v1 (original),4,original,0.4,default
+silent,retry,713,PPO v1 (original),4,original,0.4,default
+silent,switch,90,PPO v1 (original),4,original,0.4,default
+transient,retry,1197,PPO v1 (original),4,original,0.4,default
+transient,switch,37,PPO v1 (original),4,original,0.4,default
+persistent,escalate,1,PPO v2 (improved),4,original,0.4,default
+persistent,retry,1743,PPO v2 (improved),4,original,0.4,default
+persistent,switch,433,PPO v2 (improved),4,original,0.4,default
+silent,retry,633,PPO v2 (improved),4,original,0.4,default
+silent,switch,114,PPO v2 (improved),4,original,0.4,default
+transient,retry,1178,PPO v2 (improved),4,original,0.4,default
+transient,switch,96,PPO v2 (improved),4,original,0.4,default
+persistent,escalate,59,PPO v2 without new state,4,original,0.4,default
+persistent,retry,1041,PPO v2 without new state,4,original,0.4,default
+persistent,switch,472,PPO v2 without new state,4,original,0.4,default
+silent,retry,805,PPO v2 without new state,4,original,0.4,default
+silent,switch,53,PPO v2 without new state,4,original,0.4,default
+transient,retry,1194,PPO v2 without new state,4,original,0.4,default
+transient,switch,47,PPO v2 without new state,4,original,0.4,default
+persistent,escalate,168,Contextual bandit,4,original,0.4,default
+persistent,retry,94,Contextual bandit,4,original,0.4,default
+persistent,switch,462,Contextual bandit,4,original,0.4,default
+silent,retry,290,Contextual bandit,4,original,0.4,default
+silent,switch,265,Contextual bandit,4,original,0.4,default
+transient,escalate,19,Contextual bandit,4,original,0.4,default
+transient,retry,340,Contextual bandit,4,original,0.4,default
+transient,switch,755,Contextual bandit,4,original,0.4,default
+persistent,escalate,187,Rule-based,4,original,0.4,default
+persistent,retry,939,Rule-based,4,original,0.4,default
+persistent,switch,263,Rule-based,4,original,0.4,default
+silent,escalate,40,Rule-based,4,original,0.4,default
+silent,retry,522,Rule-based,4,original,0.4,default
+silent,switch,92,Rule-based,4,original,0.4,default
+transient,escalate,40,Rule-based,4,original,0.4,default
+transient,retry,1063,Rule-based,4,original,0.4,default
+transient,switch,52,Rule-based,4,original,0.4,default
+persistent,retry,1851,Always-retry,4,original,0.4,default
+persistent,stop,258,Always-retry,4,original,0.4,default
+silent,retry,667,Always-retry,4,original,0.4,default
+silent,stop,21,Always-retry,4,original,0.4,default
+transient,retry,1012,Always-retry,4,original,0.4,default
+transient,stop,3,Always-retry,4,original,0.4,default
+persistent,retry,757,PPO v1 (original),4,original,0.2,escalation x0.5
+persistent,switch,196,PPO v1 (original),4,original,0.2,escalation x0.5
+silent,retry,367,PPO v1 (original),4,original,0.2,escalation x0.5
+silent,switch,33,PPO v1 (original),4,original,0.2,escalation x0.5
+transient,retry,581,PPO v1 (original),4,original,0.2,escalation x0.5
+transient,switch,5,PPO v1 (original),4,original,0.2,escalation x0.5
+persistent,escalate,49,PPO v2 (improved),4,original,0.2,escalation x0.5
+persistent,retry,290,PPO v2 (improved),4,original,0.2,escalation x0.5
+persistent,switch,189,PPO v2 (improved),4,original,0.2,escalation x0.5
+silent,retry,334,PPO v2 (improved),4,original,0.2,escalation x0.5
+silent,switch,53,PPO v2 (improved),4,original,0.2,escalation x0.5
+transient,retry,554,PPO v2 (improved),4,original,0.2,escalation x0.5
+transient,switch,21,PPO v2 (improved),4,original,0.2,escalation x0.5
+persistent,escalate,34,PPO v2 without new state,4,original,0.2,escalation x0.5
+persistent,retry,498,PPO v2 without new state,4,original,0.2,escalation x0.5
+persistent,switch,185,PPO v2 without new state,4,original,0.2,escalation x0.5
+silent,retry,381,PPO v2 without new state,4,original,0.2,escalation x0.5
+silent,switch,29,PPO v2 without new state,4,original,0.2,escalation x0.5
+transient,retry,573,PPO v2 without new state,4,original,0.2,escalation x0.5
+transient,switch,7,PPO v2 without new state,4,original,0.2,escalation x0.5
+persistent,escalate,70,Contextual bandit,4,original,0.2,escalation x0.5
+persistent,retry,40,Contextual bandit,4,original,0.2,escalation x0.5
+persistent,switch,200,Contextual bandit,4,original,0.2,escalation x0.5
+silent,retry,164,Contextual bandit,4,original,0.2,escalation x0.5
+silent,switch,148,Contextual bandit,4,original,0.2,escalation x0.5
+transient,escalate,4,Contextual bandit,4,original,0.2,escalation x0.5
+transient,retry,166,Contextual bandit,4,original,0.2,escalation x0.5
+transient,switch,343,Contextual bandit,4,original,0.2,escalation x0.5
+persistent,escalate,75,Rule-based,4,original,0.2,escalation x0.5
+persistent,retry,476,Rule-based,4,original,0.2,escalation x0.5
+persistent,switch,133,Rule-based,4,original,0.2,escalation x0.5
+silent,escalate,22,Rule-based,4,original,0.2,escalation x0.5
+silent,retry,288,Rule-based,4,original,0.2,escalation x0.5
+silent,switch,42,Rule-based,4,original,0.2,escalation x0.5
+transient,escalate,6,Rule-based,4,original,0.2,escalation x0.5
+transient,retry,525,Rule-based,4,original,0.2,escalation x0.5
+transient,switch,17,Rule-based,4,original,0.2,escalation x0.5
+persistent,retry,951,Always-retry,4,original,0.2,escalation x0.5
+persistent,stop,121,Always-retry,4,original,0.2,escalation x0.5
+silent,retry,395,Always-retry,4,original,0.2,escalation x0.5
+silent,stop,13,Always-retry,4,original,0.2,escalation x0.5
+transient,retry,544,Always-retry,4,original,0.2,escalation x0.5
+persistent,retry,757,PPO v1 (original),4,original,0.2,escalation x2
+persistent,switch,196,PPO v1 (original),4,original,0.2,escalation x2
+silent,retry,367,PPO v1 (original),4,original,0.2,escalation x2
+silent,switch,33,PPO v1 (original),4,original,0.2,escalation x2
+transient,retry,581,PPO v1 (original),4,original,0.2,escalation x2
+transient,switch,5,PPO v1 (original),4,original,0.2,escalation x2
+persistent,retry,768,PPO v2 (improved),4,original,0.2,escalation x2
+persistent,switch,200,PPO v2 (improved),4,original,0.2,escalation x2
+silent,retry,271,PPO v2 (improved),4,original,0.2,escalation x2
+silent,switch,90,PPO v2 (improved),4,original,0.2,escalation x2
+transient,retry,545,PPO v2 (improved),4,original,0.2,escalation x2
+transient,switch,25,PPO v2 (improved),4,original,0.2,escalation x2
+persistent,escalate,34,PPO v2 without new state,4,original,0.2,escalation x2
+persistent,retry,498,PPO v2 without new state,4,original,0.2,escalation x2
+persistent,switch,185,PPO v2 without new state,4,original,0.2,escalation x2
+silent,retry,381,PPO v2 without new state,4,original,0.2,escalation x2
+silent,switch,29,PPO v2 without new state,4,original,0.2,escalation x2
+transient,retry,573,PPO v2 without new state,4,original,0.2,escalation x2
+transient,switch,7,PPO v2 without new state,4,original,0.2,escalation x2
+persistent,escalate,70,Contextual bandit,4,original,0.2,escalation x2
+persistent,retry,40,Contextual bandit,4,original,0.2,escalation x2
+persistent,switch,200,Contextual bandit,4,original,0.2,escalation x2
+silent,retry,164,Contextual bandit,4,original,0.2,escalation x2
+silent,switch,148,Contextual bandit,4,original,0.2,escalation x2
+transient,escalate,4,Contextual bandit,4,original,0.2,escalation x2
+transient,retry,166,Contextual bandit,4,original,0.2,escalation x2
+transient,switch,343,Contextual bandit,4,original,0.2,escalation x2
+persistent,escalate,75,Rule-based,4,original,0.2,escalation x2
+persistent,retry,476,Rule-based,4,original,0.2,escalation x2
+persistent,switch,133,Rule-based,4,original,0.2,escalation x2
+silent,escalate,22,Rule-based,4,original,0.2,escalation x2
+silent,retry,288,Rule-based,4,original,0.2,escalation x2
+silent,switch,42,Rule-based,4,original,0.2,escalation x2
+transient,escalate,6,Rule-based,4,original,0.2,escalation x2
+transient,retry,525,Rule-based,4,original,0.2,escalation x2
+transient,switch,17,Rule-based,4,original,0.2,escalation x2
+persistent,retry,951,Always-retry,4,original,0.2,escalation x2
+persistent,stop,121,Always-retry,4,original,0.2,escalation x2
+silent,retry,395,Always-retry,4,original,0.2,escalation x2
+silent,stop,13,Always-retry,4,original,0.2,escalation x2
+transient,retry,544,Always-retry,4,original,0.2,escalation x2
+persistent,retry,856,PPO v1 (original),4,original,0.2,retry cost x3
+persistent,switch,177,PPO v1 (original),4,original,0.2,retry cost x3
+silent,retry,352,PPO v1 (original),4,original,0.2,retry cost x3
+silent,switch,43,PPO v1 (original),4,original,0.2,retry cost x3
+transient,retry,569,PPO v1 (original),4,original,0.2,retry cost x3
+transient,switch,13,PPO v1 (original),4,original,0.2,retry cost x3
+persistent,escalate,63,PPO v2 (improved),4,original,0.2,retry cost x3
+persistent,retry,168,PPO v2 (improved),4,original,0.2,retry cost x3
+persistent,switch,187,PPO v2 (improved),4,original,0.2,retry cost x3
+silent,retry,154,PPO v2 (improved),4,original,0.2,retry cost x3
+silent,switch,142,PPO v2 (improved),4,original,0.2,retry cost x3
+transient,escalate,1,PPO v2 (improved),4,original,0.2,retry cost x3
+transient,retry,318,PPO v2 (improved),4,original,0.2,retry cost x3
+transient,switch,204,PPO v2 (improved),4,original,0.2,retry cost x3
+persistent,escalate,39,PPO v2 without new state,4,original,0.2,retry cost x3
+persistent,retry,427,PPO v2 without new state,4,original,0.2,retry cost x3
+persistent,switch,194,PPO v2 without new state,4,original,0.2,retry cost x3
+silent,retry,390,PPO v2 without new state,4,original,0.2,retry cost x3
+silent,switch,25,PPO v2 without new state,4,original,0.2,retry cost x3
+transient,retry,583,PPO v2 without new state,4,original,0.2,retry cost x3
+transient,switch,9,PPO v2 without new state,4,original,0.2,retry cost x3
+persistent,escalate,70,Contextual bandit,4,original,0.2,retry cost x3
+persistent,retry,40,Contextual bandit,4,original,0.2,retry cost x3
+persistent,switch,200,Contextual bandit,4,original,0.2,retry cost x3
+silent,retry,164,Contextual bandit,4,original,0.2,retry cost x3
+silent,switch,148,Contextual bandit,4,original,0.2,retry cost x3
+transient,escalate,4,Contextual bandit,4,original,0.2,retry cost x3
+transient,retry,166,Contextual bandit,4,original,0.2,retry cost x3
+transient,switch,343,Contextual bandit,4,original,0.2,retry cost x3
+persistent,escalate,75,Rule-based,4,original,0.2,retry cost x3
+persistent,retry,476,Rule-based,4,original,0.2,retry cost x3
+persistent,switch,133,Rule-based,4,original,0.2,retry cost x3
+silent,escalate,22,Rule-based,4,original,0.2,retry cost x3
+silent,retry,288,Rule-based,4,original,0.2,retry cost x3
+silent,switch,42,Rule-based,4,original,0.2,retry cost x3
+transient,escalate,6,Rule-based,4,original,0.2,retry cost x3
+transient,retry,525,Rule-based,4,original,0.2,retry cost x3
+transient,switch,17,Rule-based,4,original,0.2,retry cost x3
+persistent,retry,951,Always-retry,4,original,0.2,retry cost x3
+persistent,stop,121,Always-retry,4,original,0.2,retry cost x3
+silent,retry,395,Always-retry,4,original,0.2,retry cost x3
+silent,stop,13,Always-retry,4,original,0.2,retry cost x3
+transient,retry,544,Always-retry,4,original,0.2,retry cost x3
+persistent,retry,809,PPO v1 (original),4,original,0.2,backup cost x3
+persistent,switch,190,PPO v1 (original),4,original,0.2,backup cost x3
+silent,retry,371,PPO v1 (original),4,original,0.2,backup cost x3
+silent,switch,40,PPO v1 (original),4,original,0.2,backup cost x3
+transient,retry,584,PPO v1 (original),4,original,0.2,backup cost x3
+transient,switch,9,PPO v1 (original),4,original,0.2,backup cost x3
+persistent,escalate,4,PPO v2 (improved),4,original,0.2,backup cost x3
+persistent,retry,713,PPO v2 (improved),4,original,0.2,backup cost x3
+persistent,switch,197,PPO v2 (improved),4,original,0.2,backup cost x3
+silent,retry,412,PPO v2 (improved),4,original,0.2,backup cost x3
+silent,switch,16,PPO v2 (improved),4,original,0.2,backup cost x3
+transient,retry,592,PPO v2 (improved),4,original,0.2,backup cost x3
+persistent,escalate,33,PPO v2 without new state,4,original,0.2,backup cost x3
+persistent,retry,481,PPO v2 without new state,4,original,0.2,backup cost x3
+persistent,switch,185,PPO v2 without new state,4,original,0.2,backup cost x3
+silent,retry,383,PPO v2 without new state,4,original,0.2,backup cost x3
+silent,switch,31,PPO v2 without new state,4,original,0.2,backup cost x3
+transient,retry,577,PPO v2 without new state,4,original,0.2,backup cost x3
+transient,switch,8,PPO v2 without new state,4,original,0.2,backup cost x3
+persistent,escalate,70,Contextual bandit,4,original,0.2,backup cost x3
+persistent,retry,40,Contextual bandit,4,original,0.2,backup cost x3
+persistent,switch,200,Contextual bandit,4,original,0.2,backup cost x3
+silent,retry,164,Contextual bandit,4,original,0.2,backup cost x3
+silent,switch,148,Contextual bandit,4,original,0.2,backup cost x3
+transient,escalate,4,Contextual bandit,4,original,0.2,backup cost x3
+transient,retry,166,Contextual bandit,4,original,0.2,backup cost x3
+transient,switch,343,Contextual bandit,4,original,0.2,backup cost x3
+persistent,escalate,75,Rule-based,4,original,0.2,backup cost x3
+persistent,retry,476,Rule-based,4,original,0.2,backup cost x3
+persistent,switch,133,Rule-based,4,original,0.2,backup cost x3
+silent,escalate,22,Rule-based,4,original,0.2,backup cost x3
+silent,retry,288,Rule-based,4,original,0.2,backup cost x3
+silent,switch,42,Rule-based,4,original,0.2,backup cost x3
+transient,escalate,6,Rule-based,4,original,0.2,backup cost x3
+transient,retry,525,Rule-based,4,original,0.2,backup cost x3
+transient,switch,17,Rule-based,4,original,0.2,backup cost x3
+persistent,retry,951,Always-retry,4,original,0.2,backup cost x3
+persistent,stop,121,Always-retry,4,original,0.2,backup cost x3
+silent,retry,395,Always-retry,4,original,0.2,backup cost x3
+silent,stop,13,Always-retry,4,original,0.2,backup cost x3
+transient,retry,544,Always-retry,4,original,0.2,backup cost x3
+persistent,retry,265,PPO v1 (original),4,realistic,0.1,default
+persistent,switch,96,PPO v1 (original),4,realistic,0.1,default
+silent,retry,176,PPO v1 (original),4,realistic,0.1,default
+silent,switch,17,PPO v1 (original),4,realistic,0.1,default
+transient,retry,277,PPO v1 (original),4,realistic,0.1,default
+persistent,escalate,23,PPO v2 (improved),4,realistic,0.1,default
+persistent,retry,207,PPO v2 (improved),4,realistic,0.1,default
+persistent,switch,98,PPO v2 (improved),4,realistic,0.1,default
+silent,retry,159,PPO v2 (improved),4,realistic,0.1,default
+silent,switch,29,PPO v2 (improved),4,realistic,0.1,default
+transient,retry,263,PPO v2 (improved),4,realistic,0.1,default
+transient,switch,8,PPO v2 (improved),4,realistic,0.1,default
+persistent,escalate,18,PPO v2 without new state,4,realistic,0.1,default
+persistent,retry,209,PPO v2 without new state,4,realistic,0.1,default
+persistent,switch,102,PPO v2 without new state,4,realistic,0.1,default
+silent,retry,193,PPO v2 without new state,4,realistic,0.1,default
+silent,switch,11,PPO v2 without new state,4,realistic,0.1,default
+transient,retry,273,PPO v2 without new state,4,realistic,0.1,default
+transient,switch,1,PPO v2 without new state,4,realistic,0.1,default
+persistent,escalate,44,Contextual bandit,4,realistic,0.1,default
+persistent,retry,30,Contextual bandit,4,realistic,0.1,default
+persistent,switch,95,Contextual bandit,4,realistic,0.1,default
+silent,retry,96,Contextual bandit,4,realistic,0.1,default
+silent,switch,64,Contextual bandit,4,realistic,0.1,default
+transient,escalate,1,Contextual bandit,4,realistic,0.1,default
+transient,retry,103,Contextual bandit,4,realistic,0.1,default
+transient,switch,155,Contextual bandit,4,realistic,0.1,default
+persistent,escalate,45,Rule-based,4,realistic,0.1,default
+persistent,retry,248,Rule-based,4,realistic,0.1,default
+persistent,switch,66,Rule-based,4,realistic,0.1,default
+silent,escalate,8,Rule-based,4,realistic,0.1,default
+silent,retry,159,Rule-based,4,realistic,0.1,default
+silent,switch,23,Rule-based,4,realistic,0.1,default
+transient,escalate,5,Rule-based,4,realistic,0.1,default
+transient,retry,253,Rule-based,4,realistic,0.1,default
+transient,switch,4,Rule-based,4,realistic,0.1,default
+persistent,retry,503,Always-retry,4,realistic,0.1,default
+persistent,stop,73,Always-retry,4,realistic,0.1,default
+silent,retry,203,Always-retry,4,realistic,0.1,default
+silent,stop,5,Always-retry,4,realistic,0.1,default
+transient,retry,261,Always-retry,4,realistic,0.1,default
+persistent,retry,538,PPO v1 (original),4,realistic,0.2,default
+persistent,switch,197,PPO v1 (original),4,realistic,0.2,default
+silent,retry,351,PPO v1 (original),4,realistic,0.2,default
+silent,switch,39,PPO v1 (original),4,realistic,0.2,default
+transient,retry,564,PPO v1 (original),4,realistic,0.2,default
+transient,switch,6,PPO v1 (original),4,realistic,0.2,default
+persistent,escalate,51,PPO v2 (improved),4,realistic,0.2,default
+persistent,retry,436,PPO v2 (improved),4,realistic,0.2,default
+persistent,switch,187,PPO v2 (improved),4,realistic,0.2,default
+silent,retry,294,PPO v2 (improved),4,realistic,0.2,default
+silent,switch,61,PPO v2 (improved),4,realistic,0.2,default
+transient,retry,554,PPO v2 (improved),4,realistic,0.2,default
+transient,switch,23,PPO v2 (improved),4,realistic,0.2,default
+persistent,escalate,45,PPO v2 without new state,4,realistic,0.2,default
+persistent,retry,491,PPO v2 without new state,4,realistic,0.2,default
+persistent,switch,187,PPO v2 without new state,4,realistic,0.2,default
+silent,retry,371,PPO v2 without new state,4,realistic,0.2,default
+silent,switch,27,PPO v2 without new state,4,realistic,0.2,default
+transient,retry,574,PPO v2 without new state,4,realistic,0.2,default
+transient,switch,5,PPO v2 without new state,4,realistic,0.2,default
+persistent,escalate,76,Contextual bandit,4,realistic,0.2,default
+persistent,retry,39,Contextual bandit,4,realistic,0.2,default
+persistent,switch,197,Contextual bandit,4,realistic,0.2,default
+silent,retry,105,Contextual bandit,4,realistic,0.2,default
+silent,switch,145,Contextual bandit,4,realistic,0.2,default
+transient,escalate,3,Contextual bandit,4,realistic,0.2,default
+transient,retry,176,Contextual bandit,4,realistic,0.2,default
+transient,switch,337,Contextual bandit,4,realistic,0.2,default
+persistent,escalate,75,Rule-based,4,realistic,0.2,default
+persistent,retry,504,Rule-based,4,realistic,0.2,default
+persistent,switch,162,Rule-based,4,realistic,0.2,default
+silent,escalate,24,Rule-based,4,realistic,0.2,default
+silent,retry,279,Rule-based,4,realistic,0.2,default
+silent,switch,38,Rule-based,4,realistic,0.2,default
+transient,escalate,8,Rule-based,4,realistic,0.2,default
+transient,retry,522,Rule-based,4,realistic,0.2,default
+transient,switch,15,Rule-based,4,realistic,0.2,default
+persistent,retry,1011,Always-retry,4,realistic,0.2,default
+persistent,stop,154,Always-retry,4,realistic,0.2,default
+silent,retry,374,Always-retry,4,realistic,0.2,default
+silent,stop,12,Always-retry,4,realistic,0.2,default
+transient,retry,522,Always-retry,4,realistic,0.2,default
+persistent,retry,1040,PPO v1 (original),4,realistic,0.4,default
+persistent,switch,439,PPO v1 (original),4,realistic,0.4,default
+silent,retry,730,PPO v1 (original),4,realistic,0.4,default
+silent,switch,77,PPO v1 (original),4,realistic,0.4,default
+transient,retry,1174,PPO v1 (original),4,realistic,0.4,default
+transient,switch,38,PPO v1 (original),4,realistic,0.4,default
+persistent,escalate,116,PPO v2 (improved),4,realistic,0.4,default
+persistent,retry,861,PPO v2 (improved),4,realistic,0.4,default
+persistent,switch,441,PPO v2 (improved),4,realistic,0.4,default
+silent,retry,535,PPO v2 (improved),4,realistic,0.4,default
+silent,switch,177,PPO v2 (improved),4,realistic,0.4,default
+transient,retry,1117,PPO v2 (improved),4,realistic,0.4,default
+transient,switch,109,PPO v2 (improved),4,realistic,0.4,default
+persistent,escalate,77,PPO v2 without new state,4,realistic,0.4,default
+persistent,retry,902,PPO v2 without new state,4,realistic,0.4,default
+persistent,switch,474,PPO v2 without new state,4,realistic,0.4,default
+silent,retry,787,PPO v2 without new state,4,realistic,0.4,default
+silent,switch,61,PPO v2 without new state,4,realistic,0.4,default
+transient,retry,1133,PPO v2 without new state,4,realistic,0.4,default
+transient,switch,39,PPO v2 without new state,4,realistic,0.4,default
+persistent,escalate,166,Contextual bandit,4,realistic,0.4,default
+persistent,retry,96,Contextual bandit,4,realistic,0.4,default
+persistent,switch,457,Contextual bandit,4,realistic,0.4,default
+silent,retry,207,Contextual bandit,4,realistic,0.4,default
+silent,switch,297,Contextual bandit,4,realistic,0.4,default
+transient,escalate,14,Contextual bandit,4,realistic,0.4,default
+transient,retry,296,Contextual bandit,4,realistic,0.4,default
+transient,switch,751,Contextual bandit,4,realistic,0.4,default
+persistent,escalate,179,Rule-based,4,realistic,0.4,default
+persistent,retry,922,Rule-based,4,realistic,0.4,default
+persistent,switch,294,Rule-based,4,realistic,0.4,default
+silent,escalate,54,Rule-based,4,realistic,0.4,default
+silent,retry,503,Rule-based,4,realistic,0.4,default
+silent,switch,86,Rule-based,4,realistic,0.4,default
+transient,escalate,32,Rule-based,4,realistic,0.4,default
+transient,retry,1035,Rule-based,4,realistic,0.4,default
+transient,switch,60,Rule-based,4,realistic,0.4,default
+persistent,retry,1945,Always-retry,4,realistic,0.4,default
+persistent,stop,298,Always-retry,4,realistic,0.4,default
+silent,retry,651,Always-retry,4,realistic,0.4,default
+silent,stop,24,Always-retry,4,realistic,0.4,default
+transient,retry,1017,Always-retry,4,realistic,0.4,default
+transient,stop,3,Always-retry,4,realistic,0.4,default
+persistent,retry,538,PPO v1 (original),4,realistic,0.2,escalation x0.5
+persistent,switch,197,PPO v1 (original),4,realistic,0.2,escalation x0.5
+silent,retry,351,PPO v1 (original),4,realistic,0.2,escalation x0.5
+silent,switch,39,PPO v1 (original),4,realistic,0.2,escalation x0.5
+transient,retry,564,PPO v1 (original),4,realistic,0.2,escalation x0.5
+transient,switch,6,PPO v1 (original),4,realistic,0.2,escalation x0.5
+persistent,escalate,80,PPO v2 (improved),4,realistic,0.2,escalation x0.5
+persistent,retry,277,PPO v2 (improved),4,realistic,0.2,escalation x0.5
+persistent,switch,175,PPO v2 (improved),4,realistic,0.2,escalation x0.5
+silent,retry,304,PPO v2 (improved),4,realistic,0.2,escalation x0.5
+silent,switch,60,PPO v2 (improved),4,realistic,0.2,escalation x0.5
+transient,escalate,1,PPO v2 (improved),4,realistic,0.2,escalation x0.5
+transient,retry,529,PPO v2 (improved),4,realistic,0.2,escalation x0.5
+transient,switch,25,PPO v2 (improved),4,realistic,0.2,escalation x0.5
+persistent,escalate,45,PPO v2 without new state,4,realistic,0.2,escalation x0.5
+persistent,retry,491,PPO v2 without new state,4,realistic,0.2,escalation x0.5
+persistent,switch,187,PPO v2 without new state,4,realistic,0.2,escalation x0.5
+silent,retry,371,PPO v2 without new state,4,realistic,0.2,escalation x0.5
+silent,switch,27,PPO v2 without new state,4,realistic,0.2,escalation x0.5
+transient,retry,574,PPO v2 without new state,4,realistic,0.2,escalation x0.5
+transient,switch,5,PPO v2 without new state,4,realistic,0.2,escalation x0.5
+persistent,escalate,76,Contextual bandit,4,realistic,0.2,escalation x0.5
+persistent,retry,39,Contextual bandit,4,realistic,0.2,escalation x0.5
+persistent,switch,197,Contextual bandit,4,realistic,0.2,escalation x0.5
+silent,retry,105,Contextual bandit,4,realistic,0.2,escalation x0.5
+silent,switch,145,Contextual bandit,4,realistic,0.2,escalation x0.5
+transient,escalate,3,Contextual bandit,4,realistic,0.2,escalation x0.5
+transient,retry,176,Contextual bandit,4,realistic,0.2,escalation x0.5
+transient,switch,337,Contextual bandit,4,realistic,0.2,escalation x0.5
+persistent,escalate,75,Rule-based,4,realistic,0.2,escalation x0.5
+persistent,retry,504,Rule-based,4,realistic,0.2,escalation x0.5
+persistent,switch,162,Rule-based,4,realistic,0.2,escalation x0.5
+silent,escalate,24,Rule-based,4,realistic,0.2,escalation x0.5
+silent,retry,279,Rule-based,4,realistic,0.2,escalation x0.5
+silent,switch,38,Rule-based,4,realistic,0.2,escalation x0.5
+transient,escalate,8,Rule-based,4,realistic,0.2,escalation x0.5
+transient,retry,522,Rule-based,4,realistic,0.2,escalation x0.5
+transient,switch,15,Rule-based,4,realistic,0.2,escalation x0.5
+persistent,retry,1011,Always-retry,4,realistic,0.2,escalation x0.5
+persistent,stop,154,Always-retry,4,realistic,0.2,escalation x0.5
+silent,retry,374,Always-retry,4,realistic,0.2,escalation x0.5
+silent,stop,12,Always-retry,4,realistic,0.2,escalation x0.5
+transient,retry,522,Always-retry,4,realistic,0.2,escalation x0.5
+persistent,retry,538,PPO v1 (original),4,realistic,0.2,escalation x2
+persistent,switch,197,PPO v1 (original),4,realistic,0.2,escalation x2
+silent,retry,351,PPO v1 (original),4,realistic,0.2,escalation x2
+silent,switch,39,PPO v1 (original),4,realistic,0.2,escalation x2
+transient,retry,564,PPO v1 (original),4,realistic,0.2,escalation x2
+transient,switch,6,PPO v1 (original),4,realistic,0.2,escalation x2
+persistent,retry,495,PPO v2 (improved),4,realistic,0.2,escalation x2
+persistent,switch,186,PPO v2 (improved),4,realistic,0.2,escalation x2
+silent,retry,263,PPO v2 (improved),4,realistic,0.2,escalation x2
+silent,switch,80,PPO v2 (improved),4,realistic,0.2,escalation x2
+transient,retry,555,PPO v2 (improved),4,realistic,0.2,escalation x2
+transient,switch,35,PPO v2 (improved),4,realistic,0.2,escalation x2
+persistent,escalate,45,PPO v2 without new state,4,realistic,0.2,escalation x2
+persistent,retry,491,PPO v2 without new state,4,realistic,0.2,escalation x2
+persistent,switch,187,PPO v2 without new state,4,realistic,0.2,escalation x2
+silent,retry,371,PPO v2 without new state,4,realistic,0.2,escalation x2
+silent,switch,27,PPO v2 without new state,4,realistic,0.2,escalation x2
+transient,retry,574,PPO v2 without new state,4,realistic,0.2,escalation x2
+transient,switch,5,PPO v2 without new state,4,realistic,0.2,escalation x2
+persistent,escalate,76,Contextual bandit,4,realistic,0.2,escalation x2
+persistent,retry,39,Contextual bandit,4,realistic,0.2,escalation x2
+persistent,switch,197,Contextual bandit,4,realistic,0.2,escalation x2
+silent,retry,105,Contextual bandit,4,realistic,0.2,escalation x2
+silent,switch,145,Contextual bandit,4,realistic,0.2,escalation x2
+transient,escalate,3,Contextual bandit,4,realistic,0.2,escalation x2
+transient,retry,176,Contextual bandit,4,realistic,0.2,escalation x2
+transient,switch,337,Contextual bandit,4,realistic,0.2,escalation x2
+persistent,escalate,75,Rule-based,4,realistic,0.2,escalation x2
+persistent,retry,504,Rule-based,4,realistic,0.2,escalation x2
+persistent,switch,162,Rule-based,4,realistic,0.2,escalation x2
+silent,escalate,24,Rule-based,4,realistic,0.2,escalation x2
+silent,retry,279,Rule-based,4,realistic,0.2,escalation x2
+silent,switch,38,Rule-based,4,realistic,0.2,escalation x2
+transient,escalate,8,Rule-based,4,realistic,0.2,escalation x2
+transient,retry,522,Rule-based,4,realistic,0.2,escalation x2
+transient,switch,15,Rule-based,4,realistic,0.2,escalation x2
+persistent,retry,1011,Always-retry,4,realistic,0.2,escalation x2
+persistent,stop,154,Always-retry,4,realistic,0.2,escalation x2
+silent,retry,374,Always-retry,4,realistic,0.2,escalation x2
+silent,stop,12,Always-retry,4,realistic,0.2,escalation x2
+transient,retry,522,Always-retry,4,realistic,0.2,escalation x2
+persistent,retry,526,PPO v1 (original),4,realistic,0.2,retry cost x3
+persistent,switch,185,PPO v1 (original),4,realistic,0.2,retry cost x3
+silent,retry,317,PPO v1 (original),4,realistic,0.2,retry cost x3
+silent,switch,49,PPO v1 (original),4,realistic,0.2,retry cost x3
+transient,retry,580,PPO v1 (original),4,realistic,0.2,retry cost x3
+transient,switch,6,PPO v1 (original),4,realistic,0.2,retry cost x3
+persistent,escalate,73,PPO v2 (improved),4,realistic,0.2,retry cost x3
+persistent,retry,133,PPO v2 (improved),4,realistic,0.2,retry cost x3
+persistent,switch,175,PPO v2 (improved),4,realistic,0.2,retry cost x3
+silent,retry,128,PPO v2 (improved),4,realistic,0.2,retry cost x3
+silent,switch,146,PPO v2 (improved),4,realistic,0.2,retry cost x3
+transient,escalate,5,PPO v2 (improved),4,realistic,0.2,retry cost x3
+transient,retry,330,PPO v2 (improved),4,realistic,0.2,retry cost x3
+transient,switch,196,PPO v2 (improved),4,realistic,0.2,retry cost x3
+persistent,escalate,43,PPO v2 without new state,4,realistic,0.2,retry cost x3
+persistent,retry,367,PPO v2 without new state,4,realistic,0.2,retry cost x3
+persistent,switch,201,PPO v2 without new state,4,realistic,0.2,retry cost x3
+silent,retry,375,PPO v2 without new state,4,realistic,0.2,retry cost x3
+silent,switch,25,PPO v2 without new state,4,realistic,0.2,retry cost x3
+transient,retry,584,PPO v2 without new state,4,realistic,0.2,retry cost x3
+transient,switch,5,PPO v2 without new state,4,realistic,0.2,retry cost x3
+persistent,escalate,76,Contextual bandit,4,realistic,0.2,retry cost x3
+persistent,retry,39,Contextual bandit,4,realistic,0.2,retry cost x3
+persistent,switch,197,Contextual bandit,4,realistic,0.2,retry cost x3
+silent,retry,105,Contextual bandit,4,realistic,0.2,retry cost x3
+silent,switch,145,Contextual bandit,4,realistic,0.2,retry cost x3
+transient,escalate,3,Contextual bandit,4,realistic,0.2,retry cost x3
+transient,retry,176,Contextual bandit,4,realistic,0.2,retry cost x3
+transient,switch,337,Contextual bandit,4,realistic,0.2,retry cost x3
+persistent,escalate,75,Rule-based,4,realistic,0.2,retry cost x3
+persistent,retry,504,Rule-based,4,realistic,0.2,retry cost x3
+persistent,switch,162,Rule-based,4,realistic,0.2,retry cost x3
+silent,escalate,24,Rule-based,4,realistic,0.2,retry cost x3
+silent,retry,279,Rule-based,4,realistic,0.2,retry cost x3
+silent,switch,38,Rule-based,4,realistic,0.2,retry cost x3
+transient,escalate,8,Rule-based,4,realistic,0.2,retry cost x3
+transient,retry,522,Rule-based,4,realistic,0.2,retry cost x3
+transient,switch,15,Rule-based,4,realistic,0.2,retry cost x3
+persistent,retry,1011,Always-retry,4,realistic,0.2,retry cost x3
+persistent,stop,154,Always-retry,4,realistic,0.2,retry cost x3
+silent,retry,374,Always-retry,4,realistic,0.2,retry cost x3
+silent,stop,12,Always-retry,4,realistic,0.2,retry cost x3
+transient,retry,522,Always-retry,4,realistic,0.2,retry cost x3
+persistent,retry,530,PPO v1 (original),4,realistic,0.2,backup cost x3
+persistent,switch,195,PPO v1 (original),4,realistic,0.2,backup cost x3
+silent,retry,349,PPO v1 (original),4,realistic,0.2,backup cost x3
+silent,switch,40,PPO v1 (original),4,realistic,0.2,backup cost x3
+transient,retry,564,PPO v1 (original),4,realistic,0.2,backup cost x3
+transient,switch,8,PPO v1 (original),4,realistic,0.2,backup cost x3
+persistent,escalate,57,PPO v2 (improved),4,realistic,0.2,backup cost x3
+persistent,retry,482,PPO v2 (improved),4,realistic,0.2,backup cost x3
+persistent,switch,187,PPO v2 (improved),4,realistic,0.2,backup cost x3
+silent,retry,385,PPO v2 (improved),4,realistic,0.2,backup cost x3
+silent,switch,24,PPO v2 (improved),4,realistic,0.2,backup cost x3
+transient,retry,569,PPO v2 (improved),4,realistic,0.2,backup cost x3
+persistent,escalate,53,PPO v2 without new state,4,realistic,0.2,backup cost x3
+persistent,retry,503,PPO v2 without new state,4,realistic,0.2,backup cost x3
+persistent,switch,195,PPO v2 without new state,4,realistic,0.2,backup cost x3
+silent,retry,378,PPO v2 without new state,4,realistic,0.2,backup cost x3
+silent,switch,29,PPO v2 without new state,4,realistic,0.2,backup cost x3
+transient,retry,566,PPO v2 without new state,4,realistic,0.2,backup cost x3
+transient,switch,4,PPO v2 without new state,4,realistic,0.2,backup cost x3
+persistent,escalate,76,Contextual bandit,4,realistic,0.2,backup cost x3
+persistent,retry,39,Contextual bandit,4,realistic,0.2,backup cost x3
+persistent,switch,197,Contextual bandit,4,realistic,0.2,backup cost x3
+silent,retry,105,Contextual bandit,4,realistic,0.2,backup cost x3
+silent,switch,145,Contextual bandit,4,realistic,0.2,backup cost x3
+transient,escalate,3,Contextual bandit,4,realistic,0.2,backup cost x3
+transient,retry,176,Contextual bandit,4,realistic,0.2,backup cost x3
+transient,switch,337,Contextual bandit,4,realistic,0.2,backup cost x3
+persistent,escalate,75,Rule-based,4,realistic,0.2,backup cost x3
+persistent,retry,504,Rule-based,4,realistic,0.2,backup cost x3
+persistent,switch,162,Rule-based,4,realistic,0.2,backup cost x3
+silent,escalate,24,Rule-based,4,realistic,0.2,backup cost x3
+silent,retry,279,Rule-based,4,realistic,0.2,backup cost x3
+silent,switch,38,Rule-based,4,realistic,0.2,backup cost x3
+transient,escalate,8,Rule-based,4,realistic,0.2,backup cost x3
+transient,retry,522,Rule-based,4,realistic,0.2,backup cost x3
+transient,switch,15,Rule-based,4,realistic,0.2,backup cost x3
+persistent,retry,1011,Always-retry,4,realistic,0.2,backup cost x3
+persistent,stop,154,Always-retry,4,realistic,0.2,backup cost x3
+silent,retry,374,Always-retry,4,realistic,0.2,backup cost x3
+silent,stop,12,Always-retry,4,realistic,0.2,backup cost x3
+transient,retry,522,Always-retry,4,realistic,0.2,backup cost x3

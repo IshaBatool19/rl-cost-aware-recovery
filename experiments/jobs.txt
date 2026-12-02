@@ -1,0 +1,42 @@
+--algo ppo --seed 0 --steps 150000 --tag ppo
+--algo dqn --seed 0 --steps 150000 --tag dqn
+--algo ppo --seed 0 --steps 150000 --tag ppo_unpriced --lam-scale 0
+--algo bandit --seed 0 --steps 30000 --tag bandit
+--algo ppo --seed 1 --steps 150000 --tag ppo
+--algo dqn --seed 1 --steps 150000 --tag dqn
+--algo ppo --seed 1 --steps 150000 --tag ppo_unpriced --lam-scale 0
+--algo bandit --seed 1 --steps 30000 --tag bandit
+--algo ppo --seed 2 --steps 150000 --tag ppo
+--algo dqn --seed 2 --steps 150000 --tag dqn
+--algo ppo --seed 2 --steps 150000 --tag ppo_unpriced --lam-scale 0
+--algo bandit --seed 2 --steps 30000 --tag bandit
+--algo ppo --seed 3 --steps 150000 --tag ppo
+--algo dqn --seed 3 --steps 150000 --tag dqn
+--algo ppo --seed 3 --steps 150000 --tag ppo_unpriced --lam-scale 0
+--algo bandit --seed 3 --steps 30000 --tag bandit
+--algo ppo --seed 4 --steps 150000 --tag ppo
+--algo dqn --seed 4 --steps 150000 --tag dqn
+--algo ppo --seed 4 --steps 150000 --tag ppo_unpriced --lam-scale 0
+--algo bandit --seed 4 --steps 30000 --tag bandit
+--algo ppo --seed 0 --steps 150000 --tag ppo_noerrtype --hide-error
+--algo ppo --seed 0 --steps 150000 --tag ppo_noescalate --no-escalate
+--algo ppo --seed 1 --steps 150000 --tag ppo_noerrtype --hide-error
+--algo ppo --seed 1 --steps 150000 --tag ppo_noescalate --no-escalate
+--algo ppo --seed 2 --steps 150000 --tag ppo_noerrtype --hide-error
+--algo ppo --seed 2 --steps 150000 --tag ppo_noescalate --no-escalate
+--algo ppo --seed 3 --steps 150000 --tag ppo_noerrtype --hide-error
+--algo ppo --seed 3 --steps 150000 --tag ppo_noescalate --no-escalate
+--algo ppo --seed 4 --steps 150000 --tag ppo_noerrtype --hide-error
+--algo ppo --seed 4 --steps 150000 --tag ppo_noescalate --no-escalate
+--algo ppo --seed 0 --steps 150000 --tag ppo_lam0p25 --lam-scale 0.25
+--algo ppo --seed 1 --steps 150000 --tag ppo_lam0p25 --lam-scale 0.25
+--algo ppo --seed 2 --steps 150000 --tag ppo_lam0p25 --lam-scale 0.25
+--algo ppo --seed 0 --steps 150000 --tag ppo_lam0p5 --lam-scale 0.5
+--algo ppo --seed 1 --steps 150000 --tag ppo_lam0p5 --lam-scale 0.5
+--algo ppo --seed 2 --steps 150000 --tag ppo_lam0p5 --lam-scale 0.5
+--algo ppo --seed 0 --steps 150000 --tag ppo_lam2 --lam-scale 2
+--algo ppo --seed 1 --steps 150000 --tag ppo_lam2 --lam-scale 2
+--algo ppo --seed 2 --steps 150000 --tag ppo_lam2 --lam-scale 2
+--algo ppo --seed 0 --steps 150000 --tag ppo_lam4 --lam-scale 4
+--algo ppo --seed 1 --steps 150000 --tag ppo_lam4 --lam-scale 4
+--algo ppo --seed 2 --steps 150000 --tag ppo_lam4 --lam-scale 4
