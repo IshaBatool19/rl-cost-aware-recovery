@@ -2,6 +2,7 @@
 
     python gui_demo.py              # failure rate 30%
     python gui_demo.py --p 0.4      # harder: 40% failures
+    python gui_demo.py --seed 20    # repeat the same requests (fixed seed)
 
 Real requests from the tau2-bench test tasks are run through the simulator with the
 trained PPO controller and with the rule-based fallback. Every API call, failure and
@@ -89,8 +90,12 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--p", type=float, default=0.3, help="API failure rate")
     ap.add_argument("--n", type=int, default=8, help="number of example requests")
-    ap.add_argument("--seed", type=int, default=20)
+    ap.add_argument("--seed", type=int, default=None,
+                    help="random seed; leave out to get new requests every run")
     a = ap.parse_args()
+    if a.seed is None:
+        a.seed = int(np.random.default_rng().integers(0, 100000))
+    print("Seed used:", a.seed, "(run again with --seed", a.seed, "to repeat this demo)")
     data = dict(p=a.p, examples=examples(a.p, a.n, a.seed), summary=summary())
     html = TEMPLATE
     out = os.path.abspath("gui_demo.html")
